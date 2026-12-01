@@ -1,8 +1,8 @@
 {
   "schema": "search-loop-discovery-v1",
   "site": "hicksconsulting.org",
-  "week": "2026-W48",
-  "generated_at": "2026-11-24T00:25:50.351Z",
+  "week": "2026-W49",
+  "generated_at": "2026-12-01T03:16:26.653Z",
   "paid_calls": 0,
   "cost_usd": 0,
   "hosts": {
@@ -32,12 +32,12 @@
     }
   },
   "sources": {
-    "search_console": "ok: 99 rows",
+    "search_console": "ok: 98 rows",
     "bing_webmaster": "ok: 5 rows",
-    "easy_wins": "ok: 11 easy win(s) in Search Console",
+    "easy_wins": "ok: 9 easy win(s) in Search Console",
     "suggestqueries.google.com": "ok",
     "api.bing.com": "ok",
-    "relevance_screen": "ok: kept 36 of 50 (free model)",
+    "relevance_screen": "ok: kept 29 of 30 (free model)",
     "top10": "not read: no BRAVE_SEARCH_API_KEY"
   },
   "notes": [
@@ -49,8 +49,8 @@
       "can_be_one": 2,
       "striking": 1
     },
-    "can_be_one": 24,
-    "striking": 12,
+    "can_be_one": 13,
+    "striking": 16,
     "weights": {
       "neighbour": 35,
       "unanswered": 30,
@@ -59,9 +59,9 @@
     }
   },
   "counts": {
-    "candidates": 61,
-    "targets": 36,
-    "strengthen_candidates": 8,
+    "candidates": 36,
+    "targets": 29,
+    "strengthen_candidates": 6,
     "dropped_shared_audience": 0
   }
 }

@@ -1,15 +1,15 @@
 {
   "schema": "search-loop-targets-v1",
   "site": "hicksconsulting.org",
-  "week": "2026-W48",
-  "generated_at": "2026-11-24T00:25:50.351Z",
+  "week": "2026-W49",
+  "generated_at": "2026-12-01T03:16:26.653Z",
   "sources": {
-    "search_console": "ok: 99 rows",
+    "search_console": "ok: 98 rows",
     "bing_webmaster": "ok: 5 rows",
-    "easy_wins": "ok: 11 easy win(s) in Search Console",
+    "easy_wins": "ok: 9 easy win(s) in Search Console",
     "suggestqueries.google.com": "ok",
     "api.bing.com": "ok",
-    "relevance_screen": "ok: kept 36 of 50 (free model)",
+    "relevance_screen": "ok: kept 29 of 30 (free model)",
     "top10": "not read: no BRAVE_SEARCH_API_KEY"
   },
   "targets": [
@@ -29,8 +29,8 @@
         "unanswered": {
           "words": 5,
           "covered": 0.4,
-          "parts_best_position": 6.5,
-          "parts_rows": 8
+          "parts_best_position": 7,
+          "parts_rows": 7
         },
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
@@ -43,7 +43,7 @@
       "lane": "can_be_one",
       "reasons": [
         "easy-win neighbour of \"counselor cordova tn online\" (engine page in the top 3 within 14 days)",
-        "no site page answers this 5-word question, and the site holds its parts at position 6.5"
+        "no site page answers this 5-word question, and the site holds its parts at position 7"
       ]
     },
     {
@@ -52,26 +52,20 @@
       "signals": {
         "words": 6,
         "question": false,
-        "gsc_position": 10.4,
-        "gsc_impressions": 10,
+        "gsc_position": 10.2,
+        "gsc_impressions": 11,
         "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
-        "neighbour": {
-          "sim": 0.6,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        },
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
       "scores": {
-        "striking": 59.5,
-        "can_be_one": 31
+        "striking": 60.3,
+        "can_be_one": 0
       },
-      "score": 59.5,
+      "score": 60.3,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "already ranks 10.4 in Search Console (10 impressions)",
-        "can-be-#1 score 31 too (taken by the striking lane's turn)"
+        "already ranks 10.2 in Search Console (11 impressions)"
       ]
     },
     {
@@ -90,8 +84,8 @@
         "unanswered": {
           "words": 5,
           "covered": 0.4,
-          "parts_best_position": 6.5,
-          "parts_rows": 8
+          "parts_best_position": 7,
+          "parts_rows": 7
         },
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
@@ -104,7 +98,7 @@
       "lane": "can_be_one",
       "reasons": [
         "easy-win neighbour of \"counselor cordova tn online\" (engine page in the top 3 within 14 days)",
-        "no site page answers this 5-word question, and the site holds its parts at position 6.5"
+        "no site page answers this 5-word question, and the site holds its parts at position 7"
       ]
     },
     {
@@ -137,34 +131,6 @@
       ]
     },
     {
-      "query": "african american therapist near me",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "gsc_position": 8.3,
-        "gsc_impressions": 3,
-        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
-        "neighbour": {
-          "sim": 0.5,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 57.5,
-        "can_be_one": 27.5
-      },
-      "score": 57.5,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 8.3 in Search Console (3 impressions)",
-        "can-be-#1 score 27.5 too (taken by the striking lane's turn)"
-      ]
-    },
-    {
       "query": "which reputable mental health providers help employees navigate coaching vs clinical therapy",
       "variants": [],
       "signals": {
@@ -185,621 +151,12 @@
         "striking": 57.2,
         "can_be_one": 40
       },
-      "score": 40,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 11-word question, and the site holds its parts at position 3",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "black women christian therapist near me",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.8,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 38
-      },
-      "score": 38,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"black women therapist near me\" (top 1 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "what is a hard yes",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": true,
-        "gsc_position": 10,
-        "gsc_impressions": 1,
-        "gsc_page": "https://www.hicksconsulting.org/resources/articles/when-you-keep-saying-yes/",
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 55.4,
-        "can_be_one": 0
-      },
-      "score": 55.4,
+      "score": 57.2,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "already ranks 10 in Search Console (1 impressions)"
-      ]
-    },
-    {
-      "query": "black behavioral therapist near me",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "gsc_position": 8,
-        "gsc_impressions": 1,
-        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
-        "neighbour": {
-          "sim": 0.75,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 54,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"black women therapist near me\" (top 1 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "black female therapist near me",
-      "variants": [
-        "therapist near me black female",
-        "female black therapist near me",
-        "best black female therapist near me"
-      ],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 40,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"black women therapist near me\" (top 1 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "african american grief counselors near me",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "gsc_position": 10,
-        "gsc_impressions": 1,
-        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 50.4,
-        "can_be_one": 0
-      },
-      "score": 50.4,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 10 in Search Console (1 impressions)"
-      ]
-    },
-    {
-      "query": "black girl therapist near me",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"black women therapist near me\" (top 1 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "black women counselors near me",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"black women therapist near me\" (top 1 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "nearest therapist near me",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "gsc_position": 11,
-        "gsc_impressions": 1,
-        "gsc_page": "https://www.hicksconsulting.org/resources/guides/how-to-choose-a-therapist-near-you/",
-        "neighbour": {
-          "sim": 0.5,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 48.5,
-        "can_be_one": 27.5
-      },
-      "score": 48.5,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 11 in Search Console (1 impressions)",
-        "can-be-#1 score 27.5 too (taken by the striking lane's turn)"
-      ]
-    },
-    {
-      "query": "find a black therapist near me",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "bing_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 20,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"black women therapist near me\" (top 1 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "black women therapist website",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 20,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"black women therapist near me\" (top 1 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "memphis negotiation training",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "gsc_position": 12.3,
-        "gsc_impressions": 4,
-        "gsc_page": "https://www.hicksconsulting.org/resources/guides/memphis-organizational-mental-health-training/",
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 41.5,
-        "can_be_one": 0
-      },
-      "score": 41.5,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 12.3 in Search Console (4 impressions)"
-      ]
-    },
-    {
-      "query": "black therapist near me online",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 20,
-        "can_be_one": 36.3
-      },
-      "score": 36.3,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"black women therapist near me\" (top 1 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "african american women therapist near me",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "neighbour": {
-          "sim": 0.6,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 40,
-        "can_be_one": 31
-      },
-      "score": 31,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"black women therapist near me\" (top 1 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "integrator overwhelmed",
-      "variants": [],
-      "signals": {
-        "words": 2,
-        "question": false,
-        "gsc_position": 10,
-        "gsc_impressions": 1,
-        "gsc_page": "https://www.hicksconsulting.org/resources/insights/how-to-notice-when-overwhelm-is-turning-into-shutdown-a-gentler-truth-to-consider/",
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 40.4,
-        "can_be_one": 0
-      },
-      "score": 40.4,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 10 in Search Console (1 impressions)"
-      ]
-    },
-    {
-      "query": "black female therapist near me online",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "bing_suggest": true,
-        "neighbour": {
-          "sim": 0.6,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 20,
-        "can_be_one": 31
-      },
-      "score": 31,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"black women therapist near me\" (top 1 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "black woman counselor near me",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"black women therapist near me\" (top 1 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "black women therapist near me",
-      "variants": [
-        "black therapist near me for women",
-        "black women therapists near me"
-      ],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 40,
-        "can_be_one": 0
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "black female mental health therapist near me",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": false,
-        "bing_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 20,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"black women therapist near me\" (top 1 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "black women seeking black therapy",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 20,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"black women therapist near me\" (top 1 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "african american female therapist near me",
-      "variants": [
-        "female african american therapist near me"
-      ],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "bing_suggest": true,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 40,
-        "can_be_one": 0
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "black women seeking therapy",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 20,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"black women therapist near me\" (top 1 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "therapist for black girls",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 20,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"black women therapist near me\" (top 1 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to map key experts in a therapy area",
-      "variants": [],
-      "signals": {
-        "words": 9,
-        "question": true,
-        "gsc_position": 20,
-        "gsc_impressions": 1,
-        "gsc_page": "https://www.hicksconsulting.org/resources/guides/how-to-choose-a-therapist-near-you/",
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 37.2,
-        "can_be_one": 0
-      },
-      "score": 37.2,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 20 in Search Console (1 impressions)"
-      ]
-    },
-    {
-      "query": "workplace wellness consultant training",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "corporate wellness consultant",
-          "why": "top 1 with 2 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 20,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"corporate wellness consultant\" (top 1 with 2 impressions)",
-        "people search it (autocomplete or impressions)"
+        "already ranks 9 in Search Console (1 impressions)",
+        "can-be-#1 score 40 too (taken by the striking lane's turn)"
       ]
     },
     {
@@ -829,28 +186,6 @@
       ]
     },
     {
-      "query": "online therapy in tennessee",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "gsc_position": 21,
-        "gsc_impressions": 1,
-        "gsc_page": "https://www.hicksconsulting.org/resources/guides/online-therapy-memphis-how-virtual-sessions-work/",
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 30.4,
-        "can_be_one": 0
-      },
-      "score": 30.4,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 21 in Search Console (1 impressions)"
-      ]
-    },
-    {
       "query": "counselor germantown tn online",
       "variants": [],
       "signals": {
@@ -874,6 +209,28 @@
       "lane": "can_be_one",
       "reasons": [
         "easy-win neighbour of \"counselor cordova tn online\" (engine page in the top 3 within 14 days)"
+      ]
+    },
+    {
+      "query": "what is a hard yes",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": true,
+        "gsc_position": 10,
+        "gsc_impressions": 1,
+        "gsc_page": "https://www.hicksconsulting.org/resources/articles/when-you-keep-saying-yes/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 55.4,
+        "can_be_one": 0
+      },
+      "score": 55.4,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 10 in Search Console (1 impressions)"
       ]
     },
     {
@@ -921,12 +278,209 @@
         "striking": 15,
         "can_be_one": 26.3
       },
-      "score": 15,
+      "score": 26.3,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"counselor cordova tn online\" (engine page in the top 3 within 14 days)"
+      ]
+    },
+    {
+      "query": "black behavioral therapist near me",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "gsc_position": 8,
+        "gsc_impressions": 1,
+        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 54,
+        "can_be_one": 0
+      },
+      "score": 54,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "autocomplete demand (google/bing)",
-        "can-be-#1 score 26.3 too (taken by the striking lane's turn)"
+        "already ranks 8 in Search Console (1 impressions)"
+      ]
+    },
+    {
+      "query": "counselor lakeland tn online",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "local": true,
+        "place_variant_of": "counselor cordova tn online",
+        "neighbour": {
+          "sim": 0.75,
+          "of": "counselor cordova tn online",
+          "why": "engine page in the top 3 within 14 days"
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 15,
+        "can_be_one": 26.3
+      },
+      "score": 26.3,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"counselor cordova tn online\" (engine page in the top 3 within 14 days)"
+      ]
+    },
+    {
+      "query": "counselor arlington tn online",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "local": true,
+        "place_variant_of": "counselor cordova tn online",
+        "neighbour": {
+          "sim": 0.75,
+          "of": "counselor cordova tn online",
+          "why": "engine page in the top 3 within 14 days"
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 15,
+        "can_be_one": 26.3
+      },
+      "score": 26.3,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"counselor cordova tn online\" (engine page in the top 3 within 14 days)"
+      ]
+    },
+    {
+      "query": "african american therapist near me",
+      "variants": [
+        "african american therapists near me"
+      ],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "gsc_position": 9,
+        "gsc_impressions": 1,
+        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 52.2,
+        "can_be_one": 0
+      },
+      "score": 52.2,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 9 in Search Console (1 impressions)"
+      ]
+    },
+    {
+      "query": "counselor millington tn online",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "local": true,
+        "place_variant_of": "counselor cordova tn online",
+        "neighbour": {
+          "sim": 0.75,
+          "of": "counselor cordova tn online",
+          "why": "engine page in the top 3 within 14 days"
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 15,
+        "can_be_one": 26.3
+      },
+      "score": 26.3,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"counselor cordova tn online\" (engine page in the top 3 within 14 days)"
+      ]
+    },
+    {
+      "query": "counselor whitehaven tn online",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "local": true,
+        "place_variant_of": "counselor cordova tn online",
+        "neighbour": {
+          "sim": 0.75,
+          "of": "counselor cordova tn online",
+          "why": "engine page in the top 3 within 14 days"
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 15,
+        "can_be_one": 26.3
+      },
+      "score": 26.3,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"counselor cordova tn online\" (engine page in the top 3 within 14 days)"
+      ]
+    },
+    {
+      "query": "african american grief counselors near me",
+      "variants": [],
+      "signals": {
+        "words": 6,
+        "question": false,
+        "gsc_position": 10,
+        "gsc_impressions": 1,
+        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 50.4,
+        "can_be_one": 0
+      },
+      "score": 50.4,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 10 in Search Console (1 impressions)"
+      ]
+    },
+    {
+      "query": "counselor raleigh tn online",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "local": true,
+        "place_variant_of": "counselor cordova tn online",
+        "neighbour": {
+          "sim": 0.75,
+          "of": "counselor cordova tn online",
+          "why": "engine page in the top 3 within 14 days"
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 15,
+        "can_be_one": 26.3
+      },
+      "score": 26.3,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"counselor cordova tn online\" (engine page in the top 3 within 14 days)"
       ]
     },
     {
@@ -954,6 +508,226 @@
       "reasons": [
         "easy-win neighbour of \"counselor cordova tn online\" (engine page in the top 3 within 14 days)"
       ]
+    },
+    {
+      "query": "black mental health therapist",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "gsc_position": 10,
+        "gsc_impressions": 1,
+        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 50.4,
+        "can_be_one": 0
+      },
+      "score": 50.4,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 10 in Search Console (1 impressions)"
+      ]
+    },
+    {
+      "query": "nearest therapist near me",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "gsc_position": 11,
+        "gsc_impressions": 1,
+        "gsc_page": "https://www.hicksconsulting.org/resources/guides/how-to-choose-a-therapist-near-you/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 48.5,
+        "can_be_one": 0
+      },
+      "score": 48.5,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 11 in Search Console (1 impressions)"
+      ]
+    },
+    {
+      "query": "memphis negotiation training",
+      "variants": [],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "gsc_position": 12.3,
+        "gsc_impressions": 4,
+        "gsc_page": "https://www.hicksconsulting.org/resources/guides/memphis-organizational-mental-health-training/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 41.5,
+        "can_be_one": 0
+      },
+      "score": 41.5,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 12.3 in Search Console (4 impressions)"
+      ]
+    },
+    {
+      "query": "integrator overwhelmed",
+      "variants": [],
+      "signals": {
+        "words": 2,
+        "question": false,
+        "gsc_position": 10,
+        "gsc_impressions": 1,
+        "gsc_page": "https://www.hicksconsulting.org/resources/insights/how-to-notice-when-overwhelm-is-turning-into-shutdown-a-gentler-truth-to-consider/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 40.4,
+        "can_be_one": 0
+      },
+      "score": 40.4,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 10 in Search Console (1 impressions)"
+      ]
+    },
+    {
+      "query": "how to map key experts in a therapy area",
+      "variants": [],
+      "signals": {
+        "words": 9,
+        "question": true,
+        "gsc_position": 20,
+        "gsc_impressions": 1,
+        "gsc_page": "https://www.hicksconsulting.org/resources/guides/how-to-choose-a-therapist-near-you/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 37.2,
+        "can_be_one": 0
+      },
+      "score": 37.2,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 20 in Search Console (1 impressions)"
+      ]
+    },
+    {
+      "query": "online therapy in tennessee",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "gsc_position": 21,
+        "gsc_impressions": 1,
+        "gsc_page": "https://www.hicksconsulting.org/resources/guides/online-therapy-memphis-how-virtual-sessions-work/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 30.4,
+        "can_be_one": 0
+      },
+      "score": 30.4,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 21 in Search Console (1 impressions)"
+      ]
+    },
+    {
+      "query": "im shutting down",
+      "variants": [],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "gsc_position": 21.5,
+        "gsc_impressions": 2,
+        "gsc_page": "https://www.hicksconsulting.org/resources/insights/how-to-notice-when-overwhelm-is-turning-into-shutdown-why-women-minimize-it/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 21.8,
+        "can_be_one": 0
+      },
+      "score": 21.8,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 21.5 in Search Console (2 impressions)"
+      ]
+    },
+    {
+      "query": "addiction therapy near me",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "gsc_position": 36,
+        "gsc_impressions": 4,
+        "gsc_page": "https://www.hicksconsulting.org/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 19.3,
+        "can_be_one": 0
+      },
+      "score": 19.3,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 36 in Search Console (4 impressions)"
+      ]
+    },
+    {
+      "query": "therapy for black executives",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "gsc_position": 35.3,
+        "gsc_impressions": 3,
+        "gsc_page": "https://www.hicksconsulting.org/questions/therapy-for-black-professional-women-tennessee/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 18,
+        "can_be_one": 0
+      },
+      "score": 18,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 35.3 in Search Console (3 impressions)"
+      ]
+    },
+    {
+      "query": "personal capacity",
+      "variants": [],
+      "signals": {
+        "words": 2,
+        "question": false,
+        "gsc_position": 40,
+        "gsc_impressions": 1,
+        "gsc_page": "https://www.hicksconsulting.org/resources/insights/how-to-stop-confusing-capacity-with-obligation-how-it-shows-up-in-work-and-relationsh/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 4,
+        "can_be_one": 0
+      },
+      "score": 4,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 40 in Search Console (1 impressions)"
+      ]
     }
   ],
   "strengthen": [
@@ -963,42 +737,51 @@
       "signals": {
         "words": 4,
         "question": false,
-        "gsc_position": 9.3,
+        "gsc_position": 10,
         "gsc_impressions": 16,
-        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
-        "neighbour": {
-          "sim": 0.5,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        }
+        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/"
       },
       "scores": {
-        "striking": 64,
-        "can_be_one": 27.5
+        "striking": 62.7,
+        "can_be_one": 0
       },
-      "score": 64,
+      "score": 62.7,
       "page": "/black-therapist-memphis/"
     },
     {
-      "query": "black therapist",
+      "query": "black therapist near me",
       "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "gsc_position": 8.3,
+        "gsc_impressions": 3,
+        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/"
+      },
+      "scores": {
+        "striking": 57.5,
+        "can_be_one": 0
+      },
+      "score": 57.5,
+      "page": "/questions/black-christian-therapist-near-me-cost/"
+    },
+    {
+      "query": "black therapist",
+      "variants": [
+        "black therapists"
+      ],
       "signals": {
         "words": 2,
         "question": false,
-        "gsc_position": 9,
-        "gsc_impressions": 2,
-        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
-        "neighbour": {
-          "sim": 0.5,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        }
+        "gsc_position": 11,
+        "gsc_impressions": 1,
+        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/"
       },
       "scores": {
-        "striking": 44.5,
-        "can_be_one": 27.5
+        "striking": 38.5,
+        "can_be_one": 0
       },
-      "score": 44.5,
+      "score": 38.5,
       "page": "/black-therapist-memphis/"
     },
     {
@@ -1009,100 +792,14 @@
         "question": false,
         "gsc_position": 20,
         "gsc_impressions": 1,
-        "gsc_page": "https://www.hicksconsulting.org/",
-        "neighbour": {
-          "sim": 0.75,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        }
+        "gsc_page": "https://www.hicksconsulting.org/"
       },
       "scores": {
         "striking": 32.2,
-        "can_be_one": 36.3
+        "can_be_one": 0
       },
       "score": 32.2,
       "page": "/questions/black-christian-therapist-near-me-cost/"
-    },
-    {
-      "query": "online therapy memphis",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "gsc_position": 20,
-        "gsc_impressions": 1,
-        "gsc_page": "https://www.hicksconsulting.org/therapy/"
-      },
-      "scores": {
-        "striking": 22.2,
-        "can_be_one": 0
-      },
-      "score": 22.2,
-      "page": "/resources/guides/online-therapy-memphis-how-virtual-sessions-work/"
-    },
-    {
-      "query": "black therapist near me",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        }
-      },
-      "scores": {
-        "striking": 20,
-        "can_be_one": 36.3
-      },
-      "score": 20,
-      "page": "/questions/black-christian-therapist-near-me-cost/"
-    },
-    {
-      "query": "black therapist for women",
-      "variants": [
-        "therapist for black women"
-      ],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "neighbour": {
-          "sim": 0.75,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        }
-      },
-      "scores": {
-        "striking": 20,
-        "can_be_one": 36.3
-      },
-      "score": 20,
-      "page": "/questions/black-women-seeking-black-therapists/"
-    },
-    {
-      "query": "black women and therapy",
-      "variants": [
-        "therapy for black women"
-      ],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        }
-      },
-      "scores": {
-        "striking": 20,
-        "can_be_one": 27.5
-      },
-      "score": 20,
-      "page": "/questions/therapy-for-black-professional-women-tennessee/"
     },
     {
       "query": "therapist near me",
@@ -1112,19 +809,31 @@
         "question": false,
         "gsc_position": 25,
         "gsc_impressions": 2,
-        "gsc_page": "https://www.hicksconsulting.org/",
-        "neighbour": {
-          "sim": 0.5,
-          "of": "black women therapist near me",
-          "why": "top 1 with 1 impressions"
-        }
+        "gsc_page": "https://www.hicksconsulting.org/"
       },
       "scores": {
         "striking": 15.4,
-        "can_be_one": 27.5
+        "can_be_one": 0
       },
       "score": 15.4,
       "page": "/questions/black-christian-therapist-near-me-cost/"
+    },
+    {
+      "query": "online therapy memphis",
+      "variants": [],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "gsc_position": 36.5,
+        "gsc_impressions": 2,
+        "gsc_page": "https://www.hicksconsulting.org/therapy/"
+      },
+      "scores": {
+        "striking": 6.3,
+        "can_be_one": 0
+      },
+      "score": 6.3,
+      "page": "/resources/guides/online-therapy-memphis-how-virtual-sessions-work/"
     }
   ]
 }
