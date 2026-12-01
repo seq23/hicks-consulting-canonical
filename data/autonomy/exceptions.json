@@ -1133,6 +1133,21 @@
       "createdAt": "2026-11-27T23:44:24.240Z",
       "blocksOtherWork": false,
       "clientActionRequired": false
+    },
+    {
+      "id": "exception-metadata-daily-031-1-1796100201723",
+      "candidateId": "daily-031-1",
+      "decision": "SKIPPED_UNSAFE_SEARCH_METADATA",
+      "findings": [
+        {
+          "code": "SEARCH_METADATA_UNRESOLVED",
+          "severity": "hard",
+          "route": "/resources/insights/why-transition-seasons-expose-the-parts-of-you-that-need-care-what-this-looks-like-in/"
+        }
+      ],
+      "createdAt": "2026-12-01T04:43:21.723Z",
+      "blocksOtherWork": false,
+      "clientActionRequired": false
     }
   ]
 }
