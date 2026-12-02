@@ -1163,6 +1163,20 @@
       "createdAt": "2026-12-02T12:29:05.411Z",
       "blocksOtherWork": false,
       "clientActionRequired": false
+    },
+    {
+      "id": "exception-continuity-insight-2027-01-26-15ee3ed36774-1796217351495",
+      "candidateId": "continuity-insight-2027-01-26-15ee3ed36774",
+      "decision": "SKIPPED_PROHIBITED_ACTION",
+      "findings": [
+        {
+          "code": "LOW_ADMISSION_SCORE",
+          "severity": "advisory"
+        }
+      ],
+      "createdAt": "2026-12-02T13:15:51.444Z",
+      "blocksOtherWork": false,
+      "clientActionRequired": false
     }
   ]
 }
