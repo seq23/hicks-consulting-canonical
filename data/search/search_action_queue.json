@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0.0",
-  "generatedAt": "2026-11-24T23:56:56.456Z",
+  "generatedAt": "2026-12-02T13:09:17.484Z",
   "policy": "Hicks may autonomously apply bounded technical/search-alignment repairs. Substantive clinical claims and unsupported treatment assertions are never auto-generated from competitor content.",
   "items": [
     {
@@ -13,9 +13,9 @@
       "evidence": {
         "groundedSiteSurfaced": null,
         "groundedProviderAnswered": false,
-        "gscImpressions": 10,
+        "gscImpressions": 11,
         "gscClicks": 0,
-        "gscAveragePosition": 10.4,
+        "gscAveragePosition": 10.18,
         "gscPages": [
           "/black-therapist-memphis/"
         ],
@@ -32,9 +32,9 @@
       "evidence": {
         "groundedSiteSurfaced": null,
         "groundedProviderAnswered": false,
-        "gscImpressions": 7,
+        "gscImpressions": 8,
         "gscClicks": 0,
-        "gscAveragePosition": 6.29,
+        "gscAveragePosition": 7.13,
         "gscPages": [
           "/black-therapist-memphis/"
         ],
@@ -53,9 +53,9 @@
       "evidence": {
         "groundedSiteSurfaced": null,
         "groundedProviderAnswered": false,
-        "gscImpressions": 6,
+        "gscImpressions": 2,
         "gscClicks": 0,
-        "gscAveragePosition": 5,
+        "gscAveragePosition": 5.5,
         "gscPages": [
           "/black-therapist-memphis/"
         ],
@@ -65,18 +65,20 @@
       "recommendedAction": "Observe or route to content/technical review; do not invent a ranking win."
     },
     {
-      "query": "african american therapist near me",
-      "primaryPage": "/black-therapist-memphis/",
+      "query": "addiction therapy near me",
+      "primaryPage": "/",
       "status": "OBSERVED",
-      "reasons": [],
+      "reasons": [
+        "AVERAGE_POSITION_OUTSIDE_TOP_10"
+      ],
       "evidence": {
         "groundedSiteSurfaced": null,
         "groundedProviderAnswered": false,
-        "gscImpressions": 3,
+        "gscImpressions": 4,
         "gscClicks": 0,
-        "gscAveragePosition": 8.33,
+        "gscAveragePosition": 36,
         "gscPages": [
-          "/black-therapist-memphis/"
+          "/"
         ],
         "competitorUrls": []
       },
@@ -107,20 +109,18 @@
       "recommendedAction": "Observe or route to content/technical review; do not invent a ranking win."
     },
     {
-      "query": "addiction therapy near me",
-      "primaryPage": "/",
+      "query": "african american therapist near me",
+      "primaryPage": "/black-therapist-memphis/",
       "status": "OBSERVED",
-      "reasons": [
-        "AVERAGE_POSITION_OUTSIDE_TOP_10"
-      ],
+      "reasons": [],
       "evidence": {
         "groundedSiteSurfaced": null,
         "groundedProviderAnswered": false,
         "gscImpressions": 3,
         "gscClicks": 0,
-        "gscAveragePosition": 41,
+        "gscAveragePosition": 8.67,
         "gscPages": [
-          "/"
+          "/black-therapist-memphis/"
         ],
         "competitorUrls": []
       },
@@ -164,33 +164,14 @@
     {
       "query": "black therapist near me",
       "primaryPage": "/black-therapist-memphis/",
-      "status": "UNKNOWN",
+      "status": "OBSERVED",
       "reasons": [],
       "evidence": {
         "groundedSiteSurfaced": null,
         "groundedProviderAnswered": false,
-        "gscImpressions": 0,
+        "gscImpressions": 5,
         "gscClicks": 0,
-        "gscAveragePosition": 0,
-        "gscPages": [],
-        "competitorUrls": []
-      },
-      "safeRepairEligible": false,
-      "recommendedAction": "Observe or route to content/technical review; do not invent a ranking win."
-    },
-    {
-      "query": "black therapists near me",
-      "primaryPage": "/",
-      "status": "WRONG_PAGE",
-      "reasons": [
-        "WRONG_HICKS_PAGE_RANKING"
-      ],
-      "evidence": {
-        "groundedSiteSurfaced": null,
-        "groundedProviderAnswered": false,
-        "gscImpressions": 1,
-        "gscClicks": 0,
-        "gscAveragePosition": 7,
+        "gscAveragePosition": 8.2,
         "gscPages": [
           "/black-therapist-memphis/"
         ],
@@ -210,11 +191,30 @@
       "evidence": {
         "groundedSiteSurfaced": null,
         "groundedProviderAnswered": false,
-        "gscImpressions": 2,
+        "gscImpressions": 1,
         "gscClicks": 0,
         "gscAveragePosition": 25,
         "gscPages": [
           "/"
+        ],
+        "competitorUrls": []
+      },
+      "safeRepairEligible": false,
+      "recommendedAction": "Observe or route to content/technical review; do not invent a ranking win."
+    },
+    {
+      "query": "african american grief counselors near me",
+      "primaryPage": "/black-therapist-memphis/",
+      "status": "OBSERVED",
+      "reasons": [],
+      "evidence": {
+        "groundedSiteSurfaced": null,
+        "groundedProviderAnswered": false,
+        "gscImpressions": 1,
+        "gscClicks": 0,
+        "gscAveragePosition": 10,
+        "gscPages": [
+          "/black-therapist-memphis/"
         ],
         "competitorUrls": []
       },
@@ -260,15 +260,17 @@
     {
       "query": "african american therapists near me",
       "primaryPage": "/black-therapist-memphis/",
-      "status": "UNKNOWN",
+      "status": "OBSERVED",
       "reasons": [],
       "evidence": {
         "groundedSiteSurfaced": null,
         "groundedProviderAnswered": false,
-        "gscImpressions": 0,
+        "gscImpressions": 1,
         "gscClicks": 0,
-        "gscAveragePosition": 0,
-        "gscPages": [],
+        "gscAveragePosition": 9,
+        "gscPages": [
+          "/black-therapist-memphis/"
+        ],
         "competitorUrls": []
       },
       "safeRepairEligible": false,
@@ -524,6 +526,23 @@
       "recommendedAction": "Observe or route to content/technical review; do not invent a ranking win."
     },
     {
+      "query": "black therapists near me",
+      "primaryPage": "/",
+      "status": "UNKNOWN",
+      "reasons": [],
+      "evidence": {
+        "groundedSiteSurfaced": null,
+        "groundedProviderAnswered": false,
+        "gscImpressions": 0,
+        "gscClicks": 0,
+        "gscAveragePosition": 0,
+        "gscPages": [],
+        "competitorUrls": []
+      },
+      "safeRepairEligible": false,
+      "recommendedAction": "Observe or route to content/technical review; do not invent a ranking win."
+    },
+    {
       "query": "black therapy near me",
       "primaryPage": "/black-therapist-memphis/",
       "status": "UNKNOWN",
@@ -562,17 +581,15 @@
     {
       "query": "black women therapist near me",
       "primaryPage": "/black-therapist-memphis/",
-      "status": "OBSERVED",
+      "status": "UNKNOWN",
       "reasons": [],
       "evidence": {
         "groundedSiteSurfaced": null,
         "groundedProviderAnswered": false,
-        "gscImpressions": 1,
+        "gscImpressions": 0,
         "gscClicks": 0,
-        "gscAveragePosition": 1,
-        "gscPages": [
-          "/black-therapist-memphis/"
-        ],
+        "gscAveragePosition": 0,
+        "gscPages": [],
         "competitorUrls": []
       },
       "safeRepairEligible": false,
@@ -869,17 +886,15 @@
     {
       "query": "therapy near me",
       "primaryPage": "/",
-      "status": "OBSERVED",
+      "status": "UNKNOWN",
       "reasons": [],
       "evidence": {
         "groundedSiteSurfaced": null,
         "groundedProviderAnswered": false,
-        "gscImpressions": 1,
+        "gscImpressions": 0,
         "gscClicks": 0,
-        "gscAveragePosition": 10,
-        "gscPages": [
-          "/"
-        ],
+        "gscAveragePosition": 0,
+        "gscPages": [],
         "competitorUrls": []
       },
       "safeRepairEligible": false,
@@ -1124,15 +1139,16 @@
       "evidence": {
         "groundedSiteSurfaced": null,
         "groundedProviderAnswered": false,
-        "gscImpressions": 179,
-        "gscClicks": 2,
-        "gscAveragePosition": 3.31,
+        "gscImpressions": 171,
+        "gscClicks": 3,
+        "gscAveragePosition": 3.16,
         "gscPages": [
           "/",
           "/about/",
           "/anxiety-therapist-memphis/",
           "/coaching/",
           "/contact/",
+          "/cookie-policy/",
           "/corporate-speaking/",
           "/faq/",
           "/groups/",
@@ -1157,9 +1173,9 @@
       "evidence": {
         "groundedSiteSurfaced": null,
         "groundedProviderAnswered": false,
-        "gscImpressions": 41,
+        "gscImpressions": 35,
         "gscClicks": 1,
-        "gscAveragePosition": 9.79,
+        "gscAveragePosition": 9.89,
         "gscPages": [
           "/black-therapist-memphis/",
           "/",
@@ -1183,9 +1199,9 @@
       "evidence": {
         "groundedSiteSurfaced": null,
         "groundedProviderAnswered": false,
-        "gscImpressions": 41,
+        "gscImpressions": 37,
         "gscClicks": 2,
-        "gscAveragePosition": 2.69,
+        "gscAveragePosition": 1.72,
         "gscPages": [
           "/",
           "/about/",
@@ -1194,33 +1210,6 @@
           "/groups/",
           "/intake-quiz/",
           "/resources/",
-          "/resources/articles/the-workplace-habits-that-keep-high-functioning-women-drained/",
-          "/therapy/"
-        ],
-        "competitorUrls": []
-      },
-      "safeRepairEligible": false,
-      "recommendedAction": "Observe or route to content/technical review; do not invent a ranking win."
-    },
-    {
-      "query": "hicks consulting llc",
-      "primaryPage": "/contact/",
-      "status": "CANNIBALIZATION_REVIEW",
-      "reasons": [
-        "MULTIPLE_HICKS_PAGES_FOR_QUERY"
-      ],
-      "evidence": {
-        "groundedSiteSurfaced": null,
-        "groundedProviderAnswered": false,
-        "gscImpressions": 13,
-        "gscClicks": 0,
-        "gscAveragePosition": 5.96,
-        "gscPages": [
-          "/",
-          "/coaching/",
-          "/corporate-speaking/",
-          "/groups/",
-          "/privacy-policy/",
           "/therapy/"
         ],
         "competitorUrls": []
@@ -1250,15 +1239,14 @@
       "primaryPage": "/",
       "status": "CANNIBALIZATION_REVIEW",
       "reasons": [
-        "MULTIPLE_HICKS_PAGES_FOR_QUERY",
-        "IMPRESSIONS_WITHOUT_CLICKS"
+        "MULTIPLE_HICKS_PAGES_FOR_QUERY"
       ],
       "evidence": {
         "groundedSiteSurfaced": null,
         "groundedProviderAnswered": false,
-        "gscImpressions": 20,
+        "gscImpressions": 19,
         "gscClicks": 0,
-        "gscAveragePosition": 7.91,
+        "gscAveragePosition": 8.59,
         "gscPages": [
           "/",
           "/black-therapist-memphis/"
@@ -1269,23 +1257,24 @@
       "recommendedAction": "Observe or route to content/technical review; do not invent a ranking win."
     },
     {
-      "query": "online therapy memphis",
-      "primaryPage": "/therapy/",
+      "query": "hicks consulting llc",
+      "primaryPage": "/contact/",
       "status": "CANNIBALIZATION_REVIEW",
       "reasons": [
-        "MULTIPLE_HICKS_PAGES_FOR_QUERY",
-        "AVERAGE_POSITION_OUTSIDE_TOP_10"
+        "MULTIPLE_HICKS_PAGES_FOR_QUERY"
       ],
       "evidence": {
         "groundedSiteSurfaced": null,
         "groundedProviderAnswered": false,
-        "gscImpressions": 11,
+        "gscImpressions": 9,
         "gscClicks": 0,
-        "gscAveragePosition": 18.92,
+        "gscAveragePosition": 4.08,
         "gscPages": [
-          "/questions/grief-counseling-memphis-online/",
-          "/questions/lcsw-therapist-memphis/",
-          "/resources/guides/online-therapy-memphis-how-virtual-sessions-work/",
+          "/",
+          "/coaching/",
+          "/corporate-speaking/",
+          "/faq/",
+          "/groups/",
           "/therapy/"
         ],
         "competitorUrls": []
@@ -1311,6 +1300,52 @@
       "recommendedAction": "Observe or route to content/technical review; do not invent a ranking win."
     },
     {
+      "query": "online therapy memphis",
+      "primaryPage": "/therapy/",
+      "status": "CANNIBALIZATION_REVIEW",
+      "reasons": [
+        "MULTIPLE_HICKS_PAGES_FOR_QUERY",
+        "AVERAGE_POSITION_OUTSIDE_TOP_10"
+      ],
+      "evidence": {
+        "groundedSiteSurfaced": null,
+        "groundedProviderAnswered": false,
+        "gscImpressions": 12,
+        "gscClicks": 0,
+        "gscAveragePosition": 23.04,
+        "gscPages": [
+          "/questions/grief-counseling-memphis-online/",
+          "/questions/lcsw-therapist-memphis/",
+          "/resources/guides/online-therapy-memphis-how-virtual-sessions-work/",
+          "/therapy/"
+        ],
+        "competitorUrls": []
+      },
+      "safeRepairEligible": false,
+      "recommendedAction": "Observe or route to content/technical review; do not invent a ranking win."
+    },
+    {
+      "query": "capacity for conflict",
+      "primaryPage": "/resources/insights/how-to-stop-confusing-capacity-with-obligation-how-it-shows-up-in-work-and-relationsh/",
+      "status": "OBSERVED",
+      "reasons": [
+        "AVERAGE_POSITION_OUTSIDE_TOP_10"
+      ],
+      "evidence": {
+        "groundedSiteSurfaced": null,
+        "groundedProviderAnswered": false,
+        "gscImpressions": 11,
+        "gscClicks": 0,
+        "gscAveragePosition": 64.64,
+        "gscPages": [
+          "/resources/insights/how-to-stop-confusing-capacity-with-obligation-how-it-shows-up-in-work-and-relationsh/"
+        ],
+        "competitorUrls": []
+      },
+      "safeRepairEligible": false,
+      "recommendedAction": "Observe or route to content/technical review; do not invent a ranking win."
+    },
+    {
       "query": "hicks training",
       "primaryPage": "/corporate-speaking/",
       "status": "CANNIBALIZATION_REVIEW",
@@ -1320,31 +1355,12 @@
       "evidence": {
         "groundedSiteSurfaced": null,
         "groundedProviderAnswered": false,
-        "gscImpressions": 10,
+        "gscImpressions": 6,
         "gscClicks": 0,
-        "gscAveragePosition": 6.89,
+        "gscAveragePosition": 6.9,
         "gscPages": [
           "/coaching/",
           "/corporate-speaking/"
-        ],
-        "competitorUrls": []
-      },
-      "safeRepairEligible": false,
-      "recommendedAction": "Observe or route to content/technical review; do not invent a ranking win."
-    },
-    {
-      "query": "black therapist",
-      "primaryPage": "/black-therapist-memphis/",
-      "status": "OBSERVED",
-      "reasons": [],
-      "evidence": {
-        "groundedSiteSurfaced": null,
-        "groundedProviderAnswered": false,
-        "gscImpressions": 2,
-        "gscClicks": 0,
-        "gscAveragePosition": 9,
-        "gscPages": [
-          "/black-therapist-memphis/"
         ],
         "competitorUrls": []
       },
@@ -1490,8 +1506,8 @@
       "recommendedAction": "Observe or route to content/technical review; do not invent a ranking win."
     },
     {
-      "query": "anxiety treatment memphis",
-      "primaryPage": "/anxiety-therapist-memphis/",
+      "query": "black therapist",
+      "primaryPage": "/black-therapist-memphis/",
       "status": "OBSERVED",
       "reasons": [
         "AVERAGE_POSITION_OUTSIDE_TOP_10"
@@ -1499,28 +1515,9 @@
       "evidence": {
         "groundedSiteSurfaced": null,
         "groundedProviderAnswered": false,
-        "gscImpressions": 1,
+        "gscImpressions": 4,
         "gscClicks": 0,
-        "gscAveragePosition": 25,
-        "gscPages": [
-          "/anxiety-therapist-memphis/"
-        ],
-        "competitorUrls": []
-      },
-      "safeRepairEligible": false,
-      "recommendedAction": "Observe or route to content/technical review; do not invent a ranking win."
-    },
-    {
-      "query": "black therapists",
-      "primaryPage": "/black-therapist-memphis/",
-      "status": "OBSERVED",
-      "reasons": [],
-      "evidence": {
-        "groundedSiteSurfaced": null,
-        "groundedProviderAnswered": false,
-        "gscImpressions": 1,
-        "gscClicks": 0,
-        "gscAveragePosition": 7,
+        "gscAveragePosition": 11.25,
         "gscPages": [
           "/black-therapist-memphis/"
         ],
@@ -1702,6 +1699,27 @@
       "recommendedAction": "Observe or route to content/technical review; do not invent a ranking win."
     },
     {
+      "query": "therapy for black executives",
+      "primaryPage": "/questions/therapy-for-black-professional-women-tennessee/",
+      "status": "OBSERVED",
+      "reasons": [
+        "AVERAGE_POSITION_OUTSIDE_TOP_10"
+      ],
+      "evidence": {
+        "groundedSiteSurfaced": null,
+        "groundedProviderAnswered": false,
+        "gscImpressions": 3,
+        "gscClicks": 0,
+        "gscAveragePosition": 35.33,
+        "gscPages": [
+          "/questions/therapy-for-black-professional-women-tennessee/"
+        ],
+        "competitorUrls": []
+      },
+      "safeRepairEligible": false,
+      "recommendedAction": "Observe or route to content/technical review; do not invent a ranking win."
+    },
+    {
       "query": "womens therapist",
       "primaryPage": "/",
       "status": "UNKNOWN",
@@ -1713,6 +1731,25 @@
         "gscClicks": 0,
         "gscAveragePosition": 0,
         "gscPages": [],
+        "competitorUrls": []
+      },
+      "safeRepairEligible": false,
+      "recommendedAction": "Observe or route to content/technical review; do not invent a ranking win."
+    },
+    {
+      "query": "yes difficult",
+      "primaryPage": "/resources/articles/when-you-keep-saying-yes/",
+      "status": "OBSERVED",
+      "reasons": [],
+      "evidence": {
+        "groundedSiteSurfaced": null,
+        "groundedProviderAnswered": false,
+        "gscImpressions": 2,
+        "gscClicks": 0,
+        "gscAveragePosition": 5,
+        "gscPages": [
+          "/resources/articles/when-you-keep-saying-yes/"
+        ],
         "competitorUrls": []
       },
       "safeRepairEligible": false,
@@ -1755,6 +1792,23 @@
     {
       "query": "anxiety therapist * * * *",
       "primaryPage": "/",
+      "status": "UNKNOWN",
+      "reasons": [],
+      "evidence": {
+        "groundedSiteSurfaced": null,
+        "groundedProviderAnswered": false,
+        "gscImpressions": 0,
+        "gscClicks": 0,
+        "gscAveragePosition": 0,
+        "gscPages": [],
+        "competitorUrls": []
+      },
+      "safeRepairEligible": false,
+      "recommendedAction": "Observe or route to content/technical review; do not invent a ranking win."
+    },
+    {
+      "query": "anxiety treatment memphis",
+      "primaryPage": "/anxiety-therapist-memphis/",
       "status": "UNKNOWN",
       "reasons": [],
       "evidence": {
@@ -1832,7 +1886,28 @@
         "groundedProviderAnswered": false,
         "gscImpressions": 1,
         "gscClicks": 0,
-        "gscAveragePosition": 7,
+        "gscAveragePosition": 10,
+        "gscPages": [
+          "/black-therapist-memphis/"
+        ],
+        "competitorUrls": []
+      },
+      "safeRepairEligible": false,
+      "recommendedAction": "Observe or route to content/technical review; do not invent a ranking win."
+    },
+    {
+      "query": "black therapists",
+      "primaryPage": "/black-therapist-memphis/",
+      "status": "OBSERVED",
+      "reasons": [
+        "AVERAGE_POSITION_OUTSIDE_TOP_10"
+      ],
+      "evidence": {
+        "groundedSiteSurfaced": null,
+        "groundedProviderAnswered": false,
+        "gscImpressions": 1,
+        "gscClicks": 0,
+        "gscAveragePosition": 11,
         "gscPages": [
           "/black-therapist-memphis/"
         ],
@@ -1997,19 +2072,15 @@
     {
       "query": "committed to recovery memphis tn",
       "primaryPage": "/",
-      "status": "OBSERVED",
-      "reasons": [
-        "AVERAGE_POSITION_OUTSIDE_TOP_10"
-      ],
+      "status": "UNKNOWN",
+      "reasons": [],
       "evidence": {
         "groundedSiteSurfaced": null,
         "groundedProviderAnswered": false,
-        "gscImpressions": 1,
+        "gscImpressions": 0,
         "gscClicks": 0,
-        "gscAveragePosition": 16,
-        "gscPages": [
-          "/"
-        ],
+        "gscAveragePosition": 0,
+        "gscPages": [],
         "competitorUrls": []
       },
       "safeRepairEligible": false,
@@ -2035,19 +2106,15 @@
     {
       "query": "consultant",
       "primaryPage": "/",
-      "status": "OBSERVED",
-      "reasons": [
-        "AVERAGE_POSITION_OUTSIDE_TOP_10"
-      ],
+      "status": "UNKNOWN",
+      "reasons": [],
       "evidence": {
         "groundedSiteSurfaced": null,
         "groundedProviderAnswered": false,
-        "gscImpressions": 1,
+        "gscImpressions": 0,
         "gscClicks": 0,
-        "gscAveragePosition": 12,
-        "gscPages": [
-          "/"
-        ],
+        "gscAveragePosition": 0,
+        "gscPages": [],
         "competitorUrls": []
       },
       "safeRepairEligible": false,
@@ -2192,17 +2259,15 @@
     {
       "query": "emotional wellness",
       "primaryPage": "/",
-      "status": "OBSERVED",
+      "status": "UNKNOWN",
       "reasons": [],
       "evidence": {
         "groundedSiteSurfaced": null,
         "groundedProviderAnswered": false,
-        "gscImpressions": 1,
+        "gscImpressions": 0,
         "gscClicks": 0,
-        "gscAveragePosition": 1,
-        "gscPages": [
-          "/"
-        ],
+        "gscAveragePosition": 0,
+        "gscPages": [],
         "competitorUrls": []
       },
       "safeRepairEligible": false,
@@ -2301,7 +2366,7 @@
       "evidence": {
         "groundedSiteSurfaced": null,
         "groundedProviderAnswered": false,
-        "gscImpressions": 1,
+        "gscImpressions": 4,
         "gscClicks": 0,
         "gscAveragePosition": 1,
         "gscPages": [
@@ -2383,6 +2448,28 @@
     {
       "query": "hicks strong",
       "primaryPage": "/",
+      "status": "WRONG_PAGE",
+      "reasons": [
+        "WRONG_HICKS_PAGE_RANKING",
+        "AVERAGE_POSITION_OUTSIDE_TOP_10"
+      ],
+      "evidence": {
+        "groundedSiteSurfaced": null,
+        "groundedProviderAnswered": false,
+        "gscImpressions": 1,
+        "gscClicks": 0,
+        "gscAveragePosition": 33,
+        "gscPages": [
+          "/emergency-crisis-notice/"
+        ],
+        "competitorUrls": []
+      },
+      "safeRepairEligible": false,
+      "recommendedAction": "Observe or route to content/technical review; do not invent a ranking win."
+    },
+    {
+      "query": "hicks's",
+      "primaryPage": "/",
       "status": "UNKNOWN",
       "reasons": [],
       "evidence": {
@@ -2392,25 +2479,6 @@
         "gscClicks": 0,
         "gscAveragePosition": 0,
         "gscPages": [],
-        "competitorUrls": []
-      },
-      "safeRepairEligible": false,
-      "recommendedAction": "Observe or route to content/technical review; do not invent a ranking win."
-    },
-    {
-      "query": "hicks's",
-      "primaryPage": "/",
-      "status": "OBSERVED",
-      "reasons": [],
-      "evidence": {
-        "groundedSiteSurfaced": null,
-        "groundedProviderAnswered": false,
-        "gscImpressions": 1,
-        "gscClicks": 0,
-        "gscAveragePosition": 1,
-        "gscPages": [
-          "/"
-        ],
         "competitorUrls": []
       },
       "safeRepairEligible": false,
@@ -3145,27 +3213,6 @@
       "recommendedAction": "Observe or route to content/technical review; do not invent a ranking win."
     },
     {
-      "query": "therapy for black executives",
-      "primaryPage": "/questions/therapy-for-black-professional-women-tennessee/",
-      "status": "OBSERVED",
-      "reasons": [
-        "AVERAGE_POSITION_OUTSIDE_TOP_10"
-      ],
-      "evidence": {
-        "groundedSiteSurfaced": null,
-        "groundedProviderAnswered": false,
-        "gscImpressions": 2,
-        "gscClicks": 0,
-        "gscAveragePosition": 40.5,
-        "gscPages": [
-          "/questions/therapy-for-black-professional-women-tennessee/"
-        ],
-        "competitorUrls": []
-      },
-      "safeRepairEligible": false,
-      "recommendedAction": "Observe or route to content/technical review; do not invent a ranking win."
-    },
-    {
       "query": "tracie hicks",
       "primaryPage": "/",
       "status": "UNKNOWN",
@@ -3251,25 +3298,6 @@
         "gscClicks": 0,
         "gscAveragePosition": 0,
         "gscPages": [],
-        "competitorUrls": []
-      },
-      "safeRepairEligible": false,
-      "recommendedAction": "Observe or route to content/technical review; do not invent a ranking win."
-    },
-    {
-      "query": "yes difficult",
-      "primaryPage": "/resources/articles/when-you-keep-saying-yes/",
-      "status": "OBSERVED",
-      "reasons": [],
-      "evidence": {
-        "groundedSiteSurfaced": null,
-        "groundedProviderAnswered": false,
-        "gscImpressions": 2,
-        "gscClicks": 0,
-        "gscAveragePosition": 5,
-        "gscPages": [
-          "/resources/articles/when-you-keep-saying-yes/"
-        ],
         "competitorUrls": []
       },
       "safeRepairEligible": false,
