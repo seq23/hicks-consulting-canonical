@@ -1177,6 +1177,21 @@
       "createdAt": "2026-12-02T13:15:51.444Z",
       "blocksOtherWork": false,
       "clientActionRequired": false
+    },
+    {
+      "id": "exception-metadata-daily-031-4-1796316001860",
+      "candidateId": "daily-031-4",
+      "decision": "SKIPPED_UNSAFE_SEARCH_METADATA",
+      "findings": [
+        {
+          "code": "SEARCH_METADATA_UNRESOLVED",
+          "severity": "hard",
+          "route": "/resources/insights/why-transition-seasons-expose-the-parts-of-you-that-need-care-a-gentler-truth-to-cons/"
+        }
+      ],
+      "createdAt": "2026-12-03T16:40:01.860Z",
+      "blocksOtherWork": false,
+      "clientActionRequired": false
     }
   ]
 }
