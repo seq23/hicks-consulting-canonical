@@ -1192,6 +1192,21 @@
       "createdAt": "2026-12-03T16:40:01.860Z",
       "blocksOtherWork": false,
       "clientActionRequired": false
+    },
+    {
+      "id": "exception-metadata-daily-031-5-1796421823069",
+      "candidateId": "daily-031-5",
+      "decision": "SKIPPED_UNSAFE_SEARCH_METADATA",
+      "findings": [
+        {
+          "code": "SEARCH_METADATA_UNRESOLVED",
+          "severity": "hard",
+          "route": "/resources/insights/why-transition-seasons-expose-the-parts-of-you-that-need-care-next-step-reflection/"
+        }
+      ],
+      "createdAt": "2026-12-04T22:03:43.069Z",
+      "blocksOtherWork": false,
+      "clientActionRequired": false
     }
   ]
 }
