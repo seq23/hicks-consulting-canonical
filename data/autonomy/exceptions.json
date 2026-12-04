@@ -1207,6 +1207,20 @@
       "createdAt": "2026-12-04T22:03:43.069Z",
       "blocksOtherWork": false,
       "clientActionRequired": false
+    },
+    {
+      "id": "exception-continuity-article-2027-01-26-faa4a5d6208f-1796424231032",
+      "candidateId": "continuity-article-2027-01-26-faa4a5d6208f",
+      "decision": "SKIPPED_PROHIBITED_ACTION",
+      "findings": [
+        {
+          "code": "LOW_ADMISSION_SCORE",
+          "severity": "advisory"
+        }
+      ],
+      "createdAt": "2026-12-04T22:43:50.965Z",
+      "blocksOtherWork": false,
+      "clientActionRequired": false
     }
   ]
 }

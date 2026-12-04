@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-02T13:15:49.333Z",
-  "runId": "2026-12-02T13-15-43-595Z",
+  "generatedAt": "2026-12-04T22:43:48.459Z",
+  "runId": "2026-12-04T22-43-43-438Z",
   "mode": "external",
-  "externalSignalCount": 32,
+  "externalSignalCount": 45,
   "fallbackSignalCount": 7,
   "enabledSourceCount": 7,
   "stoppedSourceCount": 3,
@@ -17,8 +17,8 @@
       "url": "https://www.reddit.com/search.rss?q=Black%20women%20burnout%20therapy&sort=new",
       "status": "degraded",
       "httpStatus": 404,
-      "startedAt": "2026-12-02T13:15:43.596Z",
-      "finishedAt": "2026-12-02T13:15:43.793Z",
+      "startedAt": "2026-12-04T22:43:43.438Z",
+      "finishedAt": "2026-12-04T22:43:43.564Z",
       "signalCount": 0
     },
     {
@@ -27,8 +27,8 @@
       "url": "https://www.reddit.com/search.rss?q=AI%20anxiety%20mental%20health&sort=new",
       "status": "degraded",
       "httpStatus": 429,
-      "startedAt": "2026-12-02T13:15:44.293Z",
-      "finishedAt": "2026-12-02T13:15:44.348Z",
+      "startedAt": "2026-12-04T22:43:44.064Z",
+      "finishedAt": "2026-12-04T22:43:44.083Z",
       "signalCount": 0
     },
     {
@@ -37,8 +37,8 @@
       "url": "https://www.reddit.com/search.rss?q=Gen%20Z%20mental%20health%20therapy&sort=new",
       "status": "degraded",
       "httpStatus": 429,
-      "startedAt": "2026-12-02T13:15:44.848Z",
-      "finishedAt": "2026-12-02T13:15:44.902Z",
+      "startedAt": "2026-12-04T22:43:44.583Z",
+      "finishedAt": "2026-12-04T22:43:44.603Z",
       "signalCount": 0
     },
     {
@@ -47,8 +47,8 @@
       "url": "https://www.youtube.com/feeds/videos.xml?search_query=Black%20women%20burnout%20therapy",
       "status": "degraded",
       "httpStatus": 400,
-      "startedAt": "2026-12-02T13:15:45.402Z",
-      "finishedAt": "2026-12-02T13:15:45.489Z",
+      "startedAt": "2026-12-04T22:43:45.103Z",
+      "finishedAt": "2026-12-04T22:43:45.139Z",
       "signalCount": 0
     },
     {
@@ -57,8 +57,8 @@
       "url": "https://news.google.com/rss/search?q=workplace%20mental%20health%20training%20emotional%20intelligence",
       "status": "ok",
       "httpStatus": 200,
-      "startedAt": "2026-12-02T13:15:45.989Z",
-      "finishedAt": "2026-12-02T13:15:46.445Z",
+      "startedAt": "2026-12-04T22:43:45.639Z",
+      "finishedAt": "2026-12-04T22:43:46.228Z",
       "signalCount": 15
     },
     {
@@ -67,9 +67,9 @@
       "url": "https://news.google.com/rss/search?q=faith%20centered%20therapy%20emotional%20healing",
       "status": "ok",
       "httpStatus": 200,
-      "startedAt": "2026-12-02T13:15:46.946Z",
-      "finishedAt": "2026-12-02T13:15:48.209Z",
-      "signalCount": 2
+      "startedAt": "2026-12-04T22:43:46.729Z",
+      "finishedAt": "2026-12-04T22:43:47.248Z",
+      "signalCount": 15
     },
     {
       "id": "stackexchange_interpersonal_forum",
@@ -77,8 +77,8 @@
       "url": "https://interpersonal.stackexchange.com/feeds",
       "status": "ok",
       "httpStatus": 200,
-      "startedAt": "2026-12-02T13:15:48.709Z",
-      "finishedAt": "2026-12-02T13:15:48.832Z",
+      "startedAt": "2026-12-04T22:43:47.749Z",
+      "finishedAt": "2026-12-04T22:43:47.958Z",
       "signalCount": 15
     },
     {
@@ -87,8 +87,8 @@
       "status": "stopped",
       "namedStop": "SOURCE_DISABLED_BY_CONFIGURATION",
       "stopReason": "No stable no-auth RSS/API endpoint approved for scheduled production ingestion. Keep as manual research lane until adapter exists.",
-      "startedAt": "2026-12-02T13:15:49.332Z",
-      "finishedAt": "2026-12-02T13:15:49.332Z",
+      "startedAt": "2026-12-04T22:43:48.458Z",
+      "finishedAt": "2026-12-04T22:43:48.458Z",
       "signalCount": 0
     },
     {
@@ -97,8 +97,8 @@
       "status": "stopped",
       "namedStop": "SOURCE_DISABLED_BY_CONFIGURATION",
       "stopReason": "No no-auth production-safe source. Requires API/secrets or manual research; not used in cron.",
-      "startedAt": "2026-12-02T13:15:49.332Z",
-      "finishedAt": "2026-12-02T13:15:49.332Z",
+      "startedAt": "2026-12-04T22:43:48.458Z",
+      "finishedAt": "2026-12-04T22:43:48.458Z",
       "signalCount": 0
     },
     {
@@ -107,8 +107,8 @@
       "status": "stopped",
       "namedStop": "SOURCE_DISABLED_BY_CONFIGURATION",
       "stopReason": "No approved no-auth scheduled ingestion endpoint. Keep as manual trend review lane.",
-      "startedAt": "2026-12-02T13:15:49.332Z",
-      "finishedAt": "2026-12-02T13:15:49.332Z",
+      "startedAt": "2026-12-04T22:43:48.458Z",
+      "finishedAt": "2026-12-04T22:43:48.458Z",
       "signalCount": 0
     }
   ]
