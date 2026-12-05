@@ -13,9 +13,10 @@ Read `~/Brains/friends.md` before any work (business facts, priorities, voice, s
 **Nothing paid.** Owner instruction, 11 Oct 2026: *"nothing should be paid … cut the probes and
 make them free."*
 
-- Every model call goes through `scripts/llm/free_router.mjs`, on the $0/$0 models in
-  `config/llm_routing.json`, with `max_cost_usd: 0` and no paid fallback. No script names its own
-  model and no workflow passes one.
+- Every model call goes through `scripts/llm/free_router.mjs`, which reads the model plan (boss-os
+  `src/shared/models/chains.json`, kind 4) through the shared reader `search-loop/free-reader`, $0
+  lanes only. `config/llm_routing.json` keeps `max_cost_usd: 0` and no paid fallback, and lists no
+  models of its own. No script names its own model and no workflow passes one.
 - The one lane that cannot be made free — OpenRouter's per-request-billed web plugin in
   `scripts/search/live_query_observer.mjs` — has no schedule. It runs only when a person
   dispatches `.github/workflows/paid-citation-probe.yml` with `confirm_paid: true`.

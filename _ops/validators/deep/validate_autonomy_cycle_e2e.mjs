@@ -23,6 +23,8 @@ try {
   // fixture needs it and the config it reads, or the cycle cannot even load.
   copyDir('scripts/llm', 'scripts/llm');
   copyDir('config', 'config');
+  // ...and the router imports the shared free reader, so packages resolve from the repo.
+  fs.symlinkSync(path.join(repo, 'node_modules'), path.join(temp, 'node_modules'), 'dir');
   fs.mkdirSync(path.join(temp, 'config'), { recursive: true });
   fs.cpSync(path.join(repo, 'config/demand_phrasings.json'), path.join(temp, 'config/demand_phrasings.json'));
   copyDir('pages/resources/articles/why-high-achieving-women-sometimes-mistake-numbness-for-maturity', 'pages/resources/articles/why-high-achieving-women-sometimes-mistake-numbness-for-maturity');
@@ -156,6 +158,16 @@ function buildRepairSandbox({ minimumWords, repairPayload }) {
   fs.cpSync(path.join(repo, 'scripts/lib'), path.join(dir, 'scripts/lib'), { recursive: true });
   fs.cpSync(path.join(repo, 'scripts/llm'), path.join(dir, 'scripts/llm'), { recursive: true });
   fs.cpSync(path.join(repo, 'config'), path.join(dir, 'config'), { recursive: true });
+  // The router imports the shared free reader (search-loop/free-reader), so the sandbox
+  // resolves packages from the repo's own node_modules, and reads a stub model plan
+  // whose kind 4 runs only the openrouter_free lane the loopback stub answers.
+  fs.symlinkSync(path.join(repo, 'node_modules'), path.join(dir, 'node_modules'), 'dir');
+  fs.writeFileSync(path.join(dir, 'test-plan.json'), JSON.stringify({
+    version: 1, cooldownMinutes: 1, geminiKeyPool: ['E2E_UNSET_GEMINI_KEY'],
+    models: { gemini_free: ['gemini-test'], openrouter_free: ['test/stub-model:free'], workers_ai: '@cf/test' },
+    lanes: { gemini_free: { pay: 'free' }, openrouter_free: { pay: 'free' } },
+    kinds: { 4: { name: 'public_bulk', order: [{ lane: 'openrouter_free' }] } }
+  }));
   fs.mkdirSync(path.join(dir, 'config'), { recursive: true });
   fs.cpSync(path.join(repo, 'config/demand_phrasings.json'), path.join(dir, 'config/demand_phrasings.json'));
   fs.cpSync(path.join(repo, 'pages/resources/articles/why-high-achieving-women-sometimes-mistake-numbness-for-maturity'), path.join(dir, 'pages/resources/articles/why-high-achieving-women-sometimes-mistake-numbness-for-maturity'), { recursive: true });
@@ -211,11 +223,12 @@ async function runRepairScenario({ minimumWords, repairPayload, cycles, maxAttem
         cwd: dir,
         env: {
           ...process.env,
-          // The drafting lane goes through scripts/llm/free_router.mjs now, which
-          // takes its endpoint from config/llm_routing.json and accepts an
-          // override only on loopback. That is how this stub is reached; there
-          // is no longer any way to point it at a real provider.
+          // The drafting lane goes through scripts/llm/free_router.mjs, which reads
+          // the model plan through search-loop/free-reader. Its test seam accepts a
+          // loopback endpoint only and refuses every other request, so this stub is
+          // the only thing the cycle can reach; the plan is the sandbox's stub plan.
           FREE_ROUTER_TEST_ENDPOINT: `http://127.0.0.1:${port}/v1/chat/completions`,
+          FREE_ROUTER_TEST_PLAN: path.join(dir, 'test-plan.json'),
           OPENROUTER_API_KEY: 'stub',
           LLM_FIXTURE_PATH: '', AUTONOMY_CLOCK: '2026-08-06T22:00:00.000Z',
           AUTONOMY_MAX_ITEMS: '1', AUTONOMY_MAX_ATTEMPTS: String(maxAttempts)

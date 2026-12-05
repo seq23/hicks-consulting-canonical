@@ -30,9 +30,9 @@ function extractJson(text) {
  * could have put this loop on a paid model with nothing in the repo to catch
  * it.
  *
- * Every call now goes through scripts/llm/free_router.mjs: $0/$0 models from
- * config/llm_routing.json, provider.max_price 0 on every request, usage.cost
- * read back and a non-zero cost thrown. LLM_FIXTURE_PATH still short-circuits
+ * Every call now goes through scripts/llm/free_router.mjs: the model plan's
+ * kind 4 $0 lanes (boss-os chains.json, via search-loop/free-reader), and a
+ * reported cost or an off-plan model throws PaidCostError. LLM_FIXTURE_PATH still short-circuits
  * the whole thing for tests, as before.
  */
 export function providerConfigured(env = process.env) {
@@ -45,7 +45,7 @@ export async function generateStructuredDraft({ candidate, brandContext, sourceC
     const fixture = path.resolve(ROOT, env.LLM_FIXTURE_PATH);
     return JSON.parse(fs.readFileSync(fixture, 'utf8'));
   }
-  if (!providerConfigured(env)) throw new Error('LLM provider is not configured. Set OPENROUTER_API_KEY; the model comes from config/llm_routing.json, never from the environment.');
+  if (!providerConfigured(env)) throw new Error('LLM provider is not configured. Set OPENROUTER_API_KEY; the model comes from the model plan (boss-os chains.json), never from the environment.');
   const system = [
     'You create source-aware educational resources for Hicks Consulting.',
     'Return one JSON object only. Do not use markdown fences.',
