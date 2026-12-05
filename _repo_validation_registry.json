@@ -692,6 +692,20 @@
       "enabled": true,
       "scope": ".github/workflows/*.yml and .github/scripts/*.sh: every git push from CI",
       "rationale": "18 Nov 2026: p-n-p's Daily Authority Cycle went red on a bare `git push` after main moved (rejected, fetch first); nine workflows here had the same shape. This fails on any push from CI with no pull --rebase and retry loop (force pushes to a job's own branch and tag pushes are exempt), and proves itself on the pre-fix shape every run."
+    },
+    {
+      "id": "model-plan",
+      "npmScript": "validate:model-plan",
+      "entrypoint": "node_modules/search-loop/bin/model-call-check.mjs",
+      "severity": "HARD_FAIL",
+      "blocksRelease": true,
+      "group": "agency-search",
+      "owner": "site-operations",
+      "ciInvocation": "MATRIX_ONLY",
+      "findingProtocol": "VALIDATION_FINDING",
+      "enabled": true,
+      "scope": "every tracked code and config file; exceptions in model-plan.allow.json",
+      "rationale": "One model plan (her ruling 4 Dec 2026, model plan draft 3): no model id or direct provider call outside model-plan.allow.json, read by search-loop's model-call-check (v1.19.1). Zero files scanned, an unreadable allowlist or a stale glob is a named stop, never a pass."
     }
   ]
 }
