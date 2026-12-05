@@ -2,13 +2,13 @@
   "schema": "search-loop-week-v1",
   "week": "2026-W49",
   "site": "hicksconsulting.org",
-  "generated_at": "2026-12-04T21:15:58.825Z",
+  "generated_at": "2026-12-05T20:57:26.014Z",
   "state": "running",
   "published": 0,
   "indexed": 18,
   "pace": 1,
   "ai_visitors": 0,
-  "ai_bot_hits": 1278,
+  "ai_bot_hits": 1302,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
   "wins": 0,
   "undone": 0,
@@ -22,6 +22,7 @@
     "why": "down from 12 to 10: Google impressions fell to 877 in the last 28 days from 1231 in the 28 before"
   },
   "notes": [
+    "not read: AI answer misses (Boss OS does not know hicksconsulting.org (HTTP 404)); could not tell this run",
     "BUILD held by the cap: 18 live engine page(s), cap 10 (down from 12 to 10: Google impressions fell to 877 in the last 28 days from 1231 in the 28 before); 1 more page(s) today would have gone over it, those searches stay queued",
     "CHECK: published pages are frozen on this site; checkpoints are recorded, no page is strengthened, undone or merged"
   ],
@@ -51,5 +52,17 @@
     "weight_changes": [],
     "competition": "not read: no BRAVE_SEARCH_API_KEY"
   },
-  "run_url": "https://github.com/seq23/hicks-consulting-canonical/actions/runs/47426700049"
+  "ai_misses": {
+    "read": "not read: Boss OS does not know hicksconsulting.org (HTTP 404)",
+    "week": null,
+    "misses": 0,
+    "strengthened": [],
+    "new_candidates": [],
+    "skipped": [],
+    "rejected": [],
+    "could_not_tell": 1
+  },
+  "comparison": "not read: FIND has not run since v1.16.0",
+  "seeds": "not read: this site has no seeds in its config",
+  "run_url": "https://github.com/seq23/hicks-consulting-canonical/actions/runs/47568358389"
 }
