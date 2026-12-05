@@ -1,6 +1,6 @@
 name: Search Loop
 
-# The shared search growth engine (seq23/search-loop @v1, v1.3.0 or later), owner ruling 1 Nov 2026:
+# The shared search growth engine (seq23/search-loop, pinned exactly @v1.18.0: the shared model plan picks the free model), owner ruling 1 Nov 2026:
 # find easy searches weekly, publish gated question pages daily under /questions/
 # on hicksconsulting.org, check every page at 2/4/8 weeks, strengthen / undo /
 # merge, and upload the weekly report artifact "search-loop-week".
@@ -41,21 +41,22 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # The config check runs at v1.12.0 (validate only: it never publishes, so the pin below
-  # that holds published pages steady does not apply to it). The config and routing are committed, so it needs no site setup.
+  # Both jobs run v1.18.0 (5 Dec 2026). Published pages stay untouched by the engine itself:
+  # hicksconsulting.org is in its FROZEN_SITES list (keyed by host), not by an old pin.
+  # The config check needs no site setup (the config is committed).
   config-check:
     if: github.event_name == 'pull_request'
-    uses: seq23/search-loop/.github/workflows/search-loop.yml@v1.12.0
+    uses: seq23/search-loop/.github/workflows/search-loop.yml@v1.18.0
     with:
-      engine_ref: v1.12.0
+      engine_ref: v1.18.0
       stage: validate
 
   search-loop:
     if: github.event_name != 'pull_request'
-    uses: seq23/search-loop/.github/workflows/search-loop.yml@56a1b11eb0262dd00dd4c379db7ff45dfebde4b6
+    uses: seq23/search-loop/.github/workflows/search-loop.yml@v1.18.0
     with:
       open_loops_business: friends
-      engine_ref: v1.7.0
+      engine_ref: v1.18.0
       stage: ${{ inputs.stage || 'auto' }}
       setup_command: npm ci && npm run build && node scripts/publishing/write_calendar_slots.mjs --reserved-only && node .github/scripts/search_loop_site_view.mjs make
       commit_command: bash .github/scripts/search_loop_commit.sh
