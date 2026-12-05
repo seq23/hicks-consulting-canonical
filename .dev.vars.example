@@ -7,11 +7,8 @@ GITHUB_REPOSITORY=owner/hicks-consulting-canonical
 GITHUB_BRANCH=main
 INQUIRY_SHARED_SECRET=replace_with_long_random_secret
 
-# Autonomous drafting provider
-LLM_PROVIDER=openai_compatible
-LLM_API_URL=https://provider.example/v1/chat/completions
-LLM_API_KEY=replace_with_provider_key
-LLM_MODEL=replace_with_model_id
+# Autonomous drafting runs in GitHub Actions through scripts/llm/free_router.mjs (the model plan's
+# $0 lanes); it needs no Worker variable. Its keys are OPENROUTER_API_KEY and GEMINI_API_KEY.
 
 # Publication notification (Resend path)
 RESEND_API_KEY=replace_with_resend_key

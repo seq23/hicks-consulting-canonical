@@ -25,12 +25,14 @@ The browser must never receive this token.
 
 ## 2. LLM drafting provider
 
-Configure GitHub Actions secrets:
+The drafting lane never names a model or an endpoint. `scripts/llm/free_router.mjs` reads the
+model plan (boss-os `src/shared/models/chains.json`, kind 4) through `search-loop/free-reader` and
+uses only its $0 lanes. The drafting steps in `social-ingestion.yml` and `autonomy-cycle.yml` pass
+only the lanes' keys:
 
-- `LLM_API_URL`
-- `LLM_API_KEY`
-- `LLM_MODEL`
-- optional `LLM_PROVIDER` (`openai_compatible` default or `anthropic`)
+- `OPENROUTER_API_KEY` (required: without it the cycle records `LLM_PROVIDER_NOT_CONFIGURED`)
+- `GEMINI_API_KEY`, from the vetted no-billing secret `SEARCH_LOOP_GEMINI_API_KEY` (the plan's
+  `gemini_free` lane; `npm run validate:zero-paid-llm` refuses any other Gemini secret)
 
 Run a controlled cycle with one low-risk fixture or admitted candidate. Verify:
 

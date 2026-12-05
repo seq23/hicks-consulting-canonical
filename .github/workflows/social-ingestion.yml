@@ -58,10 +58,10 @@ jobs:
       - name: Draft, validate, repair, and assign existing cadence slots
         run: npm run autonomy:cycle
         env:
-          LLM_PROVIDER: ${{ secrets.LLM_PROVIDER }}
-          LLM_API_URL: ${{ secrets.LLM_API_URL }}
-          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
-          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          # The model plan's $0 lanes (search-loop/free-reader, via scripts/llm/free_router.mjs):
+          # the router picks the model; these are only its keys. Gemini is the vetted no-billing key.
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.SEARCH_LOOP_GEMINI_API_KEY }}
 
       - run: npm run build
 

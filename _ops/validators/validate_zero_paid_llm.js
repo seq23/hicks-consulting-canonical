@@ -25,9 +25,11 @@
  *   D. a probe lane workflow has a schedule, lacks confirm_paid (default
  *      false), or lacks the refusing named-stop step; any other workflow
  *      invokes a probe script or sets CONFIRM_PAID;
- *   E. a scheduled workflow passes a model key other than OPENROUTER_API_KEY,
- *      or passes OPENROUTER_API_KEY anywhere but a step that runs a registered
- *      free-router consumer.
+ *   E. a scheduled workflow passes a model key other than OPENROUTER_API_KEY
+ *      and the vetted no-billing Gemini key (secrets.SEARCH_LOOP_GEMINI_API_KEY
+ *      as GEMINI_API_KEY, the model plan's geminiKeyPool name), or passes either
+ *      anywhere but a step that runs a registered free-router consumer or the
+ *      search-loop engine.
  *   F. the real router, on a stub plan and a stubbed provider, does not end in
  *      the named stops (NO_FREE_MODEL, FREE_MODEL_KEY_MISSING,
  *      MODEL_PLAN_UNREADABLE), or does not throw PaidCostError on a reported
@@ -168,6 +170,40 @@ function stepOf(lines, i) {
   return null;
 }
 
+// The model plan's gemini_free lane is $0 only with the vetted no-billing key: the one line
+// `GEMINI_API_KEY: ${{ secrets.SEARCH_LOOP_GEMINI_API_KEY }}`, in an engine caller or inside a step
+// that runs a registered free-router consumer. Any other Gemini/OpenAI/Anthropic/Perplexity key
+// (secrets.GEMINI_API_KEY included: it is not the vetted key), or that line in any other step, is
+// returned as the offending key name.
+const VETTED_GEMINI = /^\s+GEMINI_API_KEY:\s*\$\{\{\s*secrets\.SEARCH_LOOP_GEMINI_API_KEY\s*\}\}\s*$/;
+const runsConsumer = (step) => Boolean(step) && consumerTokens.some((t) => invokes(step, t) || step.includes(t));
+function nonRouterKey(text, engineCaller) {
+  const lines = text.split('\n');
+  const kept = lines.filter((l, i) => !(VETTED_GEMINI.test(l) && (engineCaller || runsConsumer(stepOf(lines, i))))).join('\n');
+  const m = kept.match(OTHER_MODEL_KEYS);
+  return m ? m[1] : null;
+}
+
+// Gemini-key self-test: the real nonRouterKey() on synthetic steps, so a rule loosened to the
+// unvetted secret or to any step (or tightened so the drafting lane loses its plan key) fails.
+{
+  const step = (run, secret) => ['jobs:', '  a:', '    steps:', `      - run: ${run}`, '        env:', `          GEMINI_API_KEY: \${{ secrets.${secret} }}`].join('\n');
+  const consumerRun = consumerTokens.find((t) => /\.m?js$/.test(t)) ? `node ${consumerTokens.find((t) => /\.m?js$/.test(t))}` : null;
+  if (!consumerRun) fail('gemini-key self-test: no registered free-router consumer to test with');
+  else {
+    const cases = [
+      [step(consumerRun, 'SEARCH_LOOP_GEMINI_API_KEY'), false, null],
+      [step(consumerRun, 'GEMINI_API_KEY'), false, 'GEMINI_API_KEY'],
+      [step('npm run build', 'SEARCH_LOOP_GEMINI_API_KEY'), false, 'GEMINI_API_KEY'],
+      [step('npm run build', 'SEARCH_LOOP_GEMINI_API_KEY'), true, null],
+    ];
+    for (const [text, eng, want] of cases) {
+      const got = nonRouterKey(text, eng);
+      if (got !== want) fail(`gemini-key self-test: expected ${want} for ${text.split('\n')[3].trim()} / ${text.split('\n')[5].trim()} (engine ${eng}), got ${got}`);
+    }
+  }
+}
+
 // Engine-ref self-test: the real isEngineCall() and ENGINE_CALLER on synthetic callers, so a
 // rule loosened to another repo, path, branch or short sha (or tightened back to tags only) fails.
 {
@@ -203,13 +239,10 @@ for (const wf of wfs) {
   if (/CONFIRM_PAID/.test(text)) fail(`${wf} sets CONFIRM_PAID outside a probe lane workflow`);
   if (!scheduled) continue;
   if (PAID_MODEL_SLUG.test(text.split('\n').filter((l) => !/^\s*#/.test(l)).join('\n'))) fail(`${wf} is scheduled and names a paid model (${text.match(PAID_MODEL_SLUG)[1]})`);
-  // The search-loop engine's Gemini lane is $0 only with the vetted no-billing key: the one line
-  // `GEMINI_API_KEY: ${{ secrets.SEARCH_LOOP_GEMINI_API_KEY }}` in an engine caller is that lane.
-  // Any other Gemini/OpenAI/Anthropic/Perplexity key, or that line outside an engine caller, fails.
   const engineCheckout = ENGINE_CHECKOUT.test(text) && engineConsumers.some((c) => invokes(text, c.script));
   const engineCaller = engineCheckout || ENGINE_CALLER.test(text);
-  const keyText = engineCaller ? text.split('\n').filter((l) => !/^\s+GEMINI_API_KEY:\s*\$\{\{\s*secrets\.SEARCH_LOOP_GEMINI_API_KEY\s*\}\}\s*$/.test(l)).join('\n') : text;
-  if (OTHER_MODEL_KEYS.test(keyText)) fail(`${wf} is scheduled and passes a non-router model key (${keyText.match(OTHER_MODEL_KEYS)[1]})`);
+  const badKey = nonRouterKey(text, engineCaller);
+  if (badKey) fail(`${wf} is scheduled and passes a non-router model key (${badKey})`);
   const lines = text.split('\n');
   lines.forEach((line, i) => {
     if (!/OPENROUTER_API_KEY/.test(line) || /^\s*#/.test(line)) return;
