@@ -117,5 +117,8 @@
     "validate:sitemap-ledger-integrity": "node _ops/validators/validate_sitemap_ledger_integrity.js",
     "validate:velocity-immutability": "node _ops/validators/deep/validate_velocity_immutability.js",
     "validate:clarity-scope": "node _ops/validators/validate_clarity_scope.js"
+  },
+  "dependencies": {
+    "search-loop": "github:seq23/search-loop#v1.18.0"
   }
 }

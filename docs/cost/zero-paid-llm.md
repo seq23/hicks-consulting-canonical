@@ -8,7 +8,7 @@ i10). **Nothing paid.**
 
 | Call site | Ran | Model / provider | What it did | Now |
 |---|---|---|---|---|
-| `scripts/autonomy/lib/llm_provider.mjs` via `scripts/autonomy/run_cycle.mjs` (`autonomy-cycle.yml`, `social-ingestion.yml`) | daily + on dispatch | whatever `secrets.LLM_API_URL` / `secrets.LLM_MODEL` named, OpenAI-compatible **or Anthropic** | drafts structured educational resources and repairs failed drafts | **Free.** Every call goes through `scripts/llm/free_router.mjs`. The model, the endpoint and the price ceiling come from `config/llm_routing.json`; the environment supplies only `OPENROUTER_API_KEY` |
+| `scripts/autonomy/lib/llm_provider.mjs` via `scripts/autonomy/run_cycle.mjs` (`autonomy-cycle.yml`, `social-ingestion.yml`) | daily + on dispatch | whatever `secrets.LLM_API_URL` / `secrets.LLM_MODEL` named, OpenAI-compatible **or Anthropic** | drafts structured educational resources and repairs failed drafts | **Free.** Every call goes through `scripts/llm/free_router.mjs`. The models come from the model plan (boss-os `src/shared/models/chains.json`, kind 4) through `search-loop/free-reader`, $0 lanes only; the environment supplies only keys |
 | `scripts/search/live_query_observer.mjs` via `npm run autonomy:measure` (`agency-seo-monitor.yml`) | **daily, on a schedule** | OpenRouter **web plugin** pinned to `openai/gpt-4o-mini` | observed which sources search answers cite for the panel queries | **Off.** Records the named stop `PAID_PROBE_DISABLED_BY_OWNER_POLICY` and exits 0. Runs only in `.github/workflows/paid-citation-probe.yml` |
 | `scripts/queries/score_discovery_gap.mjs` | daily | none (scores the probe's output) | scored the observation window | Moved into the probe lane, so it never scores a stale window |
 
@@ -22,54 +22,41 @@ one of them will name a paid one.*
 
 ## How free is enforced
 
-- **`config/llm_routing.json`** — the ordered $0/$0 model list, the pricing snapshot it was chosen
-  from (fetched 2026-10-26 from the unauthenticated `https://openrouter.ai/api/v1/models`),
-  `policy.max_cost_usd: 0` and `policy.paid_fallback: false`. It also registers, by name, every
-  paid probe lane and every free-router consumer, so the guard below has a list to check against
-  rather than a convention to assume.
-- **`scripts/llm/free_router.mjs`** — the only code allowed to call a model. Three independent
-  guards, so no single mistake can spend:
-  1. the model list holds only models priced $0/$0 in the committed snapshot, asserted on load;
-  2. every request carries `provider.max_price = 0`, so **OpenRouter itself** refuses to route to
-     a paid endpoint even if the list were wrong;
-  3. `usage.cost` is read back on every answer and a non-zero cost throws
-     `FREE_ROUTER_COST_VIOLATION`, failing the run loudly.
-  Every call prints a `FREE_LLM_RECEIPT` with the outcome, model, cost and key label — never the
-  key.
-- **Named stops, exit 0, never a paid fallback:** `FREE_ROUTER_NO_KEY`,
-  `OPENROUTER_KEY_DISABLED_OR_INVALID`, `NO_FREE_MODEL_ANSWERED`.
+- **The model plan is the only model list.** boss-os `src/shared/models/chains.json` (her yes 4 Dec
+  2026) names the lanes and models for every repo. This repo reads it at run time through the
+  shared reader `search-loop/free-reader` (dependency `github:seq23/search-loop#v1.18.0`), kind 4
+  (`public_bulk`, page drafting), and runs only its $0 lanes (Gemini free keys from the plan's key
+  pool, OpenRouter `:free` models with `provider.max_price` 0). To change a model, change the plan;
+  every site picks it up on its next run.
+- **`config/llm_routing.json`** — `policy.max_cost_usd: 0` and `policy.paid_fallback: false`, and
+  the register of every paid probe lane, free-router consumer and engine consumer, so the guard
+  below has a list to check against rather than a convention to assume. It lists **no models, no
+  pricing snapshot and no endpoint**: one coming back is refused.
+- **`scripts/llm/free_router.mjs`** — the only code allowed to call a model, a thin call to the
+  reader. It refuses to load on a non-$0 policy. A non-zero `usage.cost`, or an answer from a model
+  that is not on the plan, throws `PaidCostError` and fails the run loudly. Every call prints a
+  `FREE_LLM_RECEIPT` with the outcome, lane, model and attempts — never a key.
+  `node scripts/llm/free_router.mjs --check` (keyless) proves the plan reads and kind 4's OpenRouter
+  models are still listed at $0.
+- **Named stops, exit 0, never a paid fallback:** `NO_FREE_MODEL`, `FREE_MODEL_KEY_MISSING`,
+  `MODEL_PLAN_UNREADABLE`. An unreadable plan generates nothing: there is no default model list.
 - **The paid lane** calls `paidProbeGate()` and stops with `PAID_PROBE_DISABLED_BY_OWNER_POLICY`
   unless `CONFIRM_PAID=true`, which only `.github/workflows/paid-citation-probe.yml` sets, and only
   when a person dispatches it with `confirm_paid: true` (default false). That workflow has no
   schedule, and a dispatch without the box ticked prints the named stop rather than passing
   silently.
 - **Guard:** `_ops/validators/validate_zero_paid_llm.js`, registered in the validation registry and
-  in the `all` profile, so it runs on every pull request. It fails on a non-$0 model, an undated
-  snapshot, any script calling a provider directly instead of through the router, a consumer that
-  stops importing the router, a probe lane with a schedule or without `confirm_paid`, any other
-  workflow invoking a probe or setting `CONFIRM_PAID`, a scheduled workflow naming a paid model or
-  passing a non-router model key, and `OPENROUTER_API_KEY` given to a step that runs no registered
-  free-router consumer. It also fails if this document or the "nothing paid" line in `CLAUDE.md`
-  goes missing — a cost rule nothing reads is a wish.
-
-## Free models (ordered fallback)
-
-Snapshot 2026-10-26, filtered to `pricing.prompt == "0" && pricing.completion == "0" &&
-context_length >= 32768`:
-
-1. `nvidia/nemotron-3-ultra-550b-a55b:free` (1M context)
-2. `nvidia/nemotron-3.5-super-vl:free` (1M context)
-3. `google/gemma-4-31b-it:free` (262k context)
-4. `nvidia/nemotron-3.5-lightning:free` (1M context)
-
-Two exclusions. `thinkingmachines/inkling:free` returns 403 for this account. OpenRouter's own
-`openrouter/free` meta-router — free though it is — does not end in `:free`, and the checklist
-requires that of every id so the rule can be read mechanically rather than argued about.
-
-The list lives under `models` in the config, with `free_models` kept as an alias. That matters:
-the checklist's reader only collects model ids from keys named `model`, `models`, `id`, `primary`,
-`fallback`, `fallbacks` or `order`, so under `free_models` alone it collected an empty list and
-passed without reading anything.
+  in the `all` profile, so it runs on every pull request. It fails on a non-$0 policy, a model list,
+  snapshot or endpoint in the config, a router that stops reading the plan through the shared reader
+  or names a model of its own, any script calling a provider directly instead of through the
+  router, a consumer that stops importing the router, a probe lane with a schedule or without
+  `confirm_paid`, any other workflow invoking a probe or setting `CONFIRM_PAID`, a scheduled
+  workflow naming a paid model or passing a non-router model key, and `OPENROUTER_API_KEY` given to
+  a step that runs no registered free-router consumer. It runs the real router on a stub plan and a
+  stubbed provider: every model down must end in `NO_FREE_MODEL`, no key in
+  `FREE_MODEL_KEY_MISSING` with no network call, an unreadable plan in `MODEL_PLAN_UNREADABLE`, and
+  a reported cost or an off-plan model must throw `PaidCostError`. It also fails if this document or
+  the "nothing paid" line in `CLAUDE.md` goes missing — a cost rule nothing reads is a wish.
 
 ## If you need a paid call
 
