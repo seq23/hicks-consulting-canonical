@@ -97,7 +97,11 @@ state.draftingProvider = {
   status: draftingProviderIsConfigured ? 'CONFIGURED' : 'NOT_CONFIGURED',
   requiredEnvironment: ['OPENROUTER_API_KEY'],
   lastSuccessfulDraftAt: state.draftingProvider?.lastSuccessfulDraftAt || null,
-  lastProviderGate: state.draftingProvider?.lastProviderGate || null
+  lastProviderGate: state.draftingProvider?.lastProviderGate || null,
+  // The plan lane and model of the last real draft (null for a fixture): the proof
+  // that drafting read through the model plan, not only that a key was set.
+  lastDraftLane: state.draftingProvider?.lastDraftLane || null,
+  lastDraftModel: state.draftingProvider?.lastDraftModel || null
 };
 
 for (const item of candidates) {
@@ -120,12 +124,17 @@ for (const item of candidates) {
     }
 
     transition(item, 'DRAFTING', 'Structured LLM drafting started.', clock);
-    let draft = await generateStructuredDraft({ candidate: item, brandContext: brandContext(), sourceContext: sourceContext(), existingContext: documents.slice(0, 12).map((document) => document.route) });
+    const generated = await generateStructuredDraft({ candidate: item, brandContext: brandContext(), sourceContext: sourceContext(), existingContext: documents.slice(0, 12).map((document) => document.route) });
+    let draft = generated.draft;
     transition(item, 'DRAFTED', 'Structured draft produced.', clock);
     item.providerGate = null;
+    item.draftLane = generated.lane;
+    item.draftModel = generated.model;
     state.draftingProvider.lastSuccessfulDraftAt = nowIso(clock);
     state.draftingProvider.lastProviderGate = null;
-    writeJsonAtomic(`data/autonomy/revisions/${item.id}-draft.json`, { candidateId: item.id, createdAt: nowIso(clock), draft });
+    state.draftingProvider.lastDraftLane = generated.lane;
+    state.draftingProvider.lastDraftModel = generated.model;
+    writeJsonAtomic(`data/autonomy/revisions/${item.id}-draft.json`, { candidateId: item.id, createdAt: nowIso(clock), lane: generated.lane, model: generated.model, draft });
 
     transition(item, 'VALIDATING', 'Safe Harbor validation started.', clock);
     const minimumWords = Number(process.env.AUTONOMY_MINIMUM_WORD_OVERRIDE || item.minimumWords || 560);
@@ -262,8 +271,11 @@ for (const item of candidates) {
     item.revisionId = revisionId;
     item.freeze = freeze;
     transition(item, 'SCHEDULED', `Assigned to the next existing ${contentType} cadence slot.`, clock);
-    receipts.push({ candidateId: item.id, route, scheduledAt, contentType, decision: item.safeHarborDecision, repairs, dryRun });
+    receipts.push({ candidateId: item.id, route, scheduledAt, contentType, decision: item.safeHarborDecision, repairs, lane: item.draftLane ?? null, model: item.draftModel ?? null, dryRun });
   } catch (error) {
+    // No free model answered (or the plan is unreadable): the named stop is the
+    // provider gate, so state never shows a configured lane as a working one.
+    if (error.stop) state.draftingProvider.lastProviderGate = error.stop;
     item.attempts = Number(item.attempts || 0) + 1;
     item.lastError = error.message;
     transition(item, item.attempts >= Number(process.env.AUTONOMY_MAX_ATTEMPTS || 3) ? 'SYSTEM_BLOCKED' : 'FAILED_RETRYABLE', 'Autonomy cycle error.', clock);

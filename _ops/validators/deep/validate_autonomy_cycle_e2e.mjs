@@ -114,6 +114,9 @@ try {
 
   const receiptsDir = path.join(temp, 'data/autonomy/receipts');
   if (!fs.existsSync(receiptsDir) || fs.readdirSync(receiptsDir).length !== 1) fail('autonomy cycle receipt was not written exactly once.');
+  // A fixture is not a model: it must never show up as a plan lane in state.
+  const fixtureState = JSON.parse(fs.readFileSync(path.join(temp, 'data/autonomy/state.json'), 'utf8'));
+  if (fixtureState.draftingProvider?.lastDraftLane !== null || fixtureState.draftingProvider?.lastDraftModel !== null) fail(`a fixture draft was recorded as a plan lane: ${JSON.stringify(fixtureState.draftingProvider)}`);
   const exceptions = JSON.parse(fs.readFileSync(path.join(temp, 'data/autonomy/exceptions.json'), 'utf8'));
   if (exceptions.items.length !== 0) fail('safe fixture unexpectedly produced an exception.');
 
@@ -151,7 +154,7 @@ const goodDraft = (sectionCount) => ({
 // A wrapper object: valid JSON, plausible from a provider, and not a draft.
 const malformedRepair = { draft: { repaired: true }, notes: 'expanded the draft' };
 
-function buildRepairSandbox({ minimumWords, repairPayload }) {
+function buildRepairSandbox({ minimumWords, repairPayload, down = false }) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'hicks-repair-e2e-'));
   const put = (rel, value) => { const full = path.join(dir, rel); fs.mkdirSync(path.dirname(full), { recursive: true }); fs.writeFileSync(full, `${JSON.stringify(value, null, 2)}\n`); };
   fs.cpSync(path.join(repo, 'scripts/autonomy'), path.join(dir, 'scripts/autonomy'), { recursive: true });
@@ -198,6 +201,8 @@ function buildRepairSandbox({ minimumWords, repairPayload }) {
     "  let body = '';",
     "  request.on('data', (chunk) => { body += chunk; });",
     "  request.on('end', () => {",
+    // down: every model is out (the plan's only lane answers 503), so the router must end NO_FREE_MODEL.
+    `    if (${down}) { response.writeHead(503, { 'content-type': 'application/json' }); response.end('{}'); return; }`,
     "    const content = body.includes('repaired JSON object') ? repaired : generated;",
     "    response.writeHead(200, { 'content-type': 'application/json' });",
     '    response.end(JSON.stringify({ choices: [{ message: { content } }] }));',
@@ -209,8 +214,8 @@ function buildRepairSandbox({ minimumWords, repairPayload }) {
   return dir;
 }
 
-async function runRepairScenario({ minimumWords, repairPayload, cycles, maxAttempts }) {
-  const dir = buildRepairSandbox({ minimumWords, repairPayload });
+async function runRepairScenario({ minimumWords, repairPayload, cycles, maxAttempts, down = false }) {
+  const dir = buildRepairSandbox({ minimumWords, repairPayload, down });
   const stub = spawn(process.execPath, [path.join(dir, 'stub_provider.mjs')], { stdio: ['ignore', 'pipe', 'inherit'] });
   try {
     const port = await new Promise((resolve, reject) => {
@@ -240,8 +245,12 @@ async function runRepairScenario({ minimumWords, repairPayload, cycles, maxAttem
     }
     const queue = JSON.parse(fs.readFileSync(path.join(dir, 'data/autonomy/queue.json'), 'utf8'));
     const manifest = JSON.parse(fs.readFileSync(path.join(dir, 'data/admin/content_manifest.json'), 'utf8'));
-    const generated = JSON.parse(fs.readFileSync(path.join(dir, 'data/autonomy/revisions/repair-candidate-draft.json'), 'utf8'));
-    return { item: queue.items[0], manifest, generated, dir };
+    const draftFile = path.join(dir, 'data/autonomy/revisions/repair-candidate-draft.json');
+    const generated = fs.existsSync(draftFile) ? JSON.parse(fs.readFileSync(draftFile, 'utf8')) : null;
+    const state = JSON.parse(fs.readFileSync(path.join(dir, 'data/autonomy/state.json'), 'utf8'));
+    const receiptsDir = path.join(dir, 'data/autonomy/receipts');
+    const receipts = fs.readdirSync(receiptsDir).sort().map((name) => JSON.parse(fs.readFileSync(path.join(receiptsDir, name), 'utf8')));
+    return { item: queue.items[0], manifest, generated, state, receipts, dir };
   } finally {
     stub.kill();
     fs.rmSync(dir, { recursive: true, force: true });
@@ -253,7 +262,7 @@ try {
   // retry counter must advance every cycle, and FAILED_RETRYABLE must be bounded.
   const malformed = await runRepairScenario({ minimumWords: 2000, repairPayload: malformedRepair, cycles: 2, maxAttempts: 2 });
   const codes = (malformed.item.findings || []).map((finding) => finding.code);
-  if (malformed.generated.draft?.sections?.length !== 5) fail('the generated draft was not written to the revision record intact.');
+  if (malformed.generated?.draft?.sections?.length !== 5) fail('the generated draft was not written to the revision record intact.');
   for (const destroyed of ['MISSING_TITLE', 'MISSING_DESCRIPTION', 'MISSING_SHORTANSWER', 'MISSING_SECTIONS']) {
     if (codes.includes(destroyed)) fail(`a malformed repair destroyed the good draft: Safe Harbor reported ${destroyed} against content the generator produced.`);
   }
@@ -270,7 +279,25 @@ try {
   if (accepted.item.state !== 'SCHEDULED') fail(`a valid repair did not reach the queue: state=${accepted.item.state} findings=${JSON.stringify(accepted.item.findings || [])}`);
   if (!accepted.manifest.some((entry) => entry.id === 'auto-repair-candidate')) fail('an accepted repaired draft was not added to the content manifest.');
 
-  if (!process.exitCode) console.log('Repair-safety E2E OK (malformed repair keeps the good draft, injects no GUARANTEE, advances attempts and bounds FAILED_RETRYABLE; a valid repair still reaches SCHEDULED).');
+  // Plan-lane proof: a real draft through the router names the plan lane and model
+  // that wrote it, in the state, the revision record and the cycle receipt. A key
+  // being set (draftingProvider.configured) is not proof that a plan model answered.
+  const provider = accepted.state.draftingProvider || {};
+  if (provider.lastDraftLane !== 'openrouter_free' || provider.lastDraftModel !== 'test/stub-model:free') fail(`state does not name the plan lane and model that drafted: ${JSON.stringify({ lane: provider.lastDraftLane, model: provider.lastDraftModel })}`);
+  if (accepted.generated?.lane !== 'openrouter_free' || accepted.generated?.model !== 'test/stub-model:free') fail(`the revision record does not name the plan lane and model: ${JSON.stringify({ lane: accepted.generated?.lane, model: accepted.generated?.model })}`);
+  const scheduledReceipt = accepted.receipts.flatMap((r) => r.scheduled || []).find((entry) => entry.candidateId === 'repair-candidate');
+  if (scheduledReceipt?.lane !== 'openrouter_free' || scheduledReceipt?.model !== 'test/stub-model:free') fail(`the cycle receipt does not name the plan lane and model: ${JSON.stringify(scheduledReceipt || null)}`);
+
+  // Scenario C: every plan model is down. The cycle must end on the named stop, never
+  // claim a lane, never draft, and never reach the manifest.
+  const outage = await runRepairScenario({ minimumWords: 900, repairPayload: goodDraft(9), cycles: 1, maxAttempts: 3, down: true });
+  const gate = outage.state.draftingProvider || {};
+  if (gate.lastProviderGate !== 'NO_FREE_MODEL') fail(`an all-lanes-down cycle did not record NO_FREE_MODEL as the provider gate: ${gate.lastProviderGate}`);
+  if (gate.lastDraftLane !== null || gate.lastSuccessfulDraftAt !== null) fail(`an all-lanes-down cycle claimed a draft: ${JSON.stringify(gate)}`);
+  if (outage.generated !== null || outage.manifest.length !== 0) fail('an all-lanes-down cycle wrote a draft or a manifest entry.');
+  if (outage.item.state !== 'FAILED_RETRYABLE') fail(`an all-lanes-down cycle did not leave the item retryable: ${outage.item.state}`);
+
+  if (!process.exitCode) console.log('Repair-safety E2E OK (malformed repair keeps the good draft, injects no GUARANTEE, advances attempts and bounds FAILED_RETRYABLE; a valid repair still reaches SCHEDULED and names its plan lane and model; all lanes down ends NO_FREE_MODEL with no draft).');
 } catch (error) {
   fail(`repair-safety end-to-end scenario failed: ${error.message}`);
 }

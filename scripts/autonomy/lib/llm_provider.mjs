@@ -43,7 +43,8 @@ export function providerConfigured(env = process.env) {
 export async function generateStructuredDraft({ candidate, brandContext, sourceContext = [], existingContext = [] }, env = process.env) {
   if (env.LLM_FIXTURE_PATH) {
     const fixture = path.resolve(ROOT, env.LLM_FIXTURE_PATH);
-    return JSON.parse(fs.readFileSync(fixture, 'utf8'));
+    // A fixture is not a model: it names no lane, so it can never pass for a plan read.
+    return { draft: JSON.parse(fs.readFileSync(fixture, 'utf8')), lane: null, model: null };
   }
   if (!providerConfigured(env)) throw new Error('LLM provider is not configured. Set OPENROUTER_API_KEY; the model comes from the model plan (boss-os chains.json), never from the environment.');
   const system = [
@@ -57,7 +58,7 @@ export async function generateStructuredDraft({ candidate, brandContext, sourceC
     'Write enough substantive content to meet the supplied minimum word count.'
   ].join(' ');
   const user = JSON.stringify({ candidate, brandContext, sourceContext, existingContext }, null, 2);
-  const { ok, content, stop } = await freeChat({
+  const { ok, content, stop, lane, model } = await freeChat({
     messages: [{ role: 'system', content: system }, { role: 'user', content: user }],
     max_tokens: Number(env.LLM_MAX_TOKENS || 7000),
     temperature: 0.35,
@@ -65,8 +66,10 @@ export async function generateStructuredDraft({ candidate, brandContext, sourceC
     timeoutMs: Number(env.LLM_TIMEOUT_MS || 90000),
     env,
   });
-  if (!ok) throw new Error(`LLM draft unavailable: ${stop}`);
-  return extractJson(content);
+  if (!ok) throw Object.assign(new Error(`LLM draft unavailable: ${stop}`), { stop });
+  // The plan lane and model that wrote it travel with the draft, so the cycle's
+  // state and receipt can show a real plan read, not just a configured key.
+  return { draft: extractJson(content), lane, model };
 }
 
 export async function repairStructuredDraft({ draft, findings, candidate }, env = process.env) {
