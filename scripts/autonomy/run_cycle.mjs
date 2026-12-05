@@ -95,7 +95,7 @@ const draftingProviderIsConfigured = providerConfigured(process.env);
 state.draftingProvider = {
   configured: draftingProviderIsConfigured,
   status: draftingProviderIsConfigured ? 'CONFIGURED' : 'NOT_CONFIGURED',
-  requiredEnvironment: ['LLM_API_URL', 'LLM_API_KEY', 'LLM_MODEL'],
+  requiredEnvironment: ['OPENROUTER_API_KEY'],
   lastSuccessfulDraftAt: state.draftingProvider?.lastSuccessfulDraftAt || null,
   lastProviderGate: state.draftingProvider?.lastProviderGate || null
 };
