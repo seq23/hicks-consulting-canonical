@@ -24,7 +24,7 @@ one of them will name a paid one.*
 
 - **The model plan is the only model list.** boss-os `src/shared/models/chains.json` (her yes 4 Dec
   2026) names the lanes and models for every repo. This repo reads it at run time through the
-  shared reader `search-loop/free-reader` (dependency `github:seq23/search-loop#v1.18.0`), kind 4
+  shared reader `search-loop/free-reader` (dependency `github:seq23/search-loop#v1.22.0`), kind 4
   (`public_bulk`, page drafting), and runs only its $0 lanes (Gemini free keys from the plan's key
   pool, OpenRouter `:free` models with `provider.max_price` 0). To change a model, change the plan;
   every site picks it up on its next run.
