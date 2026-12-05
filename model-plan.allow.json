@@ -1,0 +1,10 @@
+{
+  "allow": [
+    { "glob": "scripts/search/live_query_observer.mjs", "group": "C", "reason": "live query observer: the answer engine asked is what is measured" },
+    { "glob": "scripts/search/provider_truth.mjs", "group": "C", "reason": "provider truth probe: checks which answer engine answers, the model is measured" },
+    { "glob": ".github/workflows/paid-citation-probe.yml", "group": "C", "reason": "the citation probe workflow names the engine it measures" },
+    { "glob": "_ops/validators/validate_zero_paid_llm.js", "group": "D", "reason": "the zero-paid guard: its patterns and fixtures name models" },
+    { "glob": "_repo_validation_registry.json", "group": "D", "reason": "validator registry text naming the guarded model, not a caller" },
+    { "glob": "data/**/*.json", "group": "D", "reason": "recorded logs, manifests and observations naming the engine used, not a caller" }
+  ]
+}
