@@ -2,8 +2,8 @@
   "schema": "search-loop-cap-v1",
   "max_live_pages": 10,
   "config_value": null,
-  "reason": "down from 12 to 10: Google impressions fell to 877 in the last 28 days from 1231 in the 28 before",
-  "last_eval_week": "2026-W49",
+  "reason": "held at the floor 10: impressions fell (884 vs 1040)",
+  "last_eval_week": "2026-W50",
   "history": [
     {
       "at": "2026-11-03T13:34:39.095Z",
@@ -61,6 +61,13 @@
       "from": 12,
       "to": 10,
       "reason": "down from 12 to 10: Google impressions fell to 877 in the last 28 days from 1231 in the 28 before"
+    },
+    {
+      "at": "2026-12-08T02:39:03.434Z",
+      "week": "2026-W50",
+      "from": 10,
+      "to": 10,
+      "reason": "held at the floor 10: impressions fell (884 vs 1040)"
     }
   ],
   "held": {
@@ -90,11 +97,12 @@
     "2026-12-03": 1,
     "2026-12-04": 1,
     "2026-12-05": 1,
-    "2026-12-06": 1
+    "2026-12-06": 1,
+    "2026-12-07": 1
   },
   "impressions": {
-    "last_28": 877,
-    "prev_28": 1231
+    "last_28": 884,
+    "prev_28": 1040
   },
   "blitz": [
     {

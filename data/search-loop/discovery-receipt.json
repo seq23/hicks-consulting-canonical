@@ -1,14 +1,14 @@
 {
   "schema": "search-loop-discovery-v1",
   "site": "hicksconsulting.org",
-  "week": "2026-W49",
-  "generated_at": "2026-12-01T03:16:26.653Z",
+  "week": "2026-W50",
+  "generated_at": "2026-12-08T02:39:03.434Z",
   "paid_calls": 0,
   "cost_usd": 0,
   "hosts": {
     "searchconsole.googleapis.com": {
-      "calls": 1,
-      "ok": 1,
+      "calls": 2,
+      "ok": 2,
       "failed": 0,
       "cost_usd": 0
     },
@@ -33,24 +33,40 @@
   },
   "sources": {
     "search_console": "ok: 98 rows",
+    "comparison_pull": "ok: 3 row(s) (2 already above position 8, left alone)",
     "bing_webmaster": "ok: 5 rows",
     "easy_wins": "ok: 9 easy win(s) in Search Console",
     "suggestqueries.google.com": "ok",
     "api.bing.com": "ok",
-    "relevance_screen": "ok: kept 29 of 30 (free model)",
+    "relevance_screen": "not read: every $0 lane of kind 4 is out — gemini_free:gemini-3.8-flash: request refused (HTTP 400) (skipped this run) (gemini_free:gemini-3.6-flash:http_429, openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty, all::backoff 5s, openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty); nothing was generated and no paid model was tried (lexical floor only)",
     "top10": "not read: no BRAVE_SEARCH_API_KEY"
   },
+  "seeds": {
+    "planned": 3578,
+    "asked": 40,
+    "topics": 35,
+    "topics_asked": 31,
+    "priority_topics": 0,
+    "priority_targets": 0
+  },
   "notes": [
-    "autocomplete stopped at its budget of 80 calls"
+    "NAMED NOTE [FIND_TOPICS_UNASKED] autocomplete stopped at its budget of 80 calls before 4 of 35 topic seed(s) were asked (first: \"black christian therapist online\"); raise find.max_autocomplete_calls or trim topics",
+    "autocomplete stopped at its budget of 80 calls (40 of 3578 planned questions asked)"
   ],
   "competition": "not read: no BRAVE_SEARCH_API_KEY",
+  "comparison": {
+    "pulled": "ok: 3 row(s) (2 already above position 8, left alone)",
+    "candidates": 1,
+    "confirmed": "not read: free-model screen (every $0 lane of kind 4 is out — gemini_free:gemini-3.8-flash: request refused (HTTP 400) (skipped this run) (gemini_free:gemini-3.6-flash:http_429, openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty, all::backoff 5s, openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty); nothing was generated and no paid model was tried); no comparison priority this run",
+    "queued": []
+  },
   "lanes": {
     "ratio": {
       "can_be_one": 2,
       "striking": 1
     },
-    "can_be_one": 13,
-    "striking": 16,
+    "can_be_one": 44,
+    "striking": 388,
     "weights": {
       "neighbour": 35,
       "unanswered": 30,
@@ -59,9 +75,9 @@
     }
   },
   "counts": {
-    "candidates": 36,
-    "targets": 29,
-    "strengthen_candidates": 6,
+    "candidates": 459,
+    "targets": 432,
+    "strengthen_candidates": 24,
     "dropped_shared_audience": 0
   }
 }
