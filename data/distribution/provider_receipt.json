@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "receipt_id": "2026-12-06T21-53-30.971Z-47706643229",
-  "attempted_at": "2026-12-06T21:53:30.971Z",
+  "receipt_id": "2026-12-08T03-37-27.052Z-47980238080",
+  "attempted_at": "2026-12-08T03:37:27.052Z",
   "publication_trigger": "ONLY_AFTER_EXISTING_CONTENT_PUBLISH_WORKFLOW_SUCCEEDS",
   "chain": [
     "successful_publish",
@@ -15,14 +15,14 @@
   "sitemap_refresh": {
     "status": "SUCCESS",
     "sitemap_url": "https://www.hicksconsulting.org/sitemap.xml",
-    "sitemap_sha256": "470dfc615d4530cce41498c76c8fb94bf5a1ac06c1dac49c1a073b47446e87dd",
-    "url_count": 166
+    "sitemap_sha256": "208e4f7b232cda41137ed67e595acce2651a79a7f4826f5b136501415af7b7fd",
+    "url_count": 167
   },
   "indexnow": {
     "status": "SUCCESS",
     "attempted": true,
     "http_status": 200,
-    "submitted_urls": 166,
+    "submitted_urls": 167,
     "key_location": "https://www.hicksconsulting.org/indexnow.txt"
   },
   "gsc_sitemap_submission": {
@@ -73,7 +73,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-11-25T20:27:02Z"
+        "last_crawl_time": "2026-12-06T21:46:01Z"
       },
       {
         "url": "https://www.hicksconsulting.org/organizational-training-inquiry/",
@@ -172,7 +172,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-11-04T02:47:28Z"
+        "last_crawl_time": "2026-12-07T21:45:43Z"
       },
       {
         "url": "https://www.hicksconsulting.org/resources/guides/therapy-vs-coaching-vs-organizational-training/",
@@ -197,7 +197,7 @@
   "durable_receipt": {
     "status": "SUCCESS",
     "latest_path": "data/distribution/provider_receipt.json",
-    "history_path": "data/distribution/receipts/2026-12-06T21-53-30.971Z-47706643229.json"
+    "history_path": "data/distribution/receipts/2026-12-08T03-37-27.052Z-47980238080.json"
   },
   "observation_feedback": {
     "status": "SUCCESS",
