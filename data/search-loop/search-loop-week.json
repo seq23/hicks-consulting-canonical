@@ -2,18 +2,18 @@
   "schema": "search-loop-week-v1",
   "week": "2026-W50",
   "site": "hicksconsulting.org",
-  "generated_at": "2026-12-08T02:39:03.434Z",
+  "generated_at": "2026-12-08T23:49:03.191Z",
   "state": "running",
   "published": 0,
   "indexed": 18,
   "pace": 1,
   "ai_visitors": 0,
-  "ai_bot_hits": 1233,
+  "ai_bot_hits": 1437,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
   "wins": 0,
   "undone": 0,
   "merged": 0,
-  "held_by_cap": 6,
+  "held_by_cap": 7,
   "redirected": [],
   "cap": {
     "max_live_pages": 10,
@@ -23,10 +23,6 @@
   },
   "notes": [
     "not read: AI answer misses (Boss OS does not know hicksconsulting.org (HTTP 404)); could not tell this run",
-    "FIND relevance_screen: not read: every $0 lane of kind 4 is out — gemini_free:gemini-3.8-flash: request refused (HTTP 400) (skipped this run) (gemini_free:gemini-3.6-flash:http_429, openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty, all::backoff 5s, openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty); nothing was generated and no paid model was tried (lexical floor only)",
-    "FIND top10: not read: no BRAVE_SEARCH_API_KEY",
-    "NAMED NOTE [FIND_TOPICS_UNASKED] autocomplete stopped at its budget of 80 calls before 4 of 35 topic seed(s) were asked (first: \"black christian therapist online\"); raise find.max_autocomplete_calls or trim topics",
-    "cap: held at the floor 10: impressions fell (884 vs 1040)",
     "BUILD held by the cap: 18 live engine page(s), cap 10 (held at the floor 10: impressions fell (884 vs 1040)); 1 more page(s) today would have gone over it, those searches stay queued",
     "CHECK: published pages are frozen on this site; checkpoints are recorded, no page is strengthened, undone or merged"
   ],
@@ -64,7 +60,7 @@
     "new_candidates": [],
     "skipped": [],
     "rejected": [],
-    "could_not_tell": 3
+    "could_not_tell": 4
   },
   "comparison": {
     "pulled": "ok: 3 row(s) (2 already above position 8, left alone)",
@@ -73,5 +69,5 @@
     "queued": []
   },
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/hicks-consulting-canonical/actions/runs/47972504507"
+  "run_url": "https://github.com/seq23/hicks-consulting-canonical/actions/runs/48190237218"
 }
