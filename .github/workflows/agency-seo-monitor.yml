@@ -104,6 +104,7 @@ jobs:
         with:
           node-version: 20
       - run: git pull --rebase origin main
+      - run: npm ci
       - name: Collect Search Console truth, index coverage and sitemaps; build measured targets and family proposals
         run: npm run search:measure
       - name: Verify search truth, coverage and measured URLs
