@@ -3371,7 +3371,7 @@
         "Risks and limitations",
         "Recommended next steps"
       ],
-      "state": "ADMITTED",
+      "state": "FAILED_RETRYABLE",
       "routineApprovalRequired": true,
       "publicOnlyAfterApproval": true,
       "source": "legacy_generated_queue_migration",
@@ -3397,10 +3397,50 @@
           "to": "ADMITTED",
           "at": "2026-11-13T15:44:47.114Z",
           "reason": "Candidate admitted inside the existing content policy and ownership boundaries."
+        },
+        {
+          "from": "ADMITTED",
+          "to": "DRAFTING",
+          "at": "2026-12-09T01:27:19.166Z",
+          "reason": "Structured LLM drafting started."
+        },
+        {
+          "from": "DRAFTING",
+          "to": "DRAFTED",
+          "at": "2026-12-09T01:27:19.166Z",
+          "reason": "Structured draft produced."
+        },
+        {
+          "from": "DRAFTED",
+          "to": "VALIDATING",
+          "at": "2026-12-09T01:27:19.166Z",
+          "reason": "Safe Harbor validation started."
+        },
+        {
+          "from": "VALIDATING",
+          "to": "REPAIRING",
+          "at": "2026-12-09T01:27:19.166Z",
+          "reason": "Repairable Safe Harbor findings detected."
+        },
+        {
+          "from": "REPAIRING",
+          "to": "FAILED_RETRYABLE",
+          "at": "2026-12-09T01:27:19.166Z",
+          "reason": "Candidate did not satisfy the final Safe Harbor gate."
         }
       ],
-      "updatedAt": "2026-12-04T22:43:50.965Z",
-      "providerGate": "LLM_PROVIDER_NOT_CONFIGURED"
+      "updatedAt": "2026-12-09T01:27:19.166Z",
+      "providerGate": null,
+      "draftLane": "gemini_free",
+      "draftModel": "gemini-3.1-flash-lite",
+      "attempts": 1,
+      "findings": [
+        {
+          "code": "THIN_CONTENT",
+          "severity": "repairable",
+          "message": "Draft has 883 words; minimum is 2000."
+        }
+      ]
     },
     {
       "id": "continuity-insight-2027-01-20-315c7aab6808",
@@ -3804,7 +3844,7 @@
         "What helps",
         "When to get support"
       ],
-      "state": "DISCOVERED",
+      "state": "SKIPPED_PROHIBITED_ACTION",
       "routineApprovalRequired": true,
       "publicOnlyAfterApproval": true,
       "source": "legacy_generated_queue_migration",
@@ -3819,8 +3859,21 @@
           "to": "DISCOVERED",
           "at": "2026-10-05T10:49:11.192Z",
           "reason": "Migrated from the prior approval-only generated queue."
+        },
+        {
+          "from": "DISCOVERED",
+          "to": "SCORED",
+          "at": "2026-12-09T01:27:19.166Z",
+          "reason": "Candidate score normalized for autonomous admission."
+        },
+        {
+          "from": "SCORED",
+          "to": "SKIPPED_PROHIBITED_ACTION",
+          "at": "2026-12-09T01:27:19.166Z",
+          "reason": "Candidate did not meet the configured admission score."
         }
-      ]
+      ],
+      "updatedAt": "2026-12-09T01:27:19.166Z"
     },
     {
       "id": "continuity-insight-2027-01-28-aefce6ee19d6",

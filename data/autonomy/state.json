@@ -3,25 +3,25 @@
   "runtimeMode": "FULL_SAFE_AUTONOMY",
   "paused": false,
   "emergencyStop": false,
-  "lastCycleAt": "2026-12-04T22:43:50.965Z",
+  "lastCycleAt": "2026-12-09T01:27:19.166Z",
   "lastCycleStatus": "COMPLETED_NO_NEW_SCHEDULED_ITEMS",
   "currentPhase": "IDLE",
   "counts": {
     "system_blocked": 8,
-    "skipped_prohibited_action": 29,
-    "admitted": 1,
-    "discovered": 64
+    "skipped_prohibited_action": 30,
+    "failed_retryable": 1,
+    "discovered": 63
   },
   "velocityContract": "data/system/publishing_velocity_contract.json",
   "draftingProvider": {
-    "configured": false,
-    "status": "NOT_CONFIGURED",
+    "configured": true,
+    "status": "CONFIGURED",
     "requiredEnvironment": [
-      "LLM_API_URL",
-      "LLM_API_KEY",
-      "LLM_MODEL"
+      "OPENROUTER_API_KEY"
     ],
-    "lastSuccessfulDraftAt": "2026-10-09T14:50:24.450Z",
-    "lastProviderGate": "LLM_PROVIDER_NOT_CONFIGURED"
+    "lastSuccessfulDraftAt": "2026-12-09T01:27:19.166Z",
+    "lastProviderGate": null,
+    "lastDraftLane": "gemini_free",
+    "lastDraftModel": "gemini-3.1-flash-lite"
   }
 }
