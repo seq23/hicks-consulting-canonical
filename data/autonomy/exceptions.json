@@ -1221,6 +1221,21 @@
       "createdAt": "2026-12-04T22:43:50.965Z",
       "blocksOtherWork": false,
       "clientActionRequired": false
+    },
+    {
+      "id": "exception-metadata-daily-032-2-1796777010694",
+      "candidateId": "daily-032-2",
+      "decision": "SKIPPED_UNSAFE_SEARCH_METADATA",
+      "findings": [
+        {
+          "code": "SEARCH_METADATA_UNRESOLVED",
+          "severity": "hard",
+          "route": "/resources/insights/how-to-leave-the-year-without-carrying-every-lesson-as-self-blame-why-women-minimize/"
+        }
+      ],
+      "createdAt": "2026-12-09T00:43:30.694Z",
+      "blocksOtherWork": false,
+      "clientActionRequired": false
     }
   ]
 }
