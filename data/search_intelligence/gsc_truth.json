@@ -2,129 +2,129 @@
   "schema_version": "1.0",
   "truth_source": "google_search_console_search_analytics",
   "property": "sc-domain:hicksconsulting.org",
-  "collected_at": "2026-12-02T13:09:10.002Z",
+  "collected_at": "2026-12-09T08:36:38.116Z",
   "state": "OK",
   "named_stop": null,
   "window": {
-    "start_date": "2026-11-02",
-    "end_date": "2026-11-29",
+    "start_date": "2026-11-09",
+    "end_date": "2026-12-06",
     "days": 28
   },
   "totals": {
-    "clicks": 23,
-    "impressions": 878,
-    "ctr": 0.0262,
-    "position": 9.65
+    "clicks": 20,
+    "impressions": 866,
+    "ctr": 0.0231,
+    "position": 10.14
   },
-  "row_count": 98,
-  "query_count": 59,
-  "page_count": 33,
-  "attributed_impressions": 404,
+  "row_count": 85,
+  "query_count": 53,
+  "page_count": 28,
+  "attributed_impressions": 352,
   "truth_boundary": "Rows are query x page for the window. Search Console withholds anonymised queries from query rows, so attributed_impressions is below totals.impressions; the property total is the headline number.",
   "rows": [
     {
+      "query": "hicks consulting",
+      "page": "https://www.hicksconsulting.org/",
+      "clicks": 1,
+      "impressions": 22,
+      "ctr": 0.0455,
+      "position": 1.82
+    },
+    {
       "query": "black therapist memphis tn",
       "page": "https://www.hicksconsulting.org/black-therapist-memphis/",
-      "clicks": 1,
-      "impressions": 28,
-      "ctr": 0.0357,
-      "position": 10.04
+      "clicks": 0,
+      "impressions": 20,
+      "ctr": 0,
+      "position": 10.6
     },
     {
       "query": "hicks consulting",
       "page": "https://www.hicksconsulting.org/corporate-speaking/",
       "clicks": 0,
-      "impressions": 26,
+      "impressions": 20,
       "ctr": 0,
-      "position": 2.08
-    },
-    {
-      "query": "hicks consulting",
-      "page": "https://www.hicksconsulting.org/",
-      "clicks": 3,
-      "impressions": 25,
-      "ctr": 0.12,
-      "position": 1.96
-    },
-    {
-      "query": "hicks consulting",
-      "page": "https://www.hicksconsulting.org/coaching/",
-      "clicks": 0,
-      "impressions": 19,
-      "ctr": 0,
-      "position": 2.16
+      "position": 2.4
     },
     {
       "query": "hicks consulting",
       "page": "https://www.hicksconsulting.org/groups/",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 16,
       "ctr": 0,
-      "position": 2
+      "position": 1.75
+    },
+    {
+      "query": "hicks consulting",
+      "page": "https://www.hicksconsulting.org/coaching/",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 1.6
     },
     {
       "query": "hicks consulting",
       "page": "https://www.hicksconsulting.org/therapy/",
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 15,
       "ctr": 0,
-      "position": 1.89
+      "position": 1.6
     },
     {
       "query": "black therapist memphis, tn",
       "page": "https://www.hicksconsulting.org/black-therapist-memphis/",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 13,
       "ctr": 0,
-      "position": 10.19
-    },
-    {
-      "query": "hicks consulting",
-      "page": "https://www.hicksconsulting.org/resources/",
-      "clicks": 0,
-      "impressions": 16,
-      "ctr": 0,
-      "position": 1.88
-    },
-    {
-      "query": "hicks consulting",
-      "page": "https://www.hicksconsulting.org/about/",
-      "clicks": 0,
-      "impressions": 15,
-      "ctr": 0,
-      "position": 1.47
-    },
-    {
-      "query": "hicks consulting",
-      "page": "https://www.hicksconsulting.org/intake-quiz/",
-      "clicks": 0,
-      "impressions": 15,
-      "ctr": 0,
-      "position": 1.47
-    },
-    {
-      "query": "black mental health therapist near me",
-      "page": "https://www.hicksconsulting.org/black-therapist-memphis/",
-      "clicks": 0,
-      "impressions": 11,
-      "ctr": 0,
-      "position": 10.18
+      "position": 10.31
     },
     {
       "query": "capacity for conflict",
       "page": "https://www.hicksconsulting.org/resources/insights/how-to-stop-confusing-capacity-with-obligation-how-it-shows-up-in-work-and-relationsh/",
       "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 65.83
+    },
+    {
+      "query": "hicks consulting",
+      "page": "https://www.hicksconsulting.org/about/",
+      "clicks": 0,
       "impressions": 11,
       "ctr": 0,
-      "position": 64.64
+      "position": 1.09
+    },
+    {
+      "query": "hicks consulting",
+      "page": "https://www.hicksconsulting.org/intake-quiz/",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 1.09
+    },
+    {
+      "query": "hicks consulting",
+      "page": "https://www.hicksconsulting.org/resources/",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 1.09
+    },
+    {
+      "query": "black therapist near me",
+      "page": "https://www.hicksconsulting.org/black-therapist-memphis/",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 8.9
     },
     {
       "query": "african american female therapist near me",
       "page": "https://www.hicksconsulting.org/black-therapist-memphis/",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 9,
       "ctr": 0,
-      "position": 7.13
+      "position": 8.44
     },
     {
       "query": "hicks consulting",
@@ -135,36 +135,52 @@
       "position": 4.25
     },
     {
+      "query": "black psychologist near me",
+      "page": "https://www.hicksconsulting.org/black-therapist-memphis/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 10.14
+    },
+    {
+      "query": "black therapist",
+      "page": "https://www.hicksconsulting.org/black-therapist-memphis/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 11
+    },
+    {
       "query": "hicks consulting",
       "page": "https://www.hicksconsulting.org/request-consult/",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 6.17
+      "position": 6
     },
     {
-      "query": "monika hicks",
-      "page": "https://www.hicksconsulting.org/about/",
+      "query": "black mental health therapist near me",
+      "page": "https://www.hicksconsulting.org/black-therapist-memphis/",
       "clicks": 0,
       "impressions": 6,
       "ctr": 0,
-      "position": 2.5
+      "position": 13
     },
     {
-      "query": "black therapist near me",
+      "query": "african american therapist near me",
       "page": "https://www.hicksconsulting.org/black-therapist-memphis/",
       "clicks": 0,
       "impressions": 5,
       "ctr": 0,
-      "position": 8.2
+      "position": 9.6
     },
     {
-      "query": "hicks training",
-      "page": "https://www.hicksconsulting.org/corporate-speaking/",
+      "query": "hicks",
+      "page": "https://www.hicksconsulting.org/",
       "clicks": 0,
       "impressions": 5,
       "ctr": 0,
-      "position": 7.8
+      "position": 1.8
     },
     {
       "query": "monika hicks",
@@ -176,6 +192,14 @@
     },
     {
       "query": "monika hicks",
+      "page": "https://www.hicksconsulting.org/about/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 2.6
+    },
+    {
+      "query": "monika hicks",
       "page": "https://www.hicksconsulting.org/coaching/",
       "clicks": 0,
       "impressions": 5,
@@ -207,52 +231,12 @@
       "position": 1.8
     },
     {
-      "query": "online therapy memphis",
-      "page": "https://www.hicksconsulting.org/questions/lcsw-therapist-memphis/",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 14
-    },
-    {
-      "query": "addiction therapy near me",
-      "page": "https://www.hicksconsulting.org/",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 36
-    },
-    {
-      "query": "black therapist",
-      "page": "https://www.hicksconsulting.org/black-therapist-memphis/",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 11.25
-    },
-    {
       "query": "grief counseling memphis tn",
       "page": "https://www.hicksconsulting.org/questions/grief-counseling-memphis-online/",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
       "position": 45.25
-    },
-    {
-      "query": "hicks",
-      "page": "https://www.hicksconsulting.org/",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 1
-    },
-    {
-      "query": "memphis negotiation training",
-      "page": "https://www.hicksconsulting.org/resources/guides/memphis-organizational-mental-health-training/",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 12.25
     },
     {
       "query": "pet loss grief counselor memphis",
@@ -263,28 +247,20 @@
       "position": 11
     },
     {
-      "query": "african american therapist near me",
+      "query": "addiction therapy near me",
+      "page": "https://www.hicksconsulting.org/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 34.33
+    },
+    {
+      "query": "african american therapists near me",
       "page": "https://www.hicksconsulting.org/black-therapist-memphis/",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 8.67
-    },
-    {
-      "query": "black therapist memphis tn",
-      "page": "https://www.hicksconsulting.org/",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 9.33
-    },
-    {
-      "query": "black therapist memphis, tn",
-      "page": "https://www.hicksconsulting.org/",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 7
+      "position": 11
     },
     {
       "query": "monika hicks",
@@ -301,14 +277,6 @@
       "impressions": 3,
       "ctr": 0,
       "position": 1.33
-    },
-    {
-      "query": "online therapy memphis",
-      "page": "https://www.hicksconsulting.org/questions/grief-counseling-memphis-online/",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 28.67
     },
     {
       "query": "therapy for black executives",
@@ -327,20 +295,28 @@
       "position": 8
     },
     {
-      "query": "african american psychologist near me",
+      "query": "black mental health therapist",
       "page": "https://www.hicksconsulting.org/black-therapist-memphis/",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 7.5
+      "position": 9
     },
     {
-      "query": "black female therapist near me",
+      "query": "black therapists",
       "page": "https://www.hicksconsulting.org/black-therapist-memphis/",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 5.5
+      "position": 11.5
+    },
+    {
+      "query": "black therapists near me",
+      "page": "https://www.hicksconsulting.org/black-therapist-memphis/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 11.5
     },
     {
       "query": "corporate wellness consultant",
@@ -351,12 +327,28 @@
       "position": 1
     },
     {
-      "query": "hicks consulting llc",
-      "page": "https://www.hicksconsulting.org/",
+      "query": "hicks consulting",
+      "page": "https://www.hicksconsulting.org/contact/",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 3
+      "position": 6
+    },
+    {
+      "query": "hicks consulting llc",
+      "page": "https://www.hicksconsulting.org/coaching/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 10.5
+    },
+    {
+      "query": "hicks consulting llc",
+      "page": "https://www.hicksconsulting.org/contact/",
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 5
     },
     {
       "query": "hicks consulting llc",
@@ -364,15 +356,23 @@
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 4.5
+      "position": 18.5
     },
     {
-      "query": "hicks consulting llc",
-      "page": "https://www.hicksconsulting.org/groups/",
+      "query": "hicks training",
+      "page": "https://www.hicksconsulting.org/coaching/",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 7
+      "position": 6
+    },
+    {
+      "query": "hicks training",
+      "page": "https://www.hicksconsulting.org/corporate-speaking/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 5.5
     },
     {
       "query": "im shutting down",
@@ -383,12 +383,28 @@
       "position": 21.5
     },
     {
-      "query": "online therapy memphis",
-      "page": "https://www.hicksconsulting.org/resources/guides/online-therapy-memphis-how-virtual-sessions-work/",
+      "query": "monica hicks",
+      "page": "https://www.hicksconsulting.org/about/",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 13
+      "position": 28.5
+    },
+    {
+      "query": "online therapy memphis",
+      "page": "https://www.hicksconsulting.org/questions/grief-counseling-memphis-online/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 35
+    },
+    {
+      "query": "online therapy memphis",
+      "page": "https://www.hicksconsulting.org/questions/lcsw-therapist-memphis/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 15.5
     },
     {
       "query": "online therapy memphis",
@@ -399,12 +415,12 @@
       "position": 36.5
     },
     {
-      "query": "yes difficult",
-      "page": "https://www.hicksconsulting.org/resources/articles/when-you-keep-saying-yes/",
+      "query": "therapist near me",
+      "page": "https://www.hicksconsulting.org/",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 5
+      "position": 38
     },
     {
       "query": "african american grief counselors near me",
@@ -415,28 +431,12 @@
       "position": 10
     },
     {
-      "query": "african american psychologist near me",
-      "page": "https://www.hicksconsulting.org/questions/african-american-psychologist-near-me/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 25
-    },
-    {
       "query": "african american therapist near me in person",
       "page": "https://www.hicksconsulting.org/black-therapist-memphis/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 10
-    },
-    {
-      "query": "african american therapists near me",
-      "page": "https://www.hicksconsulting.org/black-therapist-memphis/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 9
     },
     {
       "query": "black behavioral therapist near me",
@@ -455,60 +455,20 @@
       "position": 20
     },
     {
-      "query": "black in person therapist near me",
+      "query": "black female therapist near me",
       "page": "https://www.hicksconsulting.org/black-therapist-memphis/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 11
+      "position": 6
     },
     {
-      "query": "black mental health therapist",
-      "page": "https://www.hicksconsulting.org/black-therapist-memphis/",
+      "query": "black therapist memphis, tn",
+      "page": "https://www.hicksconsulting.org/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 10
-    },
-    {
-      "query": "black therapist memphis tn",
-      "page": "https://www.hicksconsulting.org/coaching/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
-    },
-    {
-      "query": "black therapist memphis tn",
-      "page": "https://www.hicksconsulting.org/corporate-speaking/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
-    },
-    {
-      "query": "black therapist memphis tn",
-      "page": "https://www.hicksconsulting.org/groups/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
-    },
-    {
-      "query": "black therapist memphis tn",
-      "page": "https://www.hicksconsulting.org/therapy/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
-    },
-    {
-      "query": "black therapists",
-      "page": "https://www.hicksconsulting.org/black-therapist-memphis/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 11
+      "position": 6
     },
     {
       "query": "black therapy",
@@ -517,6 +477,14 @@
       "impressions": 1,
       "ctr": 0,
       "position": 4
+    },
+    {
+      "query": "black therapy near me",
+      "page": "https://www.hicksconsulting.org/black-therapist-memphis/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
     },
     {
       "query": "black woman therapist near me",
@@ -535,6 +503,14 @@
       "position": 8
     },
     {
+      "query": "capacity responsibility",
+      "page": "https://www.hicksconsulting.org/resources/insights/how-to-stop-confusing-capacity-with-obligation-how-it-shows-up-in-work-and-relationsh/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
       "query": "female african american therapist near me",
       "page": "https://www.hicksconsulting.org/black-therapist-memphis/",
       "clicks": 0,
@@ -544,23 +520,7 @@
     },
     {
       "query": "hicks consulting",
-      "page": "https://www.hicksconsulting.org/contact/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 3
-    },
-    {
-      "query": "hicks consulting",
       "page": "https://www.hicksconsulting.org/cookie-policy/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 5
-    },
-    {
-      "query": "hicks consulting",
-      "page": "https://www.hicksconsulting.org/faq/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
@@ -576,7 +536,7 @@
     },
     {
       "query": "hicks consulting llc",
-      "page": "https://www.hicksconsulting.org/coaching/",
+      "page": "https://www.hicksconsulting.org/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
@@ -592,6 +552,14 @@
     },
     {
       "query": "hicks consulting llc",
+      "page": "https://www.hicksconsulting.org/groups/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "query": "hicks consulting llc",
       "page": "https://www.hicksconsulting.org/therapy/",
       "clicks": 0,
       "impressions": 1,
@@ -601,34 +569,18 @@
     {
       "query": "hicks counseling",
       "page": "https://www.hicksconsulting.org/",
-      "clicks": 1,
-      "impressions": 1,
-      "ctr": 1,
-      "position": 1
-    },
-    {
-      "query": "hicks counseling",
-      "page": "https://www.hicksconsulting.org/anxiety-therapist-memphis/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 9
+      "position": 34
     },
     {
       "query": "hicks counseling",
-      "page": "https://www.hicksconsulting.org/questions/counselor-cordova-tn-online/",
+      "page": "https://www.hicksconsulting.org/faq/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 3
-    },
-    {
-      "query": "hicks counseling",
-      "page": "https://www.hicksconsulting.org/questions/hicks-counseling/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 3
+      "position": 79
     },
     {
       "query": "hicks strong",
@@ -637,22 +589,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 33
-    },
-    {
-      "query": "hicks training",
-      "page": "https://www.hicksconsulting.org/coaching/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6
-    },
-    {
-      "query": "how to map key experts in a therapy area",
-      "page": "https://www.hicksconsulting.org/resources/guides/how-to-choose-a-therapist-near-you/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 20
     },
     {
       "query": "integrator overwhelmed",
@@ -671,44 +607,20 @@
       "position": 6
     },
     {
-      "query": "is it one-to-one stress coaching providers",
-      "page": "https://www.hicksconsulting.org/resources/guides/therapy-vs-coaching-vs-organizational-training/",
+      "query": "online therapy memphis",
+      "page": "https://www.hicksconsulting.org/anxiety-therapist-memphis/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 6
+      "position": 12
     },
     {
-      "query": "mental health therapy near me",
-      "page": "https://www.hicksconsulting.org/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 88
-    },
-    {
-      "query": "monica hicks",
-      "page": "https://www.hicksconsulting.org/about/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 19
-    },
-    {
-      "query": "nearest therapist near me",
-      "page": "https://www.hicksconsulting.org/resources/guides/how-to-choose-a-therapist-near-you/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 11
-    },
-    {
-      "query": "online therapy in tennessee",
+      "query": "online therapy memphis",
       "page": "https://www.hicksconsulting.org/resources/guides/online-therapy-memphis-how-virtual-sessions-work/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 21
+      "position": 16
     },
     {
       "query": "personal capacity",
@@ -717,14 +629,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 40
-    },
-    {
-      "query": "phone therapy for grief",
-      "page": "https://www.hicksconsulting.org/questions/grief-counseling-memphis-online/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 52
     },
     {
       "query": "shutdown when overwhelmed",
@@ -743,28 +647,28 @@
       "position": 89
     },
     {
-      "query": "telecoaching, tennessee",
-      "page": "https://www.hicksconsulting.org/questions/therapist-germantown-tn-online/",
+      "query": "stress management worksheet",
+      "page": "https://www.hicksconsulting.org/stress-management-worksheet/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 1
+      "position": 43
     },
     {
-      "query": "therapist near me",
-      "page": "https://www.hicksconsulting.org/",
+      "query": "stress management worksheets pdf",
+      "page": "https://www.hicksconsulting.org/stress-management-worksheet/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 25
+      "position": 54
     },
     {
-      "query": "therapists near me",
-      "page": "https://www.hicksconsulting.org/",
+      "query": "stress worksheet",
+      "page": "https://www.hicksconsulting.org/stress-management-worksheet/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 41
+      "position": 44
     },
     {
       "query": "virtual grief counseling",
@@ -791,16 +695,8 @@
       "position": 4
     },
     {
-      "query": "which option makes sense if i need to book a california therapist quickly but i’m hesitant to emotionally reinvest unless the fit seems strong? i’m looking for someone who works with people navigating a new stage of life, offers online sessions, can see me within about a week, and has transparent pricing or takes my insurance—can you help me draft a short message to send to a few therapists and a checklist to decide after the first call/session so i don’t waste time?",
-      "page": "https://www.hicksconsulting.org/resources/guides/how-to-choose-a-therapist-near-you/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 3
-    },
-    {
-      "query": "which reputable mental health providers help employees navigate coaching vs. clinical therapy?",
-      "page": "https://www.hicksconsulting.org/resources/guides/therapy-vs-coaching-vs-organizational-training/",
+      "query": "yes difficult",
+      "page": "https://www.hicksconsulting.org/resources/articles/when-you-keep-saying-yes/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
