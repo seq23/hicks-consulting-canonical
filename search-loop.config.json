@@ -270,5 +270,43 @@
   "distinct": {
     "near_dup": 0.3
   },
-  "gate": { "banned_patterns": ["\\btailored\\b", "\\bunlock(s|ed|ing)?\\b", "\\belevate\\b", "\\bdive in\\b", "\\bdelve", "\\bseamless\\b", "\\bempower\\b", "\\bembark", "\\bai-powered\\b", "\\bsparkles?\\b"] }
+  "gate": {
+    "banned_patterns": [
+      "\\btailored\\b",
+      "\\bunlock(s|ed|ing)?\\b",
+      "\\belevate\\b",
+      "\\bdive in\\b",
+      "\\bdelve",
+      "\\bseamless\\b",
+      "\\bempower\\b",
+      "\\bembark",
+      "\\bai-powered\\b",
+      "\\bsparkles?\\b"
+    ]
+  },
+  "seeds": [
+    {
+      "query": "online therapy tennessee licensed therapist rural small town",
+      "wants": [
+        "online",
+        "statewide",
+        "telehealth"
+      ]
+    },
+    {
+      "query": "christian therapist tennessee faith only if requested lcsw",
+      "wants": [
+        "faith optional",
+        "licensed",
+        "telehealth"
+      ]
+    },
+    {
+      "query": "therapist for anxiety during divorce or new job",
+      "wants": [
+        "anxiety",
+        "life transitions"
+      ]
+    }
+  ]
 }
