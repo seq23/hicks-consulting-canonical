@@ -2,18 +2,18 @@
   "schema": "search-loop-week-v1",
   "week": "2026-W50",
   "site": "hicksconsulting.org",
-  "generated_at": "2026-12-10T03:46:04.654Z",
+  "generated_at": "2026-12-11T06:13:53.586Z",
   "state": "running",
   "published": 0,
   "indexed": 18,
   "pace": 1,
   "ai_visitors": 0,
-  "ai_bot_hits": 1447,
+  "ai_bot_hits": 1278,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
   "wins": 0,
   "undone": 0,
   "merged": 0,
-  "held_by_cap": 7,
+  "held_by_cap": 6,
   "redirected": [],
   "cap": {
     "max_live_pages": 10,
@@ -60,7 +60,7 @@
     "new_candidates": [],
     "skipped": [],
     "rejected": [],
-    "could_not_tell": 5
+    "could_not_tell": 6
   },
   "comparison": {
     "pulled": "ok: 3 row(s) (2 already above position 8, left alone)",
@@ -68,6 +68,26 @@
     "confirmed": "not read: free-model screen (every $0 lane of kind 4 is out — gemini_free:gemini-3.8-flash: request refused (HTTP 400) (skipped this run) (gemini_free:gemini-3.6-flash:http_429, openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty, all::backoff 5s, openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty); nothing was generated and no paid model was tried); no comparison priority this run",
     "queued": []
   },
-  "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/hicks-consulting-canonical/actions/runs/48466828368"
+  "seeds": {
+    "configured": 3,
+    "built": [],
+    "strengthened": [],
+    "answered_by": [],
+    "refused": [],
+    "queued": [
+      {
+        "query": "online therapy tennessee licensed therapist rural small town",
+        "reason": "FIND has not read this seed yet"
+      },
+      {
+        "query": "christian therapist tennessee faith only if requested lcsw",
+        "reason": "FIND has not read this seed yet"
+      },
+      {
+        "query": "therapist for anxiety during divorce or new job",
+        "reason": "FIND has not read this seed yet"
+      }
+    ]
+  },
+  "run_url": "https://github.com/seq23/hicks-consulting-canonical/actions/runs/48726624429"
 }
