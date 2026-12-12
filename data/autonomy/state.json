@@ -3,14 +3,14 @@
   "runtimeMode": "FULL_SAFE_AUTONOMY",
   "paused": false,
   "emergencyStop": false,
-  "lastCycleAt": "2026-12-09T01:27:19.166Z",
+  "lastCycleAt": "2026-12-12T07:50:24.151Z",
   "lastCycleStatus": "COMPLETED_NO_NEW_SCHEDULED_ITEMS",
   "currentPhase": "IDLE",
   "counts": {
     "system_blocked": 8,
-    "skipped_prohibited_action": 30,
+    "skipped_prohibited_action": 31,
     "failed_retryable": 1,
-    "discovered": 63
+    "discovered": 68
   },
   "velocityContract": "data/system/publishing_velocity_contract.json",
   "draftingProvider": {
@@ -19,7 +19,7 @@
     "requiredEnvironment": [
       "OPENROUTER_API_KEY"
     ],
-    "lastSuccessfulDraftAt": "2026-12-09T01:27:19.166Z",
+    "lastSuccessfulDraftAt": "2026-12-12T07:50:24.151Z",
     "lastProviderGate": null,
     "lastDraftLane": "gemini_free",
     "lastDraftModel": "gemini-3.1-flash-lite"

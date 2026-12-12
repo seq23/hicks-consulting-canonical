@@ -1280,6 +1280,35 @@
       "createdAt": "2026-12-12T07:06:46.891Z",
       "blocksOtherWork": false,
       "clientActionRequired": false
+    },
+    {
+      "id": "exception-brief-black_women_healing-whitepaper-1797061837024",
+      "candidateId": "brief-black_women_healing-whitepaper",
+      "decision": "REPAIR_REQUIRED",
+      "findings": [
+        {
+          "code": "THIN_CONTENT",
+          "severity": "repairable",
+          "message": "Draft has 966 words; minimum is 2000."
+        }
+      ],
+      "createdAt": "2026-12-12T07:50:24.151Z",
+      "blocksOtherWork": false,
+      "clientActionRequired": false
+    },
+    {
+      "id": "exception-continuity-insight-2027-01-28-aefce6ee19d6-1797061837024",
+      "candidateId": "continuity-insight-2027-01-28-aefce6ee19d6",
+      "decision": "SKIPPED_PROHIBITED_ACTION",
+      "findings": [
+        {
+          "code": "LOW_ADMISSION_SCORE",
+          "severity": "advisory"
+        }
+      ],
+      "createdAt": "2026-12-12T07:50:24.151Z",
+      "blocksOtherWork": false,
+      "clientActionRequired": false
     }
   ]
 }

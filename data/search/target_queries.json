@@ -6648,7 +6648,7 @@
     }
   ],
   "discovery_gap_pass": {
-    "at": "2026-12-09T01:27:17.972Z",
+    "at": "2026-12-12T07:50:22.773Z",
     "by": "scripts/queries/score_discovery_gap.mjs",
     "why": "The observer read a 7-query hand-written list while Search Console reported 46 queries that actually put this practice in front of someone. The measured list is now the target list, ordered so the observer spends its 25-query budget on the queries a client arrives through.",
     "expansion_sources": [
@@ -6720,7 +6720,7 @@
     },
     "counts": {
       "total_targets": 216,
-      "added_this_pass": 4,
+      "added_this_pass": 0,
       "with_openness_reading": 16,
       "lead_intent": {
         "T1_LOCAL_READY": 60,
