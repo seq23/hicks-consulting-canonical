@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "receipt_id": "2026-12-14T05-04-51.549Z-49216712879",
-  "attempted_at": "2026-12-14T05:04:51.549Z",
+  "receipt_id": "2026-12-15T11-27-39.436Z-49529375248",
+  "attempted_at": "2026-12-15T11:27:39.436Z",
   "publication_trigger": "ONLY_AFTER_EXISTING_CONTENT_PUBLISH_WORKFLOW_SUCCEEDS",
   "chain": [
     "successful_publish",
@@ -15,14 +15,14 @@
   "sitemap_refresh": {
     "status": "SUCCESS",
     "sitemap_url": "https://www.hicksconsulting.org/sitemap.xml",
-    "sitemap_sha256": "994a5135d32bd83ab5431628aaf26c4657698d2db2e1dbef6018338a595d475f",
-    "url_count": 170
+    "sitemap_sha256": "4d870735c7ca9178322111d9b199341cd3d7cbe9602fa80e15d0833d3861015e",
+    "url_count": 171
   },
   "indexnow": {
     "status": "SUCCESS",
     "attempted": true,
     "http_status": 200,
-    "submitted_urls": 170,
+    "submitted_urls": 171,
     "key_location": "https://www.hicksconsulting.org/indexnow.txt"
   },
   "gsc_sitemap_submission": {
@@ -46,7 +46,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-12-12T03:13:54Z"
+        "last_crawl_time": "2026-12-15T01:28:38Z"
       },
       {
         "url": "https://www.hicksconsulting.org/therapy/",
@@ -73,7 +73,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-12-06T21:46:01Z"
+        "last_crawl_time": "2026-12-14T12:28:23Z"
       },
       {
         "url": "https://www.hicksconsulting.org/organizational-training-inquiry/",
@@ -197,7 +197,7 @@
   "durable_receipt": {
     "status": "SUCCESS",
     "latest_path": "data/distribution/provider_receipt.json",
-    "history_path": "data/distribution/receipts/2026-12-14T05-04-51.549Z-49216712879.json"
+    "history_path": "data/distribution/receipts/2026-12-15T11-27-39.436Z-49529375248.json"
   },
   "observation_feedback": {
     "status": "SUCCESS",
