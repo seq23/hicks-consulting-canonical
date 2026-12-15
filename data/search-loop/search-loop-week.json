@@ -1,29 +1,33 @@
 {
   "schema": "search-loop-week-v1",
-  "week": "2026-W50",
+  "week": "2026-W51",
   "site": "hicksconsulting.org",
-  "generated_at": "2026-12-14T04:00:12.291Z",
+  "generated_at": "2026-12-15T10:22:14.286Z",
   "state": "running",
   "published": 0,
   "indexed": 18,
   "pace": 1,
   "ai_visitors": 0,
-  "ai_bot_hits": 1319,
+  "ai_bot_hits": 1105,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
   "wins": 0,
   "undone": 0,
   "merged": 0,
-  "held_by_cap": 7,
+  "held_by_cap": 6,
   "redirected": [],
   "cap": {
     "max_live_pages": 10,
     "live": 18,
     "room": 0,
-    "why": "held at the floor 10: impressions fell (884 vs 1040)"
+    "why": "held at the floor 10: impressions fell (881 vs 1013)"
   },
   "notes": [
     "not read: AI answer misses (Boss OS does not know hicksconsulting.org (HTTP 404)); could not tell this run",
-    "BUILD held by the cap: 18 live engine page(s), cap 10 (held at the floor 10: impressions fell (884 vs 1040)); 1 more page(s) today would have gone over it, those searches stay queued",
+    "FIND relevance_screen: not read: the free model did not return {\"keep\":[...]} (lexical floor only)",
+    "FIND top10: not read: no BRAVE_SEARCH_API_KEY",
+    "NAMED NOTE [FIND_TOPICS_UNASKED] autocomplete stopped at its budget of 80 calls before 2 of 35 topic seed(s) were asked (first: \"christian coaching\"); raise find.max_autocomplete_calls or trim topics",
+    "cap: held at the floor 10: impressions fell (881 vs 1013)",
+    "BUILD held by the cap: 18 live engine page(s), cap 10 (held at the floor 10: impressions fell (881 vs 1013)); 1 more page(s) today would have gone over it, those searches stay queued",
     "CHECK: published pages are frozen on this site; checkpoints are recorded, no page is strengthened, undone or merged"
   ],
   "lanes": {
@@ -60,12 +64,12 @@
     "new_candidates": [],
     "skipped": [],
     "rejected": [],
-    "could_not_tell": 7
+    "could_not_tell": 6
   },
   "comparison": {
-    "pulled": "ok: 3 row(s) (2 already above position 8, left alone)",
-    "candidates": 1,
-    "confirmed": "not read: free-model screen (every $0 lane of kind 4 is out — gemini_free:gemini-3.8-flash: request refused (HTTP 400) (skipped this run) (gemini_free:gemini-3.6-flash:http_429, openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty, all::backoff 5s, openrouter_free:nemotron-3-ultra-550b-a55b:free:empty, openrouter_free:nemotron-3.5-super-vl:free:empty); nothing was generated and no paid model was tried); no comparison priority this run",
+    "pulled": "ok: 0 row(s)",
+    "candidates": 0,
+    "confirmed": "not read: free-model screen (the free model did not return {\"keep\":[...]}); no comparison priority this run",
     "queued": []
   },
   "seeds": {
@@ -77,17 +81,17 @@
     "queued": [
       {
         "query": "online therapy tennessee licensed therapist rural small town",
-        "reason": "FIND has not read this seed yet"
+        "reason": "not built this run: the free-model relevance screen was not read (the free model did not return {\"keep\":[...]})"
       },
       {
         "query": "christian therapist tennessee faith only if requested lcsw",
-        "reason": "FIND has not read this seed yet"
+        "reason": "not built this run: the free-model relevance screen was not read (the free model did not return {\"keep\":[...]})"
       },
       {
         "query": "therapist for anxiety during divorce or new job",
-        "reason": "FIND has not read this seed yet"
+        "reason": "not built this run: the free-model relevance screen was not read (the free model did not return {\"keep\":[...]})"
       }
     ]
   },
-  "run_url": "https://github.com/seq23/hicks-consulting-canonical/actions/runs/49209155881"
+  "run_url": "https://github.com/seq23/hicks-consulting-canonical/actions/runs/49517707312"
 }
