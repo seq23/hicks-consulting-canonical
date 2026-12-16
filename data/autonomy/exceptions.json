@@ -1353,6 +1353,21 @@
       "createdAt": "2026-12-16T07:28:08.220Z",
       "blocksOtherWork": false,
       "clientActionRequired": false
+    },
+    {
+      "id": "exception-metadata-daily-033-3-1797459283811",
+      "candidateId": "daily-033-3",
+      "decision": "SKIPPED_UNSAFE_SEARCH_METADATA",
+      "findings": [
+        {
+          "code": "SEARCH_METADATA_UNRESOLVED",
+          "severity": "hard",
+          "route": "/resources/insights/what-it-looks-like-to-want-a-softer-life-without-wanting-a-smaller-one-how-it-shows-u/"
+        }
+      ],
+      "createdAt": "2026-12-16T22:14:43.811Z",
+      "blocksOtherWork": false,
+      "clientActionRequired": false
     }
   ]
 }
