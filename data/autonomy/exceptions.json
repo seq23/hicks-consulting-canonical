@@ -1309,6 +1309,21 @@
       "createdAt": "2026-12-12T07:50:24.151Z",
       "blocksOtherWork": false,
       "clientActionRequired": false
+    },
+    {
+      "id": "exception-metadata-daily-033-2-1797404459823",
+      "candidateId": "daily-033-2",
+      "decision": "SKIPPED_UNSAFE_SEARCH_METADATA",
+      "findings": [
+        {
+          "code": "SEARCH_METADATA_UNRESOLVED",
+          "severity": "hard",
+          "route": "/resources/insights/what-it-looks-like-to-want-a-softer-life-without-wanting-a-smaller-one-why-women-mini/"
+        }
+      ],
+      "createdAt": "2026-12-16T07:00:59.823Z",
+      "blocksOtherWork": false,
+      "clientActionRequired": false
     }
   ]
 }
