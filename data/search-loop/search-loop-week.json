@@ -2,13 +2,13 @@
   "schema": "search-loop-week-v1",
   "week": "2026-W51",
   "site": "hicksconsulting.org",
-  "generated_at": "2026-12-15T10:22:14.286Z",
+  "generated_at": "2026-12-16T06:09:32.654Z",
   "state": "running",
   "published": 0,
   "indexed": 18,
   "pace": 1,
   "ai_visitors": 0,
-  "ai_bot_hits": 1105,
+  "ai_bot_hits": 1114,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
   "wins": 0,
   "undone": 0,
@@ -23,10 +23,6 @@
   },
   "notes": [
     "not read: AI answer misses (Boss OS does not know hicksconsulting.org (HTTP 404)); could not tell this run",
-    "FIND relevance_screen: not read: the free model did not return {\"keep\":[...]} (lexical floor only)",
-    "FIND top10: not read: no BRAVE_SEARCH_API_KEY",
-    "NAMED NOTE [FIND_TOPICS_UNASKED] autocomplete stopped at its budget of 80 calls before 2 of 35 topic seed(s) were asked (first: \"christian coaching\"); raise find.max_autocomplete_calls or trim topics",
-    "cap: held at the floor 10: impressions fell (881 vs 1013)",
     "BUILD held by the cap: 18 live engine page(s), cap 10 (held at the floor 10: impressions fell (881 vs 1013)); 1 more page(s) today would have gone over it, those searches stay queued",
     "CHECK: published pages are frozen on this site; checkpoints are recorded, no page is strengthened, undone or merged"
   ],
@@ -93,5 +89,5 @@
       }
     ]
   },
-  "run_url": "https://github.com/seq23/hicks-consulting-canonical/actions/runs/49517707312"
+  "run_url": "https://github.com/seq23/hicks-consulting-canonical/actions/runs/49732345364"
 }
