@@ -3371,7 +3371,7 @@
         "Risks and limitations",
         "Recommended next steps"
       ],
-      "state": "FAILED_RETRYABLE",
+      "state": "SYSTEM_BLOCKED",
       "routineApprovalRequired": true,
       "publicOnlyAfterApproval": true,
       "source": "legacy_generated_queue_migration",
@@ -3469,18 +3469,60 @@
           "to": "FAILED_RETRYABLE",
           "at": "2026-12-12T07:50:24.151Z",
           "reason": "Candidate did not satisfy the final Safe Harbor gate."
+        },
+        {
+          "from": "FAILED_RETRYABLE",
+          "to": "SCORED",
+          "at": "2026-12-16T07:28:08.220Z",
+          "reason": "Candidate score normalized for autonomous admission."
+        },
+        {
+          "from": "SCORED",
+          "to": "ADMITTED",
+          "at": "2026-12-16T07:28:08.220Z",
+          "reason": "Candidate admitted inside the existing content policy and ownership boundaries."
+        },
+        {
+          "from": "ADMITTED",
+          "to": "DRAFTING",
+          "at": "2026-12-16T07:28:08.220Z",
+          "reason": "Structured LLM drafting started."
+        },
+        {
+          "from": "DRAFTING",
+          "to": "DRAFTED",
+          "at": "2026-12-16T07:28:08.220Z",
+          "reason": "Structured draft produced."
+        },
+        {
+          "from": "DRAFTED",
+          "to": "VALIDATING",
+          "at": "2026-12-16T07:28:08.220Z",
+          "reason": "Safe Harbor validation started."
+        },
+        {
+          "from": "VALIDATING",
+          "to": "REPAIRING",
+          "at": "2026-12-16T07:28:08.220Z",
+          "reason": "Repairable Safe Harbor findings detected."
+        },
+        {
+          "from": "REPAIRING",
+          "to": "SYSTEM_BLOCKED",
+          "at": "2026-12-16T07:28:08.220Z",
+          "reason": "Candidate exhausted 3 Safe Harbor attempts without clearing its findings."
         }
       ],
-      "updatedAt": "2026-12-12T07:50:24.151Z",
+      "updatedAt": "2026-12-16T07:28:08.220Z",
       "providerGate": null,
       "draftLane": "gemini_free",
       "draftModel": "gemini-3.1-flash-lite",
-      "attempts": 2,
+      "attempts": 3,
       "findings": [
         {
           "code": "THIN_CONTENT",
           "severity": "repairable",
-          "message": "Draft has 966 words; minimum is 2000."
+          "message": "Draft has 969 words; minimum is 2000."
         }
       ]
     },
@@ -4010,7 +4052,7 @@
         "What to do next",
         "When to seek support"
       ],
-      "state": "DISCOVERED",
+      "state": "SKIPPED_PROHIBITED_ACTION",
       "routineApprovalRequired": true,
       "publicOnlyAfterApproval": true,
       "source": "legacy_generated_queue_migration",
@@ -4025,8 +4067,21 @@
           "to": "DISCOVERED",
           "at": "2026-10-05T10:49:11.192Z",
           "reason": "Migrated from the prior approval-only generated queue."
+        },
+        {
+          "from": "DISCOVERED",
+          "to": "SCORED",
+          "at": "2026-12-16T07:28:08.220Z",
+          "reason": "Candidate score normalized for autonomous admission."
+        },
+        {
+          "from": "SCORED",
+          "to": "SKIPPED_PROHIBITED_ACTION",
+          "at": "2026-12-16T07:28:08.220Z",
+          "reason": "Candidate did not meet the configured admission score."
         }
-      ]
+      ],
+      "updatedAt": "2026-12-16T07:28:08.220Z"
     },
     {
       "id": "continuity-insight-2027-02-01-26d1cd859b51",
