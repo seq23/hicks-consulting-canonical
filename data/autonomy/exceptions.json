@@ -1368,6 +1368,21 @@
       "createdAt": "2026-12-16T22:14:43.811Z",
       "blocksOtherWork": false,
       "clientActionRequired": false
+    },
+    {
+      "id": "exception-metadata-daily-033-4-1797534163844",
+      "candidateId": "daily-033-4",
+      "decision": "SKIPPED_UNSAFE_SEARCH_METADATA",
+      "findings": [
+        {
+          "code": "SEARCH_METADATA_UNRESOLVED",
+          "severity": "hard",
+          "route": "/resources/insights/what-it-looks-like-to-want-a-softer-life-without-wanting-a-smaller-one-a-gentler-trut/"
+        }
+      ],
+      "createdAt": "2026-12-17T19:02:43.844Z",
+      "blocksOtherWork": false,
+      "clientActionRequired": false
     }
   ]
 }
