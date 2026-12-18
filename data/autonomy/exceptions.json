@@ -1398,6 +1398,34 @@
       "createdAt": "2026-12-18T18:56:32.218Z",
       "blocksOtherWork": false,
       "clientActionRequired": false
+    },
+    {
+      "id": "exception-continuity-insight-2027-02-01-26d1cd859b51-1797624109417",
+      "candidateId": "continuity-insight-2027-02-01-26d1cd859b51",
+      "decision": "SKIPPED_PROHIBITED_ACTION",
+      "findings": [
+        {
+          "code": "LOW_ADMISSION_SCORE",
+          "severity": "advisory"
+        }
+      ],
+      "createdAt": "2026-12-18T20:01:49.357Z",
+      "blocksOtherWork": false,
+      "clientActionRequired": false
+    },
+    {
+      "id": "exception-continuity-insight-2027-02-02-a26c1cea0ae8-1797624109417",
+      "candidateId": "continuity-insight-2027-02-02-a26c1cea0ae8",
+      "decision": "SKIPPED_PROHIBITED_ACTION",
+      "findings": [
+        {
+          "code": "LOW_ADMISSION_SCORE",
+          "severity": "advisory"
+        }
+      ],
+      "createdAt": "2026-12-18T20:01:49.357Z",
+      "blocksOtherWork": false,
+      "clientActionRequired": false
     }
   ]
 }
