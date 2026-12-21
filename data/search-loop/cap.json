@@ -2,8 +2,8 @@
   "schema": "search-loop-cap-v1",
   "max_live_pages": 10,
   "config_value": null,
-  "reason": "held at the floor 10: impressions fell (881 vs 1013)",
-  "last_eval_week": "2026-W51",
+  "reason": "held at the floor 10: impressions fell (912 vs 915)",
+  "last_eval_week": "2026-W52",
   "history": [
     {
       "at": "2026-11-03T13:34:39.095Z",
@@ -75,10 +75,16 @@
       "from": 10,
       "to": 10,
       "reason": "held at the floor 10: impressions fell (881 vs 1013)"
+    },
+    {
+      "at": "2026-12-21T21:19:54.058Z",
+      "week": "2026-W52",
+      "from": 10,
+      "to": 10,
+      "reason": "held at the floor 10: impressions fell (912 vs 915)"
     }
   ],
   "held": {
-    "2026-11-20": 1,
     "2026-11-21": 1,
     "2026-11-22": 1,
     "2026-11-23": 1,
@@ -105,11 +111,12 @@
     "2026-12-17": 1,
     "2026-12-18": 1,
     "2026-12-19": 1,
-    "2026-12-20": 1
+    "2026-12-20": 1,
+    "2026-12-21": 1
   },
   "impressions": {
-    "last_28": 881,
-    "prev_28": 1013
+    "last_28": 912,
+    "prev_28": 915
   },
   "blitz": [
     {
