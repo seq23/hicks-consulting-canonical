@@ -1426,6 +1426,21 @@
       "createdAt": "2026-12-18T20:01:49.357Z",
       "blocksOtherWork": false,
       "clientActionRequired": false
+    },
+    {
+      "id": "exception-metadata-daily-034-1-1797893095318",
+      "candidateId": "daily-034-1",
+      "decision": "SKIPPED_UNSAFE_SEARCH_METADATA",
+      "findings": [
+        {
+          "code": "SEARCH_METADATA_UNRESOLVED",
+          "severity": "hard",
+          "route": "/resources/insights/why-so-many-women-need-more-room-before-they-need-more-advice-what-this-looks-like-in/"
+        }
+      ],
+      "createdAt": "2026-12-21T22:44:55.318Z",
+      "blocksOtherWork": false,
+      "clientActionRequired": false
     }
   ]
 }
