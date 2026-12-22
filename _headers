@@ -1,6 +1,6 @@
-# Keep contact links readable without Cloudflare's email-decode JavaScript.
+# Contact links stay readable through Cloudflare because the build wraps each page in <!--email_off--> (scripts/install_email_off.js). Do not add no-transform here: it also turns off gzip/Brotli.
 /*
-  Cache-Control: public, max-age=0, must-revalidate, no-transform
+  Cache-Control: public, max-age=0, must-revalidate
   X-Frame-Options: SAMEORIGIN
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
