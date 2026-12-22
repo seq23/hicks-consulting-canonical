@@ -4238,7 +4238,7 @@
         "How to tell it is working",
         "Next step"
       ],
-      "state": "DISCOVERED",
+      "state": "SKIPPED_PROHIBITED_ACTION",
       "routineApprovalRequired": true,
       "publicOnlyAfterApproval": true,
       "source": "legacy_generated_queue_migration",
@@ -4253,8 +4253,21 @@
           "to": "DISCOVERED",
           "at": "2026-10-05T10:49:11.192Z",
           "reason": "Migrated from the prior approval-only generated queue."
+        },
+        {
+          "from": "DISCOVERED",
+          "to": "SCORED",
+          "at": "2026-12-22T21:01:15.749Z",
+          "reason": "Candidate score normalized for autonomous admission."
+        },
+        {
+          "from": "SCORED",
+          "to": "SKIPPED_PROHIBITED_ACTION",
+          "at": "2026-12-22T21:01:15.749Z",
+          "reason": "Candidate did not meet the configured admission score."
         }
-      ]
+      ],
+      "updatedAt": "2026-12-22T21:01:15.749Z"
     },
     {
       "id": "continuity-insight-2027-02-03-79fd9a39acb7",
@@ -4287,7 +4300,7 @@
         "How to tell it is working",
         "Next step"
       ],
-      "state": "DISCOVERED",
+      "state": "SKIPPED_PROHIBITED_ACTION",
       "routineApprovalRequired": true,
       "publicOnlyAfterApproval": true,
       "source": "legacy_generated_queue_migration",
@@ -4302,8 +4315,21 @@
           "to": "DISCOVERED",
           "at": "2026-10-12T10:52:18.429Z",
           "reason": "Migrated from the prior approval-only generated queue."
+        },
+        {
+          "from": "DISCOVERED",
+          "to": "SCORED",
+          "at": "2026-12-22T21:01:15.749Z",
+          "reason": "Candidate score normalized for autonomous admission."
+        },
+        {
+          "from": "SCORED",
+          "to": "SKIPPED_PROHIBITED_ACTION",
+          "at": "2026-12-22T21:01:15.749Z",
+          "reason": "Candidate did not meet the configured admission score."
         }
-      ]
+      ],
+      "updatedAt": "2026-12-22T21:01:15.749Z"
     },
     {
       "id": "continuity-insight-2027-02-04-e097c2e4417c",
@@ -7672,6 +7698,55 @@
           "from": null,
           "to": "DISCOVERED",
           "at": "2026-12-16T19:53:27.145Z",
+          "reason": "Migrated from the prior approval-only generated queue."
+        }
+      ]
+    },
+    {
+      "id": "brief-general_emotional_wellness-whitepaper",
+      "clusterId": "general_emotional_wellness",
+      "clusterTitle": "General emotional wellness and intentional living",
+      "query": "General emotional wellness and intentional living",
+      "contentType": "white-papers",
+      "title": "What helps when grief shows up months later out of nowhere?",
+      "suggestedRoute": "/resources/white-papers/what-helps-when-grief-shows-up-months-later-out-of-nowhere/",
+      "targetWords": 2500,
+      "minimumWords": 2000,
+      "sourceSignalCount": 236,
+      "score": 100,
+      "llmPrompt": "Create a humanized whitepaper draft for Hicks Consulting.\nTitle: What helps when grief shows up months later out of nowhere?\nThis page exists to answer exactly one real question a person typed or said: \"What helps when grief shows up months later out of nowhere?\". Answer THAT question, in that person's words, in the first two sentences. Do not broaden it into a general overview of General emotional wellness and intentional living; other pages on this site cover other questions in the same area and this one must not overlap them.\nMinimum words: 2000. Target words: 2500.\nWrite in a warm, grounded, specific voice. Do not diagnose. Do not guarantee outcomes. Do not invent client stories.\nInclude these sections: Executive summary; The question people are actually asking; What the evidence shows; Audience analysis; Framework; Implementation guidance; Risks and limitations; Recommended next steps.\nApproved conversion path after value is delivered: https://monika-hicks.clientsecure.me/",
+      "humanizationChecklist": [
+        "Use plain human language rather than generic therapy marketing copy.",
+        "Vary sentence rhythm and paragraph length.",
+        "Include concrete examples without inventing client stories.",
+        "Avoid exaggerated claims, guarantees, diagnosis, or pressure language.",
+        "Keep Monika Hicks / Hicks Consulting entity references consistent.",
+        "End with an approved conversion path only after value is delivered."
+      ],
+      "conversionPath": "https://monika-hicks.clientsecure.me/",
+      "sections": [
+        "Executive summary",
+        "The question people are actually asking",
+        "What the evidence shows",
+        "Audience analysis",
+        "Framework",
+        "Implementation guidance",
+        "Risks and limitations",
+        "Recommended next steps"
+      ],
+      "state": "DISCOVERED",
+      "routineApprovalRequired": true,
+      "publicOnlyAfterApproval": true,
+      "source": "legacy_generated_queue_migration",
+      "legacy": {
+        "publishMode": "full_safe_autonomy"
+      },
+      "createdAt": "2026-12-22T21:01:15.479Z",
+      "history": [
+        {
+          "from": null,
+          "to": "DISCOVERED",
+          "at": "2026-12-22T21:01:15.614Z",
           "reason": "Migrated from the prior approval-only generated queue."
         }
       ]

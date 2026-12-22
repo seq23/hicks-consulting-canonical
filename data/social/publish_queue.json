@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:01:48.982Z",
+  "generatedAt": "2026-12-22T21:01:15.495Z",
   "publishMode": "full_safe_autonomy",
   "items": [
     {
@@ -386,8 +386,8 @@
       },
       "targetWords": 1400,
       "minimumWords": 1120,
-      "sourceSignalCount": 17,
-      "score": 100,
+      "sourceSignalCount": 4,
+      "score": 80,
       "publishMode": "full_safe_autonomy",
       "autonomyStatus": "SYSTEM_BLOCKED",
       "routineApprovalRequired": false,
@@ -644,23 +644,6 @@
       "contentType": "fanout",
       "title": "What does it mean to be high-functioning and still not okay?",
       "suggestedRoute": "/resources/insights/what-does-it-mean-to-be-high-functioning-and-still-not-okay/",
-      "targetWords": 900,
-      "minimumWords": 720,
-      "sourceSignalCount": 1,
-      "score": 20,
-      "publishMode": "full_safe_autonomy",
-      "llmGeneratedRequired": true,
-      "publicOnlyAfterApproval": false,
-      "createdAt": "2026-05-26T16:01:06.042Z",
-      "humanizationChecklist": [
-        "Use plain human language rather than generic therapy marketing copy.",
-        "Vary sentence rhythm and paragraph length.",
-        "Include concrete examples without inventing client stories.",
-        "Avoid exaggerated claims, guarantees, diagnosis, or pressure language.",
-        "Keep Monika Hicks / Hicks Consulting entity references consistent.",
-        "End with an approved conversion path only after value is delivered."
-      ],
-      "conversionPath": "https://monika-hicks.clientsecure.me/",
       "sections": [
         "Short answer",
         "Who this is for",
@@ -670,10 +653,6 @@
         "What to do next",
         "When to seek support"
       ],
-      "llmPrompt": "Create a humanized fanout draft for Hicks Consulting.\nTitle: What does it mean to be high-functioning and still not okay?\nThis page exists to answer exactly one real question a person typed or said: \"What does it mean to be high-functioning and still not okay?\". Answer THAT question, in that person's words, in the first two sentences. Do not broaden it into a general overview of Gen Z and millennial mental health language; other pages on this site cover other questions in the same area and this one must not overlap them.\nMinimum words: 720. Target words: 900.\nWrite in a warm, grounded, specific voice. Do not diagnose. Do not guarantee outcomes. Do not invent client stories.\nInclude these sections: Short answer; Who this is for; What it looks like; How to tell the difference; Common mistakes; What to do next; When to seek support.\nApproved conversion path after value is delivered: https://monika-hicks.clientsecure.me/",
-      "queueType": "content_brief",
-      "autonomyStatus": "SKIPPED_PROHIBITED_ACTION",
-      "routineApprovalRequired": false,
       "demandPhrasing": {
         "source": "config/demand_phrasings.json",
         "familyId": "genz_millennial_mental_health",
@@ -692,7 +671,28 @@
             "queryCount": 1
           }
         ]
-      }
+      },
+      "targetWords": 900,
+      "minimumWords": 720,
+      "sourceSignalCount": 1,
+      "score": 20,
+      "publishMode": "full_safe_autonomy",
+      "autonomyStatus": "SKIPPED_PROHIBITED_ACTION",
+      "routineApprovalRequired": false,
+      "llmGeneratedRequired": true,
+      "publicOnlyAfterApproval": false,
+      "createdAt": "2026-05-26T16:01:06.042Z",
+      "humanizationChecklist": [
+        "Use plain human language rather than generic therapy marketing copy.",
+        "Vary sentence rhythm and paragraph length.",
+        "Include concrete examples without inventing client stories.",
+        "Avoid exaggerated claims, guarantees, diagnosis, or pressure language.",
+        "Keep Monika Hicks / Hicks Consulting entity references consistent.",
+        "End with an approved conversion path only after value is delivered."
+      ],
+      "conversionPath": "https://monika-hicks.clientsecure.me/",
+      "llmPrompt": "Create a humanized fanout draft for Hicks Consulting.\nTitle: What does it mean to be high-functioning and still not okay?\nThis page exists to answer exactly one real question a person typed or said: \"What does it mean to be high-functioning and still not okay?\". Answer THAT question, in that person's words, in the first two sentences. Do not broaden it into a general overview of Gen Z and millennial mental health language; other pages on this site cover other questions in the same area and this one must not overlap them.\nMinimum words: 720. Target words: 900.\nWrite in a warm, grounded, specific voice. Do not diagnose. Do not guarantee outcomes. Do not invent client stories.\nInclude these sections: Short answer; Who this is for; What it looks like; How to tell the difference; Common mistakes; What to do next; When to seek support.\nApproved conversion path after value is delivered: https://monika-hicks.clientsecure.me/",
+      "queueType": "content_brief"
     },
     {
       "id": "brief-burnout_boundaries-article",
@@ -2520,7 +2520,7 @@
       "sourceSignalCount": 1,
       "score": 45.6,
       "publishMode": "full_safe_autonomy",
-      "autonomyStatus": "DISCOVERED",
+      "autonomyStatus": "SKIPPED_PROHIBITED_ACTION",
       "llmGeneratedRequired": true,
       "routineApprovalRequired": false,
       "publicOnlyAfterApproval": false,
@@ -2581,7 +2581,7 @@
       "sourceSignalCount": 1,
       "score": 45.14,
       "publishMode": "full_safe_autonomy",
-      "autonomyStatus": "DISCOVERED",
+      "autonomyStatus": "SKIPPED_PROHIBITED_ACTION",
       "llmGeneratedRequired": true,
       "routineApprovalRequired": false,
       "publicOnlyAfterApproval": false,
@@ -6986,6 +6986,64 @@
         "When it is time to talk to someone"
       ],
       "llmPrompt": "Create a humanized guide draft for Hicks Consulting.\nTitle: I can explain exactly what is wrong with me and I still cannot change it\nThis page exists to answer exactly one real question a person typed or said: \"I can explain exactly what is wrong with me and I still cannot change it\". Answer THAT question, in that person's words, in the first two sentences. Do not broaden it into a general overview of Gen Z and millennial mental health language; other pages on this site cover other questions in the same area and this one must not overlap them.\nMinimum words: 1120. Target words: 1400.\nWrite in a warm, grounded, specific voice. Do not diagnose. Do not guarantee outcomes. Do not invent client stories.\nInclude these sections: You are not imagining it; What this usually means; The pattern underneath; What to try this week; What not to do; When it is time to talk to someone.\nApproved conversion path after value is delivered: https://monika-hicks.clientsecure.me/",
+      "queueType": "content_brief"
+    },
+    {
+      "id": "brief-general_emotional_wellness-whitepaper",
+      "clusterId": "general_emotional_wellness",
+      "clusterTitle": "General emotional wellness and intentional living",
+      "contentType": "whitepaper",
+      "title": "What helps when grief shows up months later out of nowhere?",
+      "suggestedRoute": "/resources/white-papers/what-helps-when-grief-shows-up-months-later-out-of-nowhere/",
+      "sections": [
+        "Executive summary",
+        "The question people are actually asking",
+        "What the evidence shows",
+        "Audience analysis",
+        "Framework",
+        "Implementation guidance",
+        "Risks and limitations",
+        "Recommended next steps"
+      ],
+      "demandPhrasing": {
+        "source": "config/demand_phrasings.json",
+        "familyId": "general_emotional_wellness",
+        "clusterId": null,
+        "form": "what",
+        "groundedIn": [
+          "data/intake/query_clusters.json#general_emotional_wellness",
+          "data/intake/normalized_query_signals.json tag:general_emotional_wellness"
+        ],
+        "evidence": [
+          {
+            "kind": "cluster",
+            "id": "general_emotional_wellness",
+            "title": "General emotional wellness and intentional living",
+            "score": 100,
+            "queryCount": 236
+          }
+        ]
+      },
+      "targetWords": 2500,
+      "minimumWords": 2000,
+      "sourceSignalCount": 236,
+      "score": 100,
+      "publishMode": "full_safe_autonomy",
+      "autonomyStatus": "DISCOVERED",
+      "routineApprovalRequired": false,
+      "llmGeneratedRequired": true,
+      "publicOnlyAfterApproval": false,
+      "createdAt": "2026-12-22T21:01:15.479Z",
+      "humanizationChecklist": [
+        "Use plain human language rather than generic therapy marketing copy.",
+        "Vary sentence rhythm and paragraph length.",
+        "Include concrete examples without inventing client stories.",
+        "Avoid exaggerated claims, guarantees, diagnosis, or pressure language.",
+        "Keep Monika Hicks / Hicks Consulting entity references consistent.",
+        "End with an approved conversion path only after value is delivered."
+      ],
+      "conversionPath": "https://monika-hicks.clientsecure.me/",
+      "llmPrompt": "Create a humanized whitepaper draft for Hicks Consulting.\nTitle: What helps when grief shows up months later out of nowhere?\nThis page exists to answer exactly one real question a person typed or said: \"What helps when grief shows up months later out of nowhere?\". Answer THAT question, in that person's words, in the first two sentences. Do not broaden it into a general overview of General emotional wellness and intentional living; other pages on this site cover other questions in the same area and this one must not overlap them.\nMinimum words: 2000. Target words: 2500.\nWrite in a warm, grounded, specific voice. Do not diagnose. Do not guarantee outcomes. Do not invent client stories.\nInclude these sections: Executive summary; The question people are actually asking; What the evidence shows; Audience analysis; Framework; Implementation guidance; Risks and limitations; Recommended next steps.\nApproved conversion path after value is delivered: https://monika-hicks.clientsecure.me/",
       "queueType": "content_brief"
     }
   ]
