@@ -117,11 +117,31 @@ function injectOrganizationSchema() {
 // file keeps one source of truth. The result is inert static markup in the
 // shipped HTML - not client-side JS - so crawlers see it without executing
 // anything.
+// A post, never a hub or a core page: /resources/<section>/<slug>/ or /questions/<slug>/.
+function isPublishedPost(route) {
+  return /^(resources\/(insights|articles|guides|white-papers)|questions)\/[^/]+\/index\.html$/.test(route);
+}
+
+// Two validation errors in the shared node: openingHoursSpecification is not an
+// Organization property (it moves to ContactPoint.hoursAvailable), and Google
+// requires a name on ProfilePage.mainEntity. Applied to posts only: changes to
+// core pages wait for the client's approval (sites.json owner_approval).
+function repairOrganizationForPost(schema) {
+  const { openingHoursSpecification: hours, ...org } = schema;
+  if (hours) org.contactPoint = { '@type': 'ContactPoint', contactType: 'appointments', email: org.email, hoursAvailable: hours };
+  org.subjectOf = (org.subjectOf || []).map((item) => item['@type'] === 'ProfilePage'
+    ? { ...item, mainEntity: { '@type': 'Organization', '@id': org['@id'], name: org.name } }
+    : item);
+  return org;
+}
+
 function injectOrganizationSchemaSitewide() {
   const schemaPath = path.join(root, 'data', 'entities', 'org_schema.json');
   if (!fs.existsSync(schemaPath)) return;
   const schema = JSON.parse(fs.readFileSync(schemaPath, 'utf8'));
-  const payload = `<script id="hicks-organization-schema" type="application/ld+json">${JSON.stringify(schema)}</script>`;
+  const tag = (node) => `<script id="hicks-organization-schema" type="application/ld+json">${JSON.stringify(node)}</script>`;
+  const payload = tag(schema);
+  const postPayload = tag(repairOrganizationForPost(schema));
   let stamped = 0;
   const skip = new Set(['admin', 'preview', 'assets', 'data']);
   (function walk(dir) {
@@ -136,7 +156,8 @@ function injectOrganizationSchemaSitewide() {
         // page is already handled by injectOrganizationSchema() above.
         if (html.includes('id="hicks-organization-schema"')) continue;
         if (!html.includes('</head>')) continue;
-        fs.writeFileSync(full, html.replace('</head>', `${payload}</head>`));
+        const route = path.relative(dist, full).split(path.sep).join('/');
+        fs.writeFileSync(full, html.replace('</head>', `${isPublishedPost(route) ? postPayload : payload}</head>`));
         stamped++;
       }
     }
