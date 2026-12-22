@@ -652,6 +652,20 @@
       "rationale": "Session recording outside the pages the privacy policy names is a privacy and tracking-scope breach on a therapist's site."
     },
     {
+      "id": "email-off",
+      "npmScript": "validate:email-off",
+      "entrypoint": "_ops/validators/validate_email_off.js",
+      "severity": "HARD_FAIL",
+      "blocksRelease": true,
+      "group": "agency-search",
+      "owner": "site-operations",
+      "ciInvocation": "MATRIX_ONLY",
+      "findingProtocol": "VALIDATION_FINDING",
+      "enabled": true,
+      "scope": "_headers carries no no-transform; every built page wraps its content in <!--email_off--> so Cloudflare keeps contact links readable; installer fixtures and idempotency",
+      "rationale": "no-transform kept Cloudflare from obfuscating contact links but also from compressing any page (Ahrefs Not compressed, 206 pages, 21 Dec 2026). The wrapper keeps the links readable and lets compression back on."
+    },
+    {
       "id": "zero-paid-llm",
       "npmScript": "validate:zero-paid-llm",
       "entrypoint": "_ops/validators/validate_zero_paid_llm.js",

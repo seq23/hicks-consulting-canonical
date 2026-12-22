@@ -3,10 +3,11 @@
  * Cloudflare Web Analytics beacon on every public page.
  *
  * Why it is shipped from the build instead of left to Cloudflare's automatic
- * injection: _headers sends `Cache-Control: ... no-transform` on purpose (PR
- * #41, so Cloudflare's email-obfuscation rewrite cannot break contact links),
- * and no-transform also stops Cloudflare injecting the beacon. Result before
- * this step: no visits recorded at all, AI-tool visits included.
+ * injection: _headers used to send `Cache-Control: ... no-transform` (PR #41), and
+ * no-transform stops Cloudflare injecting the beacon. Result before this step: no
+ * visits recorded at all, AI-tool visits included. no-transform is gone now (it
+ * also switched compression off, see install_email_off.js); the snippet stays in
+ * the page so analytics does not depend on automatic injection.
  *
  * The token is the public site token of the hicksconsulting.org Web Analytics
  * site (it appears in every page's HTML by design). Safe to run repeatedly.

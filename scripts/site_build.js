@@ -518,6 +518,10 @@ try { require('./install_clarity_inline')(dist); } catch (error) { console.error
 // it ships from the build. Not caught: a blocked or missing beacon fails the build.
 require('./install_cf_beacon')(dist, path.join(root, '_headers'));
 
+// Contact links stay readable through Cloudflare without no-transform (which also switched
+// compression off); see install_email_off.js.
+require('./install_email_off')(dist);
+
 require('./agency/generate_agency_report').generate();
 
 // Stamp the edge-cache build id into dist/_worker.js: a hash of everything else
