@@ -1469,6 +1469,36 @@
       "createdAt": "2026-12-22T21:01:15.749Z",
       "blocksOtherWork": false,
       "clientActionRequired": false
+    },
+    {
+      "id": "exception-metadata-daily-034-2-1798030973744",
+      "candidateId": "daily-034-2",
+      "decision": "SKIPPED_UNSAFE_SEARCH_METADATA",
+      "findings": [
+        {
+          "code": "SEARCH_METADATA_UNRESOLVED",
+          "severity": "hard",
+          "route": "/resources/insights/why-so-many-women-need-more-room-before-they-need-more-advice-why-women-minimize-it/"
+        }
+      ],
+      "createdAt": "2026-12-23T13:02:53.744Z",
+      "blocksOtherWork": false,
+      "clientActionRequired": false
+    },
+    {
+      "id": "exception-metadata-daily-034-3-1798030973744",
+      "candidateId": "daily-034-3",
+      "decision": "SKIPPED_UNSAFE_SEARCH_METADATA",
+      "findings": [
+        {
+          "code": "SEARCH_METADATA_UNRESOLVED",
+          "severity": "hard",
+          "route": "/resources/insights/why-so-many-women-need-more-room-before-they-need-more-advice-how-it-shows-up-in-work/"
+        }
+      ],
+      "createdAt": "2026-12-23T13:02:53.744Z",
+      "blocksOtherWork": false,
+      "clientActionRequired": false
     }
   ]
 }
