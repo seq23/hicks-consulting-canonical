@@ -13,8 +13,23 @@ function escapeHtml(value) {
   return String(value ?? '').replace(/[&<>"']/g, (character) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[character]));
 }
 
+// "Ask three things: Is this mine? Do I have capacity? ..." is a list, not prose:
+// the lead stays a paragraph, the questions become items, the words are unchanged.
+const INLINE_SERIES = /^([^?]*?:)\s*((?:[^?.!:]{3,}\?\s+){2,}[^?.!:]{3,}\?)\s*([\s\S]*)$/;
+
+function paragraph(text) {
+  const series = text.match(INLINE_SERIES);
+  if (!series) return `<p>${escapeHtml(text)}</p>`;
+  const [, lead, questions, rest] = series;
+  const items = questions.match(/[^?]+\?/g).map((question) => `<li>${escapeHtml(question.trim())}</li>`).join('');
+  return `<p>${escapeHtml(lead)}</p><ul class="resource-checklist">${items}</ul>${rest ? paragraph(rest.trim()) : ''}`;
+}
+
 function paragraphize(value) {
-  return String(value || '').split(/\n{2,}/).map((part) => part.trim()).filter(Boolean).map((part) => `<p>${escapeHtml(part)}</p>`).join('');
+  return String(value || '').split(/\n{2,}/).map((part) => part.trim())
+    // A paragraph repeated back to back is printed once.
+    .filter((part, index, parts) => part && part !== parts[index - 1])
+    .map(paragraph).join('');
 }
 
 function shell() {
