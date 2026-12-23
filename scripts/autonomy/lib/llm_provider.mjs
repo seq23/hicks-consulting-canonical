@@ -56,7 +56,7 @@ export async function generateStructuredDraft({ candidate, brandContext, sourceC
     'If a factual or numeric claim needs evidence, include an HTTPS source URL or remove the claim.',
     'The JSON shape must be: {title, description, shortAnswer, sections:[{heading, body, bullets?}], sources:[{title,url}], internalLinks:[string], disclaimer}.',
     'Write enough substantive content to meet the supplied minimum word count.',
-    'Steps, options and examples go in a list, never run inside a sentence. Put them in that section\'s bullets.'
+    'Steps, sample phrases and real choices go in a list; a short run of nouns stays in the sentence. Lists go in that section\'s bullets.'
   ].join(' ');
   const user = JSON.stringify({ candidate, brandContext, sourceContext, existingContext }, null, 2);
   const { ok, content, stop, lane, model } = await freeChat({

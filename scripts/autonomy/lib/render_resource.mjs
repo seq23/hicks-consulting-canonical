@@ -14,7 +14,8 @@ function escapeHtml(value) {
 }
 
 // "Ask three things: Is this mine? Do I have capacity? ..." is a list, not prose:
-// the lead stays a paragraph, the parts become items, the words are unchanged.
+// the lead stays a paragraph, the parts become items, the words are unchanged
+// (less the "and"/"or" that joined them). A short run of nouns stays in its sentence.
 // Only series the punctuation itself spells out after a colon are split here; the
 // writers are told to put every other list in `bullets`.
 const INLINE_SERIES = /^([^?]*?:)\s*((?:[^?.!:]{3,}\?\s+){2,}[^?.!:]{3,}\?)\s*([\s\S]*)$/;
@@ -27,10 +28,6 @@ function seriesParts(sentence) {
   if (!sentence.includes('“') && semicolons.length >= 4) return semicolons;
   const quoted = sentence.match(QUOTED_PART) || [];
   if (quoted.length >= 3 && !sentence.replace(QUOTED_PART, '').replace(/[\s,.?!]/g, '')) return quoted;
-  // Four or more, all but the last a few words: fewer or longer is often two clauses of one thought.
-  const commas = sentence.split(/,\s+/);
-  const short = commas.slice(0, -1).every((part) => part.split(/\s+/).length <= 4);
-  if (!sentence.includes('“') && commas.length >= 4 && short && /^(?:and|or)\s/.test(commas.at(-1))) return commas;
   return null;
 }
 
@@ -52,7 +49,7 @@ function paragraph(text) {
     const parts = sentence && seriesParts(sentence[2]);
     if (!parts) return `<p>${escapeHtml(text)}</p>`;
     [, lead, , rest] = sentence;
-    items = parts.map((part) => part.trim().replace(/[,;]$/, '').replace(/,”$/, '”'));
+    items = parts.map((part) => part.trim().replace(/^(?:and|or)\s+/, '').replace(/[,;]$/, '').replace(/,”$/, '”'));
   }
   return `<p>${escapeHtml(lead)}</p>${list(items)}${rest ? paragraph(rest.trim()) : ''}`;
 }
