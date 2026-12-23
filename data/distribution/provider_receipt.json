@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "receipt_id": "2026-12-21T22-47-42.787Z-50917665974",
-  "attempted_at": "2026-12-21T22:47:42.787Z",
+  "receipt_id": "2026-12-23T13-07-57.929Z-51338933382",
+  "attempted_at": "2026-12-23T13:07:57.929Z",
   "publication_trigger": "ONLY_AFTER_EXISTING_CONTENT_PUBLISH_WORKFLOW_SUCCEEDS",
   "chain": [
     "successful_publish",
@@ -15,14 +15,14 @@
   "sitemap_refresh": {
     "status": "SUCCESS",
     "sitemap_url": "https://www.hicksconsulting.org/sitemap.xml",
-    "sitemap_sha256": "a67c49727cc2ed2db0d8f15a17fcc3472275852f81f3af71c7ffc76fd2cba30b",
-    "url_count": 174
+    "sitemap_sha256": "bc55c12c938e795ad330f38fec8bc34551797b3ccd1bf155e46a542584c3c93c",
+    "url_count": 175
   },
   "indexnow": {
     "status": "SUCCESS",
     "attempted": true,
     "http_status": 200,
-    "submitted_urls": 174,
+    "submitted_urls": 175,
     "key_location": "https://www.hicksconsulting.org/indexnow.txt"
   },
   "gsc_sitemap_submission": {
@@ -46,7 +46,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-12-18T21:14:25Z"
+        "last_crawl_time": "2026-12-22T05:28:59Z"
       },
       {
         "url": "https://www.hicksconsulting.org/therapy/",
@@ -91,7 +91,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-12-11T10:16:46Z"
+        "last_crawl_time": "2026-12-21T10:15:50Z"
       },
       {
         "url": "https://www.hicksconsulting.org/resources/",
@@ -197,7 +197,7 @@
   "durable_receipt": {
     "status": "SUCCESS",
     "latest_path": "data/distribution/provider_receipt.json",
-    "history_path": "data/distribution/receipts/2026-12-21T22-47-42.787Z-50917665974.json"
+    "history_path": "data/distribution/receipts/2026-12-23T13-07-57.929Z-51338933382.json"
   },
   "observation_feedback": {
     "status": "SUCCESS",
