@@ -13,6 +13,7 @@ permissions:
 concurrency:
   group: hicks-consulting-content-automation
   cancel-in-progress: false
+  queue: max
 
 jobs:
   distribute:

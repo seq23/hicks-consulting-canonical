@@ -49,6 +49,11 @@ for (const file of files) {
     if (/concurrency:[\s\S]*?group:\s*[^\n]*hicks-consulting-content-automation[^\n]*(?:\n\s*#[^\n]*)*\n\s*cancel-in-progress:\s*true/.test(content)) {
       fail(`Writer workflow ${file} sets cancel-in-progress: true in the shared hicks-consulting-content-automation group; it would cancel other writers mid-run.`);
     }
+    // Without queue: max GitHub keeps ONE waiting run per group and cancels it when another arrives, so a
+    // weekly writer can be thrown away before it starts and its data goes stale with no red run.
+    if (!/^\s*queue:\s*max\s*$/m.test(content)) {
+      fail(`Writer workflow ${file} must set queue: max in the shared hicks-consulting-content-automation group, or a waiting run is cancelled by the next one.`);
+    }
     // An engine caller mutates through its commit_command script; that script must pull.
     const commitScript = (content.match(/^\s+commit_command:\s*bash\s+(\S+)\s*$/m) || [])[1];
     const pullsIn = engineCaller

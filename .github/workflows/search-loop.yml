@@ -39,6 +39,7 @@ permissions:
 concurrency:
   group: ${{ github.event_name == 'pull_request' && format('hicks-consulting-content-automation-pr-{0}', github.ref) || 'hicks-consulting-content-automation' }}
   cancel-in-progress: false
+  queue: max
 
 jobs:
   # Both jobs run v1.26.0 (19 Dec 2026). Published pages stay untouched by the engine itself:
