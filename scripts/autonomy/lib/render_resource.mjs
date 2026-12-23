@@ -14,22 +14,60 @@ function escapeHtml(value) {
 }
 
 // "Ask three things: Is this mine? Do I have capacity? ..." is a list, not prose:
-// the lead stays a paragraph, the questions become items, the words are unchanged.
+// the lead stays a paragraph, the parts become items, the words are unchanged.
+// Only series the punctuation itself spells out after a colon are split here; the
+// writers are told to put every other list in `bullets`.
 const INLINE_SERIES = /^([^?]*?:)\s*((?:[^?.!:]{3,}\?\s+){2,}[^?.!:]{3,}\?)\s*([\s\S]*)$/;
+// lead, then the rest of that one sentence (a quoted part keeps its own full stops), then what follows.
+const COLON_SENTENCE = /^([^:“”]*:)\s+((?:“[^”]*[^.?!”]”|“[^”]*[.?!]”(?!\s+[A-Z“]|$)|[^.?!“”])+(?:“[^”]*[.?!]”|[.?!])?)(?=\s|$)\s*([\s\S]*)$/;
+const QUOTED_PART = /(?:(?:and|or)\s+)?“[^”]*”/g;
+
+function seriesParts(sentence) {
+  const semicolons = sentence.split(/;\s+/);
+  if (!sentence.includes('“') && semicolons.length >= 4) return semicolons;
+  const quoted = sentence.match(QUOTED_PART) || [];
+  if (quoted.length >= 3 && !sentence.replace(QUOTED_PART, '').replace(/[\s,.?!]/g, '')) return quoted;
+  // Four or more, all but the last a few words: fewer or longer is often two clauses of one thought.
+  const commas = sentence.split(/,\s+/);
+  const short = commas.slice(0, -1).every((part) => part.split(/\s+/).length <= 4);
+  if (!sentence.includes('“') && commas.length >= 4 && short && /^(?:and|or)\s/.test(commas.at(-1))) return commas;
+  return null;
+}
+
+// Three or more paragraphs in a row that each open "Word: ..." are one list.
+const LABELLED = /^[A-Z][a-z]+: \S/;
+
+function list(items) {
+  return `<ul class="resource-checklist">${items.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}</ul>`;
+}
 
 function paragraph(text) {
-  const series = text.match(INLINE_SERIES);
-  if (!series) return `<p>${escapeHtml(text)}</p>`;
-  const [, lead, questions, rest] = series;
-  const items = questions.match(/[^?]+\?/g).map((question) => `<li>${escapeHtml(question.trim())}</li>`).join('');
-  return `<p>${escapeHtml(lead)}</p><ul class="resource-checklist">${items}</ul>${rest ? paragraph(rest.trim()) : ''}`;
+  let lead, items, rest;
+  const questions = text.match(INLINE_SERIES);
+  if (questions) {
+    [, lead, , rest] = questions;
+    items = questions[2].match(/[^?]+\?/g).map((question) => question.trim());
+  } else {
+    const sentence = text.match(COLON_SENTENCE);
+    const parts = sentence && seriesParts(sentence[2]);
+    if (!parts) return `<p>${escapeHtml(text)}</p>`;
+    [, lead, , rest] = sentence;
+    items = parts.map((part) => part.trim().replace(/[,;]$/, '').replace(/,”$/, '”'));
+  }
+  return `<p>${escapeHtml(lead)}</p>${list(items)}${rest ? paragraph(rest.trim()) : ''}`;
 }
 
 function paragraphize(value) {
-  return String(value || '').split(/\n{2,}/).map((part) => part.trim())
+  const parts = String(value || '').split(/\n{2,}/).map((part) => part.trim())
     // A paragraph repeated back to back is printed once.
-    .filter((part, index, parts) => part && part !== parts[index - 1])
-    .map(paragraph).join('');
+    .filter((part, index, all) => part && part !== all[index - 1]);
+  let html = '';
+  for (let i = 0; i < parts.length;) {
+    let end = i;
+    while (end < parts.length && LABELLED.test(parts[end])) end += 1;
+    if (end - i >= 3) { html += list(parts.slice(i, end)); i = end; } else { html += paragraph(parts[i]); i += 1; }
+  }
+  return html;
 }
 
 function shell() {
