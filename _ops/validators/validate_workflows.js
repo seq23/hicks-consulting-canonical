@@ -44,6 +44,11 @@ for (const file of files) {
     if (!/concurrency:[\s\S]*group:\s*(hicks-consulting-content-automation\b|\$\{\{ github\.event_name == 'pull_request' && [^\n]*\|\| 'hicks-consulting-content-automation' \}\})/.test(content)) {
       fail(`Writer workflow ${file} must use shared hicks-consulting-content-automation concurrency group.`);
     }
+    // The shared group serialises writers; cancel-in-progress: true there lets one writer kill another mid-run
+    // (the weekly monitor cancelled Search Loop and Content Publish on 22 Dec 2026).
+    if (/concurrency:[\s\S]*?group:\s*[^\n]*hicks-consulting-content-automation[^\n]*(?:\n\s*#[^\n]*)*\n\s*cancel-in-progress:\s*true/.test(content)) {
+      fail(`Writer workflow ${file} sets cancel-in-progress: true in the shared hicks-consulting-content-automation group; it would cancel other writers mid-run.`);
+    }
     // An engine caller mutates through its commit_command script; that script must pull.
     const commitScript = (content.match(/^\s+commit_command:\s*bash\s+(\S+)\s*$/m) || [])[1];
     const pullsIn = engineCaller

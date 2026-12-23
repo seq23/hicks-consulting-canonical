@@ -14,7 +14,9 @@ on:
 
 concurrency:
   group: hicks-consulting-content-automation
-  cancel-in-progress: true
+  # false like every other writer in this group: true let this 5-minute monitor cancel
+  # the day's Search Loop and Content Publish mid-run (22 Dec 2026).
+  cancel-in-progress: false
 
 permissions:
   contents: write
