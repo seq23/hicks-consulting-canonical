@@ -87,6 +87,7 @@
     "validate:lead-magnet": "node _ops/validators/validate_lead_magnet_contract.js",
     "validate:live-publication-verification": "node _ops/validators/validate_live_publication_verification.js",
     "validate:no-instruction-leak": "node scripts/validators/validate_no_internal_instruction_leak.js",
+    "validate:readable-lists": "node scripts/validators/validate_readable_lists.js",
     "validate:notification-freeze-behavior": "node _ops/validators/deep/validate_notification_freeze_behavior.mjs",
     "validate:owner-publication-attribution": "node _ops/validators/deep/validate_owner_publication_attribution.js",
     "validate:policy": "node _ops/validators/validate_policy_compliance.js",
