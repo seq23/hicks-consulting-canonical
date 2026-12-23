@@ -3,18 +3,18 @@
   "week": "2026-W52",
   "site": "hicksconsulting.org",
   "tier": "friend",
-  "generated_at": "2026-12-21T21:19:54.058Z",
+  "generated_at": "2026-12-23T19:28:10.465Z",
   "state": "running",
   "published": 0,
   "indexed": 18,
   "pace": 1,
   "ai_visitors": 0,
-  "ai_bot_hits": 1592,
+  "ai_bot_hits": 1404,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
   "wins": 0,
   "undone": 0,
   "merged": 0,
-  "held_by_cap": 8,
+  "held_by_cap": 6,
   "redirected": [],
   "cap": {
     "max_live_pages": 10,
@@ -24,10 +24,6 @@
   },
   "notes": [
     "not read: AI answer misses (Boss OS does not know hicksconsulting.org (HTTP 404)); could not tell this run",
-    "FIND relevance_screen: not read: every $0 lane of kind 4 is out — workers_ai_cf2: Workers AI daily allowance used (AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers ) (openrouter_free:nemotron-3-ultra-550b-a55b:free:http_404, openrouter_free:nemotron-3.5-super-vl:free:empty, workers_ai_cf2:llama-3.3-70b-instruct-fp8-fast:allowance used); nothing was generated and no paid model was tried (lexical floor only)",
-    "FIND top10: not read: no BRAVE_SEARCH_API_KEY",
-    "NAMED NOTE [FIND_TOPICS_UNASKED] autocomplete stopped at its budget of 80 calls before 2 of 35 topic seed(s) were asked (first: \"christian coaching\"); raise find.max_autocomplete_calls or trim topics",
-    "cap: held at the floor 10: impressions fell (912 vs 915)",
     "BUILD held by the cap: 18 live engine page(s), cap 10 (held at the floor 10: impressions fell (912 vs 915)); 1 more page(s) today would have gone over it, those searches stay queued",
     "CHECK: published pages are frozen on this site; checkpoints are recorded, no page is strengthened, undone or merged"
   ],
@@ -65,7 +61,7 @@
     "new_candidates": [],
     "skipped": [],
     "rejected": [],
-    "could_not_tell": 8
+    "could_not_tell": 6
   },
   "comparison": {
     "pulled": "ok: 0 row(s)",
@@ -94,5 +90,5 @@
       }
     ]
   },
-  "run_url": "https://github.com/seq23/hicks-consulting-canonical/actions/runs/50901608370"
+  "run_url": "https://github.com/seq23/hicks-consulting-canonical/actions/runs/51417644651"
 }
