@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "generated_from": "data/search_intelligence/target_query_set.json",
   "window": {
-    "start_date": "2026-11-16",
-    "end_date": "2026-12-13",
+    "start_date": "2026-11-23",
+    "end_date": "2026-12-20",
     "days": 28
   },
-  "truth_collected_at": "2026-12-16T07:24:48.932Z",
+  "truth_collected_at": "2026-12-23T15:49:08.538Z",
   "rule": {
     "grouping": "one family per landing page (the page Google shows for the query)",
     "min_impressions": 20,
@@ -16,39 +16,33 @@
     "top_n": 12
   },
   "client_approval": "Client site: qualifying families are PROPOSALS. A family is strengthened only once its status is \"approved\" here, with approved_by naming who decided (the client, or the site owner on her own decision) and approved_at.",
-  "target_count": 53,
-  "impressions_total": 340,
-  "family_count": 15,
+  "target_count": 60,
+  "impressions_total": 624,
+  "family_count": 14,
   "proposal_count": 0,
   "approved_count": 2,
   "families": [
     {
       "family": "/",
       "page": "https://www.hicksconsulting.org/",
-      "impressions": 191,
-      "clicks": 2,
-      "ctr": 1,
-      "weighted_position": 8.8,
-      "query_count": 11,
+      "impressions": 451,
+      "clicks": 7,
+      "ctr": 1.6,
+      "weighted_position": 4.5,
+      "query_count": 9,
       "head_query": "hicks consulting",
       "queries": [
         {
           "query": "hicks consulting",
-          "impressions": 158,
-          "clicks": 2,
-          "position": 8.43
-        },
-        {
-          "query": "monika hicks",
-          "impressions": 14,
-          "clicks": 0,
-          "position": 2.21
+          "impressions": 434,
+          "clicks": 7,
+          "position": 4.04
         },
         {
           "query": "hicks",
-          "impressions": 6,
+          "impressions": 5,
           "clicks": 0,
-          "position": 1.67
+          "position": 1.8
         },
         {
           "query": "african american psychiatrist",
@@ -57,10 +51,10 @@
           "position": 9.33
         },
         {
-          "query": "addiction therapy near me",
-          "impressions": 2,
+          "query": "therapist near me",
+          "impressions": 3,
           "clicks": 0,
-          "position": 31
+          "position": 26
         },
         {
           "query": "hicks counseling",
@@ -69,22 +63,16 @@
           "position": 56.5
         },
         {
-          "query": "therapist near me",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 38
-        },
-        {
-          "query": "black christian therapist near me",
+          "query": "addiction therapy near me",
           "impressions": 1,
           "clicks": 0,
-          "position": 20
+          "position": 21
         },
         {
-          "query": "black therapy",
+          "query": "christine hicks",
           "impressions": 1,
           "clicks": 0,
-          "position": 4
+          "position": 3
         },
         {
           "query": "heather hicks nude",
@@ -105,113 +93,119 @@
       "approved_by": "site owner (not the client)",
       "approved_at": "2026-10-11",
       "approval_note": "Site owner decided on 2026-10-11 to strengthen both qualifying families now rather than wait on a client flag. Not a client decision; the client did not approve or author this change.",
-      "proposed_change": "Lead / with a direct answer to \"hicks consulting\" in its title and first paragraph: 191 impressions at position 8.8 earned 2 click(s) (1% CTR)."
+      "proposed_change": "Lead / with a direct answer to \"hicks consulting\" in its title and first paragraph: 451 impressions at position 4.5 earned 7 click(s) (1.6% CTR)."
     },
     {
       "family": "/black-therapist-memphis/",
       "page": "https://www.hicksconsulting.org/black-therapist-memphis/",
-      "impressions": 99,
+      "impressions": 117,
       "clicks": 0,
       "ctr": 0,
-      "weighted_position": 10.7,
+      "weighted_position": 11.5,
       "query_count": 21,
-      "head_query": "black therapist memphis tn",
+      "head_query": "black therapist near me",
       "queries": [
         {
-          "query": "black therapist memphis tn",
-          "impressions": 16,
-          "clicks": 0,
-          "position": 11.81
-        },
-        {
           "query": "black therapist near me",
-          "impressions": 14,
+          "impressions": 20,
           "clicks": 0,
-          "position": 9.36
-        },
-        {
-          "query": "black therapist memphis, tn",
-          "impressions": 12,
-          "clicks": 0,
-          "position": 10.17
-        },
-        {
-          "query": "black psychologist near me",
-          "impressions": 9,
-          "clicks": 0,
-          "position": 10.56
-        },
-        {
-          "query": "african american female therapist near me",
-          "impressions": 8,
-          "clicks": 0,
-          "position": 9.75
+          "position": 9.8
         },
         {
           "query": "african american therapist near me",
-          "impressions": 6,
+          "impressions": 12,
           "clicks": 0,
-          "position": 9.83
+          "position": 10.75
+        },
+        {
+          "query": "black psychologist near me",
+          "impressions": 12,
+          "clicks": 0,
+          "position": 11.17
+        },
+        {
+          "query": "african american female therapist near me",
+          "impressions": 9,
+          "clicks": 0,
+          "position": 9.89
         },
         {
           "query": "black mental health therapist near me",
-          "impressions": 6,
+          "impressions": 8,
           "clicks": 0,
-          "position": 13
+          "position": 12
+        },
+        {
+          "query": "black therapist memphis tn",
+          "impressions": 8,
+          "clicks": 0,
+          "position": 12.88
         },
         {
           "query": "black therapist",
-          "impressions": 6,
+          "impressions": 7,
           "clicks": 0,
-          "position": 10.83
-        },
-        {
-          "query": "african american therapists near me",
-          "impressions": 3,
-          "clicks": 0,
-          "position": 11
-        },
-        {
-          "query": "black family therapist near me",
-          "impressions": 3,
-          "clicks": 0,
-          "position": 10
+          "position": 11.14
         },
         {
           "query": "black therapists",
-          "impressions": 3,
+          "impressions": 5,
           "clicks": 0,
-          "position": 14
-        },
-        {
-          "query": "black counselors near me",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 12.5
-        },
-        {
-          "query": "black mental health therapist",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 9
-        },
-        {
-          "query": "black therapists near me",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 11.5
-        },
-        {
-          "query": "african american grief counselors near me",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 10
+          "position": 17.2
         },
         {
           "query": "african american psychologist near me",
-          "impressions": 1,
+          "impressions": 4,
           "clicks": 0,
-          "position": 10
+          "position": 11.75
+        },
+        {
+          "query": "african american therapists near me",
+          "impressions": 4,
+          "clicks": 0,
+          "position": 11.25
+        },
+        {
+          "query": "black counselors near me",
+          "impressions": 4,
+          "clicks": 0,
+          "position": 12.75
+        },
+        {
+          "query": "black family therapist near me",
+          "impressions": 4,
+          "clicks": 0,
+          "position": 10.25
+        },
+        {
+          "query": "black mental health therapist",
+          "impressions": 4,
+          "clicks": 0,
+          "position": 18
+        },
+        {
+          "query": "black therapist memphis, tn",
+          "impressions": 4,
+          "clicks": 0,
+          "position": 10.75
+        },
+        {
+          "query": "black therapists near me",
+          "impressions": 4,
+          "clicks": 0,
+          "position": 11.25
+        },
+        {
+          "query": "african american female therapist",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 16
+        },
+        {
+          "query": "black in person therapist near me",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 11
         },
         {
           "query": "black family therapist",
@@ -236,12 +230,6 @@
           "impressions": 1,
           "clicks": 0,
           "position": 12
-        },
-        {
-          "query": "black women psychiatrist near me",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 8
         }
       ],
       "rank": 2,
@@ -250,47 +238,7 @@
       "approved_by": "site owner (not the client)",
       "approved_at": "2026-10-11",
       "approval_note": "Site owner decided on 2026-10-11 to strengthen both qualifying families now rather than wait on a client flag. Not a client decision; the client did not approve or author this change.",
-      "proposed_change": "Add a section to /black-therapist-memphis/ that answers \"black therapist memphis tn\" and \"black therapist near me\", \"black therapist memphis, tn\": 99 impressions at position 10.7, below page one."
-    },
-    {
-      "family": "/resources/insights/how-to-stop-confusing-capacity-with-obligation-how-it-shows-up-in-work-and-relationsh/",
-      "page": "https://www.hicksconsulting.org/resources/insights/how-to-stop-confusing-capacity-with-obligation-how-it-shows-up-in-work-and-relationsh/",
-      "impressions": 15,
-      "clicks": 0,
-      "ctr": 0,
-      "weighted_position": 57.7,
-      "query_count": 4,
-      "head_query": "capacity for conflict",
-      "queries": [
-        {
-          "query": "capacity for conflict",
-          "impressions": 12,
-          "clicks": 0,
-          "position": 65.83
-        },
-        {
-          "query": "capacity responsibility",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 1
-        },
-        {
-          "query": "cause capacity",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 35
-        },
-        {
-          "query": "personal capacity",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 40
-        }
-      ],
-      "rank": 3,
-      "qualifies": false,
-      "status": "measured_only",
-      "why_not": "15 impressions < floor 20"
+      "proposed_change": "Add a section to /black-therapist-memphis/ that answers \"black therapist near me\" and \"african american therapist near me\", \"black psychologist near me\": 117 impressions at position 11.5, below page one."
     },
     {
       "family": "/contact/",
@@ -309,21 +257,91 @@
           "position": 40.18
         }
       ],
-      "rank": 4,
+      "rank": 3,
       "qualifies": false,
       "status": "measured_only",
       "why_not": "11 impressions < floor 20"
     },
     {
-      "family": "/stress-management-worksheet/",
-      "page": "https://www.hicksconsulting.org/stress-management-worksheet/",
-      "impressions": 5,
+      "family": "/resources/insights/how-to-stop-confusing-capacity-with-obligation-how-it-shows-up-in-work-and-relationsh/",
+      "page": "https://www.hicksconsulting.org/resources/insights/how-to-stop-confusing-capacity-with-obligation-how-it-shows-up-in-work-and-relationsh/",
+      "impressions": 9,
       "clicks": 0,
       "ctr": 0,
-      "weighted_position": 46.8,
-      "query_count": 5,
-      "head_query": "stress management worksheet",
+      "weighted_position": 24.1,
+      "query_count": 7,
+      "head_query": "capacity for conflict",
       "queries": [
+        {
+          "query": "capacity for conflict",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 45
+        },
+        {
+          "query": "cause capacity",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 29.5
+        },
+        {
+          "query": "capacity responsibility",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 1
+        },
+        {
+          "query": "how to assist obligation",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 8
+        },
+        {
+          "query": "how to misunderstand obligation",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 8
+        },
+        {
+          "query": "personal capacity",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 40
+        },
+        {
+          "query": "what is huge obligation",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 11
+        }
+      ],
+      "rank": 4,
+      "qualifies": false,
+      "status": "measured_only",
+      "why_not": "9 impressions < floor 20"
+    },
+    {
+      "family": "/stress-management-worksheet/",
+      "page": "https://www.hicksconsulting.org/stress-management-worksheet/",
+      "impressions": 9,
+      "clicks": 0,
+      "ctr": 0,
+      "weighted_position": 44.8,
+      "query_count": 7,
+      "head_query": "stress management worksheets",
+      "queries": [
+        {
+          "query": "stress management worksheets",
+          "impressions": 3,
+          "clicks": 0,
+          "position": 48.33
+        },
+        {
+          "query": "stress management handouts",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 54
+        },
         {
           "query": "stress management worksheet",
           "impressions": 1,
@@ -337,16 +355,16 @@
           "position": 48
         },
         {
-          "query": "stress management worksheets",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 45
-        },
-        {
           "query": "stress management worksheets pdf",
           "impressions": 1,
           "clicks": 0,
           "position": 54
+        },
+        {
+          "query": "stress management: 40 easy ways to deal with stress online kostenlos",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 15
         },
         {
           "query": "stress worksheet",
@@ -358,7 +376,35 @@
       "rank": 5,
       "qualifies": false,
       "status": "measured_only",
-      "why_not": "5 impressions < floor 20"
+      "why_not": "9 impressions < floor 20"
+    },
+    {
+      "family": "/anxiety-therapist-memphis/",
+      "page": "https://www.hicksconsulting.org/anxiety-therapist-memphis/",
+      "impressions": 7,
+      "clicks": 0,
+      "ctr": 0,
+      "weighted_position": 24.9,
+      "query_count": 2,
+      "head_query": "online therapy memphis",
+      "queries": [
+        {
+          "query": "online therapy memphis",
+          "impressions": 6,
+          "clicks": 0,
+          "position": 27
+        },
+        {
+          "query": "anxiety treatment memphis",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 12
+        }
+      ],
+      "rank": 6,
+      "qualifies": false,
+      "status": "measured_only",
+      "why_not": "7 impressions < floor 20"
     },
     {
       "family": "/coaching/",
@@ -366,18 +412,80 @@
       "impressions": 4,
       "clicks": 0,
       "ctr": 0,
-      "weighted_position": 5.8,
-      "query_count": 1,
+      "weighted_position": 13,
+      "query_count": 3,
       "head_query": "hicks training",
       "queries": [
         {
           "query": "hicks training",
-          "impressions": 4,
+          "impressions": 2,
           "clicks": 0,
-          "position": 5.75
+          "position": 6
+        },
+        {
+          "query": "life coaching for women murfreesboro tn",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 29
+        },
+        {
+          "query": "virtual life coaching",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 11
         }
       ],
-      "rank": 6,
+      "rank": 7,
+      "qualifies": false,
+      "status": "measured_only",
+      "why_not": "4 impressions < floor 20"
+    },
+    {
+      "family": "/questions/mental-health-therapist-memphis-tn/",
+      "page": "https://www.hicksconsulting.org/questions/mental-health-therapist-memphis-tn/",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "weighted_position": 19.3,
+      "query_count": 1,
+      "head_query": "mental health consulting",
+      "queries": [
+        {
+          "query": "mental health consulting",
+          "impressions": 4,
+          "clicks": 0,
+          "position": 19.25
+        }
+      ],
+      "rank": 8,
+      "qualifies": false,
+      "status": "measured_only",
+      "why_not": "4 impressions < floor 20"
+    },
+    {
+      "family": "/resources/articles/burnout-or-just-too-much/",
+      "page": "https://www.hicksconsulting.org/resources/articles/burnout-or-just-too-much/",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "weighted_position": 25.8,
+      "query_count": 2,
+      "head_query": "too exhausting",
+      "queries": [
+        {
+          "query": "too exhausting",
+          "impressions": 3,
+          "clicks": 0,
+          "position": 11
+        },
+        {
+          "query": "overload burnout",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 70
+        }
+      ],
+      "rank": 9,
       "qualifies": false,
       "status": "measured_only",
       "why_not": "4 impressions < floor 20"
@@ -385,11 +493,11 @@
     {
       "family": "/resources/insights/how-to-notice-when-overwhelm-is-turning-into-shutdown-why-women-minimize-it/",
       "page": "https://www.hicksconsulting.org/resources/insights/how-to-notice-when-overwhelm-is-turning-into-shutdown-why-women-minimize-it/",
-      "impressions": 3,
+      "impressions": 4,
       "clicks": 0,
       "ctr": 0,
-      "weighted_position": 34.7,
-      "query_count": 2,
+      "weighted_position": 27.8,
+      "query_count": 3,
       "head_query": "im shutting down",
       "queries": [
         {
@@ -399,98 +507,38 @@
           "position": 21.5
         },
         {
+          "query": "how to misunderstand shutdown",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 7
+        },
+        {
           "query": "overwhelm shutdown",
           "impressions": 1,
           "clicks": 0,
           "position": 61
         }
       ],
-      "rank": 7,
+      "rank": 10,
       "qualifies": false,
       "status": "measured_only",
-      "why_not": "3 impressions < floor 20"
-    },
-    {
-      "family": "/therapy/",
-      "page": "https://www.hicksconsulting.org/therapy/",
-      "impressions": 3,
-      "clicks": 0,
-      "ctr": 0,
-      "weighted_position": 28.3,
-      "query_count": 1,
-      "head_query": "online therapy memphis",
-      "queries": [
-        {
-          "query": "online therapy memphis",
-          "impressions": 3,
-          "clicks": 0,
-          "position": 28.33
-        }
-      ],
-      "rank": 8,
-      "qualifies": false,
-      "status": "measured_only",
-      "why_not": "3 impressions < floor 20"
+      "why_not": "4 impressions < floor 20"
     },
     {
       "family": "/about/",
       "page": "https://www.hicksconsulting.org/about/",
-      "impressions": 2,
+      "impressions": 1,
       "clicks": 0,
       "ctr": 0,
-      "weighted_position": 28.5,
+      "weighted_position": 38,
       "query_count": 1,
       "head_query": "monica hicks",
       "queries": [
         {
           "query": "monica hicks",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 28.5
-        }
-      ],
-      "rank": 9,
-      "qualifies": false,
-      "status": "measured_only",
-      "why_not": "2 impressions < floor 20"
-    },
-    {
-      "family": "/questions/therapy-for-black-professional-women-tennessee/",
-      "page": "https://www.hicksconsulting.org/questions/therapy-for-black-professional-women-tennessee/",
-      "impressions": 2,
-      "clicks": 0,
-      "ctr": 0,
-      "weighted_position": 20,
-      "query_count": 1,
-      "head_query": "therapy for black executives",
-      "queries": [
-        {
-          "query": "therapy for black executives",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 20
-        }
-      ],
-      "rank": 10,
-      "qualifies": false,
-      "status": "measured_only",
-      "why_not": "2 impressions < floor 20"
-    },
-    {
-      "family": "/anxiety-therapist-memphis/",
-      "page": "https://www.hicksconsulting.org/anxiety-therapist-memphis/",
-      "impressions": 1,
-      "clicks": 0,
-      "ctr": 0,
-      "weighted_position": 12,
-      "query_count": 1,
-      "head_query": "anxiety treatment memphis",
-      "queries": [
-        {
-          "query": "anxiety treatment memphis",
           "impressions": 1,
           "clicks": 0,
-          "position": 12
+          "position": 38
         }
       ],
       "rank": 11,
@@ -521,45 +569,23 @@
       "why_not": "1 impressions < floor 20"
     },
     {
-      "family": "/resources/articles/burnout-or-just-too-much/",
-      "page": "https://www.hicksconsulting.org/resources/articles/burnout-or-just-too-much/",
+      "family": "/questions/therapy-for-black-professional-women-tennessee/",
+      "page": "https://www.hicksconsulting.org/questions/therapy-for-black-professional-women-tennessee/",
       "impressions": 1,
       "clicks": 0,
       "ctr": 0,
-      "weighted_position": 70,
+      "weighted_position": 25,
       "query_count": 1,
-      "head_query": "overload burnout",
+      "head_query": "therapy for black executives",
       "queries": [
         {
-          "query": "overload burnout",
+          "query": "therapy for black executives",
           "impressions": 1,
           "clicks": 0,
-          "position": 70
+          "position": 25
         }
       ],
       "rank": 13,
-      "qualifies": false,
-      "status": "measured_only",
-      "why_not": "1 impressions < floor 20"
-    },
-    {
-      "family": "/resources/articles/when-you-keep-saying-yes/",
-      "page": "https://www.hicksconsulting.org/resources/articles/when-you-keep-saying-yes/",
-      "impressions": 1,
-      "clicks": 0,
-      "ctr": 0,
-      "weighted_position": 9,
-      "query_count": 1,
-      "head_query": "yes difficult",
-      "queries": [
-        {
-          "query": "yes difficult",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 9
-        }
-      ],
-      "rank": 14,
       "qualifies": false,
       "status": "measured_only",
       "why_not": "1 impressions < floor 20"
@@ -581,7 +607,7 @@
           "position": 8
         }
       ],
-      "rank": 15,
+      "rank": 14,
       "qualifies": false,
       "status": "measured_only",
       "why_not": "1 impressions < floor 20"
