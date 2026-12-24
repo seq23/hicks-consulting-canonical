@@ -27,6 +27,9 @@ const PARAGRAPH = /<p(?:\s[^>]*)?>((?:(?!<\/p>)[\s\S])*)<\/p>/g;
 const INLINE_SERIES = /:\s*(?:[^?.!:]{3,}\?\s+){2,}[^?.!:]{3,}\?/;
 const REPEATED = /(<p(?:\s[^>]*)?>(?:(?!<\/p>)[\s\S]){60,}<\/p>(?:\s*<ul(?:\s[^>]*)?>(?:(?!<\/ul>)[\s\S])*<\/ul>)?)\s*\1/;
 
+// Stock sentences that carried a series of three or more across many posts.
+const STOCK_SERIES = /(?:Common signs include|the impact may include|It can be a shorter recovery time,|You may become the person who)\s+[^.:]*,/;
+
 const offenders = [];
 let scanned = 0;
 (function walk(dir) {
@@ -39,6 +42,7 @@ let scanned = 0;
     const rel = path.relative(ROOT, abs);
     const series = [...html.matchAll(PARAGRAPH)].some((m) => INLINE_SERIES.test(m[1].replace(/<[^>]+>/g, '')));
     if (series) offenders.push(`${rel} :: a question series runs inside one paragraph; make it a <ul>`);
+    if ([...html.matchAll(PARAGRAPH)].some((m) => STOCK_SERIES.test(m[1]))) offenders.push(`${rel} :: a series of signs, costs or habits runs inside one sentence; make it a list`);
     if (REPEATED.test(html)) offenders.push(`${rel} :: the same paragraph is printed twice in a row`);
   }
 })(PAGES);
@@ -47,6 +51,7 @@ const BOUNDARY = 'what-boundary-problems-really-sound-like-in-professional-women
 const PINNED = {
   [`articles/${BOUNDARY}`]: ['“I can squeeze it in”', '“No problem,” before checking capacity', 'who has authority', 'Then decide how you will respond when the rule is ignored.'],
   [`insights/${BOUNDARY}-next-step-reflection`]: ['calendar', 'what was requested', '“I cannot commit until we choose what moves”'],
+  [`insights/${BOUNDARY}-how-it-shows-up-in-wor`]: ['Ask which priority should move.', 'who must be informed', 'taking a brief walk', 'giving clear feedback'],
   [`insights/${BOUNDARY}-what-this-looks-like-i`]: ['require an agenda', 'delayed send', 'what you will review', 'acknowledge the concern'],
   'guides/boundaries-people-pleasing-and-the-fear-of-letting-people-down': ['<strong>Notice:</strong> Identify the trigger, the automatic response, and the immediate relief it provides.', 'Processing and symptom impact may call for therapy'],
 };
