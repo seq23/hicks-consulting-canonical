@@ -1499,6 +1499,21 @@
       "createdAt": "2026-12-23T13:02:53.744Z",
       "blocksOtherWork": false,
       "clientActionRequired": false
+    },
+    {
+      "id": "exception-metadata-daily-034-4-1798144824242",
+      "candidateId": "daily-034-4",
+      "decision": "SKIPPED_UNSAFE_SEARCH_METADATA",
+      "findings": [
+        {
+          "code": "SEARCH_METADATA_UNRESOLVED",
+          "severity": "hard",
+          "route": "/resources/insights/why-so-many-women-need-more-room-before-they-need-more-advice-a-gentler-truth-to-cons/"
+        }
+      ],
+      "createdAt": "2026-12-24T20:40:24.242Z",
+      "blocksOtherWork": false,
+      "clientActionRequired": false
     }
   ]
 }
