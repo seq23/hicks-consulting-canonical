@@ -1514,6 +1514,21 @@
       "createdAt": "2026-12-24T20:40:24.242Z",
       "blocksOtherWork": false,
       "clientActionRequired": false
+    },
+    {
+      "id": "exception-metadata-daily-034-5-1798230459219",
+      "candidateId": "daily-034-5",
+      "decision": "SKIPPED_UNSAFE_SEARCH_METADATA",
+      "findings": [
+        {
+          "code": "SEARCH_METADATA_UNRESOLVED",
+          "severity": "hard",
+          "route": "/resources/insights/why-so-many-women-need-more-room-before-they-need-more-advice-next-step-reflection/"
+        }
+      ],
+      "createdAt": "2026-12-25T20:27:39.219Z",
+      "blocksOtherWork": false,
+      "clientActionRequired": false
     }
   ]
 }
