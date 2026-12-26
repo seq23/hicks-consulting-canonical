@@ -28,7 +28,7 @@ const INLINE_SERIES = /:\s*(?:[^?.!:]{3,}\?\s+){2,}[^?.!:]{3,}\?/;
 const REPEATED = /(<p(?:\s[^>]*)?>(?:(?!<\/p>)[\s\S]){60,}<\/p>(?:\s*<ul(?:\s[^>]*)?>(?:(?!<\/ul>)[\s\S])*<\/ul>)?)\s*\1/;
 
 // Stock sentences that carried a series of three or more across many posts.
-const STOCK_SERIES = /(?:Common signs include|the impact may include|It can be a shorter recovery time,|You may become the person who)\s+[^.:]*,/;
+const STOCK_SERIES = /(?:Common signs include|the impact may include|It can be a shorter recovery time,|You may become the person who|spread across domains:)\s+[^.:]*,/;
 
 const offenders = [];
 let scanned = 0;
