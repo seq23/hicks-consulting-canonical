@@ -1557,6 +1557,21 @@
       "createdAt": "2026-12-25T20:51:59.366Z",
       "blocksOtherWork": false,
       "clientActionRequired": false
+    },
+    {
+      "id": "exception-metadata-daily-035-1-1798467922043",
+      "candidateId": "daily-035-1",
+      "decision": "SKIPPED_UNSAFE_SEARCH_METADATA",
+      "findings": [
+        {
+          "code": "SEARCH_METADATA_UNRESOLVED",
+          "severity": "hard",
+          "route": "/resources/insights/how-to-end-the-year-more-honest-than-you-began-it-what-this-looks-like-in-real-life/"
+        }
+      ],
+      "createdAt": "2026-12-28T14:25:22.043Z",
+      "blocksOtherWork": false,
+      "clientActionRequired": false
     }
   ]
 }
