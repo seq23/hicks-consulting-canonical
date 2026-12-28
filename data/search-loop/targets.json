@@ -1,19 +1,198 @@
 {
   "schema": "search-loop-targets-v1",
   "site": "hicksconsulting.org",
-  "week": "2026-W52",
-  "generated_at": "2026-12-21T21:19:54.058Z",
+  "week": "2026-W53",
+  "generated_at": "2026-12-28T12:56:31.145Z",
   "sources": {
-    "search_console": "ok: 88 rows",
+    "search_console": "ok: 103 rows",
     "comparison_pull": "ok: 0 row(s)",
     "bing_webmaster": "ok: 5 rows",
     "easy_wins": "ok: 7 easy win(s) in Search Console",
     "suggestqueries.google.com": "ok",
     "api.bing.com": "ok",
-    "relevance_screen": "not read: every $0 lane of kind 4 is out — workers_ai_cf2: Workers AI daily allowance used (AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers ) (openrouter_free:nemotron-3-ultra-550b-a55b:free:http_404, openrouter_free:nemotron-3.5-super-vl:free:empty, workers_ai_cf2:llama-3.3-70b-instruct-fp8-fast:allowance used); nothing was generated and no paid model was tried (lexical floor only)",
+    "relevance_screen": "ok: kept 95 of 150 (free model)",
     "top10": "not read: no BRAVE_SEARCH_API_KEY"
   },
   "targets": [
+    {
+      "query": "online therapy tennessee licensed therapist rural small town",
+      "variants": [],
+      "signals": {
+        "words": 8,
+        "question": false,
+        "seed": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "seed": {
+        "query": "online therapy tennessee licensed therapist rural small town",
+        "wants": [
+          "online",
+          "statewide",
+          "telehealth"
+        ],
+        "key": "licens online rural small tennessee therapist therapy town"
+      },
+      "scores": {
+        "striking": 10,
+        "can_be_one": 0
+      },
+      "score": 10,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "hand-given search (config seeds): a search ChatGPT runs before it recommends an app here; built after comparison searches, before priority topics",
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "christian therapist tennessee faith only if requested lcsw",
+      "variants": [],
+      "signals": {
+        "words": 8,
+        "question": false,
+        "seed": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "seed": {
+        "query": "christian therapist tennessee faith only if requested lcsw",
+        "wants": [
+          "faith optional",
+          "licensed",
+          "telehealth"
+        ],
+        "key": "christian faith if lcsw only request tennessee therapist"
+      },
+      "scores": {
+        "striking": 10,
+        "can_be_one": 0
+      },
+      "score": 10,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "hand-given search (config seeds): a search ChatGPT runs before it recommends an app here; built after comparison searches, before priority topics",
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "therapist for anxiety during divorce or new job",
+      "variants": [],
+      "signals": {
+        "words": 8,
+        "question": false,
+        "seed": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "seed": {
+        "query": "therapist for anxiety during divorce or new job",
+        "wants": [
+          "anxiety",
+          "life transitions"
+        ],
+        "key": "anxiety divorce dur job new therapist"
+      },
+      "scores": {
+        "striking": 10,
+        "can_be_one": 0
+      },
+      "score": 10,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "hand-given search (config seeds): a search ChatGPT runs before it recommends an app here; built after comparison searches, before priority topics",
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "counselor midtown memphis tn online",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "local": true,
+        "place_variant_of": "counselor cordova tn online",
+        "neighbour": {
+          "sim": 0.6,
+          "of": "counselor cordova tn online",
+          "why": "engine page in the top 3 within 14 days"
+        },
+        "unanswered": {
+          "words": 5,
+          "covered": 0.4,
+          "parts_best_position": 10,
+          "parts_rows": 1
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 15,
+        "can_be_one": 51
+      },
+      "score": 51,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"counselor cordova tn online\" (engine page in the top 3 within 14 days)",
+        "no site page answers this 5-word question, and the site holds its parts at position 10"
+      ]
+    },
+    {
+      "query": "african american female therapist near me",
+      "variants": [],
+      "signals": {
+        "words": 6,
+        "question": false,
+        "gsc_position": 10.6,
+        "gsc_impressions": 14,
+        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
+        "bing_suggest": true,
+        "local": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 75.9,
+        "can_be_one": 0
+      },
+      "score": 75.9,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 10.6 in Search Console (14 impressions)"
+      ]
+    },
+    {
+      "query": "counselor east memphis tn online",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "local": true,
+        "place_variant_of": "counselor cordova tn online",
+        "neighbour": {
+          "sim": 0.6,
+          "of": "counselor cordova tn online",
+          "why": "engine page in the top 3 within 14 days"
+        },
+        "unanswered": {
+          "words": 5,
+          "covered": 0.4,
+          "parts_best_position": 10,
+          "parts_rows": 1
+        },
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 15,
+        "can_be_one": 51
+      },
+      "score": 51,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"counselor cordova tn online\" (engine page in the top 3 within 14 days)",
+        "no site page answers this 5-word question, and the site holds its parts at position 10"
+      ]
+    },
     {
       "query": "african american counselors memphis tn",
       "variants": [],
@@ -43,27 +222,27 @@
       ]
     },
     {
-      "query": "african american female therapist near me",
+      "query": "black mental health therapist near me",
       "variants": [],
       "signals": {
         "words": 6,
         "question": false,
-        "gsc_position": 9.9,
-        "gsc_impressions": 9,
+        "gsc_position": 13,
+        "gsc_impressions": 6,
         "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
         "bing_suggest": true,
         "local": true,
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
       "scores": {
-        "striking": 74.8,
+        "striking": 67.1,
         "can_be_one": 0
       },
-      "score": 74.8,
+      "score": 67.1,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "already ranks 9.9 in Search Console (9 impressions)"
+        "already ranks 13 in Search Console (6 impressions)"
       ]
     },
     {
@@ -94,107 +273,30 @@
       ]
     },
     {
-      "query": "cordova psychology group cordova tn",
+      "query": "cause capacity",
       "variants": [],
       "signals": {
-        "words": 5,
+        "words": 2,
         "question": false,
-        "bing_suggest": true,
-        "local": true,
+        "gsc_position": 29.5,
+        "gsc_impressions": 2,
+        "gsc_page": "https://www.hicksconsulting.org/resources/insights/how-to-stop-confusing-capacity-with-obligation-how-it-shows-up-in-work-and-relationsh/",
         "neighbour": {
           "sim": 0.5,
-          "of": "counselor cordova tn online",
-          "why": "engine page in the top 3 within 14 days"
+          "of": "capacity responsibility",
+          "why": "top 1 with 1 impressions"
         },
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
       "scores": {
-        "striking": 25,
+        "striking": 7.2,
         "can_be_one": 27.5
       },
       "score": 27.5,
       "kind": "new",
       "lane": "can_be_one",
       "reasons": [
-        "easy-win neighbour of \"counselor cordova tn online\" (engine page in the top 3 within 14 days)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "black mental health therapist near me",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "gsc_position": 12,
-        "gsc_impressions": 8,
-        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 70.4,
-        "can_be_one": 0
-      },
-      "score": 70.4,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 12 in Search Console (8 impressions)"
-      ]
-    },
-    {
-      "query": "cordova psychiatric associates cordova tn",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "counselor cordova tn online",
-          "why": "engine page in the top 3 within 14 days"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"counselor cordova tn online\" (engine page in the top 3 within 14 days)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "cordova pain clinic cordova tn",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "counselor cordova tn online",
-          "why": "engine page in the top 3 within 14 days"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"counselor cordova tn online\" (engine page in the top 3 within 14 days)",
+        "easy-win neighbour of \"capacity responsibility\" (top 1 with 1 impressions)",
         "people search it (autocomplete or impressions)"
       ]
     },
@@ -221,155 +323,31 @@
       ]
     },
     {
-      "query": "pain management cordova tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "counselor cordova tn online",
-          "why": "engine page in the top 3 within 14 days"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"counselor cordova tn online\" (engine page in the top 3 within 14 days)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "massage in cordova tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "counselor cordova tn online",
-          "why": "engine page in the top 3 within 14 days"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"counselor cordova tn online\" (engine page in the top 3 within 14 days)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "how to misunderstand obligation",
+      "query": "how to quit capacity",
       "variants": [],
       "signals": {
         "words": 4,
         "question": true,
-        "gsc_position": 8,
+        "gsc_position": 11,
         "gsc_impressions": 1,
         "gsc_page": "https://www.hicksconsulting.org/resources/insights/how-to-stop-confusing-capacity-with-obligation-how-it-shows-up-in-work-and-relationsh/",
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 59,
-        "can_be_one": 0
-      },
-      "score": 59,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 8 in Search Console (1 impressions)"
-      ]
-    },
-    {
-      "query": "susan cordova franklin tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
         "neighbour": {
           "sim": 0.5,
-          "of": "counselor cordova tn online",
-          "why": "engine page in the top 3 within 14 days"
+          "of": "capacity responsibility",
+          "why": "top 1 with 1 impressions"
         },
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
       "scores": {
-        "striking": 25,
+        "striking": 53.5,
         "can_be_one": 27.5
       },
       "score": 27.5,
       "kind": "new",
       "lane": "can_be_one",
       "reasons": [
-        "easy-win neighbour of \"counselor cordova tn online\" (engine page in the top 3 within 14 days)",
+        "easy-win neighbour of \"capacity responsibility\" (top 1 with 1 impressions)",
         "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "physical therapy in cordova tn",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "counselor cordova tn online",
-          "why": "engine page in the top 3 within 14 days"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"counselor cordova tn online\" (engine page in the top 3 within 14 days)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "black family therapist near me",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "gsc_position": 10.3,
-        "gsc_impressions": 4,
-        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 55.1,
-        "can_be_one": 0
-      },
-      "score": 55.1,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 10.3 in Search Console (4 impressions)"
       ]
     },
     {
@@ -400,134 +378,29 @@
       ]
     },
     {
-      "query": "counselors in nashville tn",
+      "query": "black family therapist near me",
       "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "counselor cordova tn online",
-          "why": "engine page in the top 3 within 14 days"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"counselor cordova tn online\" (engine page in the top 3 within 14 days)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "african american therapist near me",
-      "variants": [
-        "african american therapists near me"
-      ],
       "signals": {
         "words": 5,
         "question": false,
-        "gsc_position": 11.3,
-        "gsc_impressions": 4,
+        "gsc_position": 10.2,
+        "gsc_impressions": 5,
         "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
       "scores": {
-        "striking": 53.3,
+        "striking": 56.3,
         "can_be_one": 0
       },
-      "score": 53.3,
+      "score": 56.3,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "already ranks 11.3 in Search Console (4 impressions)"
-      ]
-    },
-    {
-      "query": "tn medical online counselling",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "counselor cordova tn online",
-          "why": "engine page in the top 3 within 14 days"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"counselor cordova tn online\" (engine page in the top 3 within 14 days)",
-        "people search it (autocomplete or impressions)"
+        "already ranks 10.2 in Search Console (5 impressions)"
       ]
     },
     {
       "query": "counseling franklin tn online",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "neighbour": {
-          "sim": 0.5,
-          "of": "counselor cordova tn online",
-          "why": "engine page in the top 3 within 14 days"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"counselor cordova tn online\" (engine page in the top 3 within 14 days)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "black counselors near me",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "gsc_position": 12.8,
-        "gsc_impressions": 4,
-        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 50.6,
-        "can_be_one": 0
-      },
-      "score": 50.6,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 12.8 in Search Console (4 impressions)"
-      ]
-    },
-    {
-      "query": "therapy hut cordova tn",
       "variants": [],
       "signals": {
         "words": 4,
@@ -581,25 +454,25 @@
       ]
     },
     {
-      "query": "black therapy near me",
+      "query": "how to strengthen obligation",
       "variants": [],
       "signals": {
         "words": 4,
-        "question": false,
-        "gsc_position": 11,
+        "question": true,
+        "gsc_position": 10,
         "gsc_impressions": 1,
-        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
+        "gsc_page": "https://www.hicksconsulting.org/resources/insights/how-to-stop-confusing-capacity-with-obligation-how-it-shows-up-in-work-and-relationsh/",
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
       "scores": {
-        "striking": 48.5,
+        "striking": 55.4,
         "can_be_one": 0
       },
-      "score": 48.5,
+      "score": 55.4,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "already ranks 11 in Search Console (1 impressions)"
+        "already ranks 10 in Search Console (1 impressions)"
       ]
     },
     {
@@ -657,105 +530,25 @@
       ]
     },
     {
-      "query": "black male therapist memphis tn",
-      "variants": [
-        "black male therapist in memphis tn"
-      ],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "local": true,
-        "bing_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 45,
-        "can_be_one": 0
-      },
-      "score": 45,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "cause capacity",
-      "variants": [],
-      "signals": {
-        "words": 2,
-        "question": false,
-        "gsc_position": 29.5,
-        "gsc_impressions": 2,
-        "gsc_page": "https://www.hicksconsulting.org/resources/insights/how-to-stop-confusing-capacity-with-obligation-how-it-shows-up-in-work-and-relationsh/",
-        "neighbour": {
-          "sim": 0.5,
-          "of": "capacity responsibility",
-          "why": "top 1 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 7.2,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"capacity responsibility\" (top 1 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "personal capacity",
-      "variants": [],
-      "signals": {
-        "words": 2,
-        "question": false,
-        "gsc_position": 40,
-        "gsc_impressions": 1,
-        "gsc_page": "https://www.hicksconsulting.org/resources/insights/how-to-stop-confusing-capacity-with-obligation-how-it-shows-up-in-work-and-relationsh/",
-        "neighbour": {
-          "sim": 0.5,
-          "of": "capacity responsibility",
-          "why": "top 1 with 1 impressions"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 4,
-        "can_be_one": 27.5
-      },
-      "score": 27.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"capacity responsibility\" (top 1 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "life transitions group therapy",
+      "query": "black counselors near me",
       "variants": [],
       "signals": {
         "words": 4,
         "question": false,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "local": true,
+        "gsc_position": 12,
+        "gsc_impressions": 6,
+        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
       "scores": {
-        "striking": 45,
+        "striking": 54,
         "can_be_one": 0
       },
-      "score": 45,
+      "score": 54,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "autocomplete demand (google/bing)"
+        "already ranks 12 in Search Console (6 impressions)"
       ]
     },
     {
@@ -811,25 +604,25 @@
       ]
     },
     {
-      "query": "too exhausting",
+      "query": "what is huge obligation",
       "variants": [],
       "signals": {
-        "words": 2,
-        "question": false,
+        "words": 4,
+        "question": true,
         "gsc_position": 11,
-        "gsc_impressions": 3,
-        "gsc_page": "https://www.hicksconsulting.org/resources/articles/burnout-or-just-too-much/",
+        "gsc_impressions": 1,
+        "gsc_page": "https://www.hicksconsulting.org/resources/insights/how-to-stop-confusing-capacity-with-obligation-how-it-shows-up-in-work-and-relationsh/",
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
       "scores": {
-        "striking": 42.5,
+        "striking": 53.5,
         "can_be_one": 0
       },
-      "score": 42.5,
+      "score": 53.5,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "already ranks 11 in Search Console (3 impressions)"
+        "already ranks 11 in Search Console (1 impressions)"
       ]
     },
     {
@@ -885,25 +678,27 @@
       ]
     },
     {
-      "query": "african american female therapist",
-      "variants": [],
+      "query": "african american therapist near me",
+      "variants": [
+        "african american therapists near me"
+      ],
       "signals": {
-        "words": 4,
+        "words": 5,
         "question": false,
-        "gsc_position": 16,
-        "gsc_impressions": 2,
+        "gsc_position": 12.5,
+        "gsc_impressions": 4,
         "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
       "scores": {
-        "striking": 41.8,
+        "striking": 51.1,
         "can_be_one": 0
       },
-      "score": 41.8,
+      "score": 51.1,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "already ranks 16 in Search Console (2 impressions)"
+        "already ranks 12.5 in Search Console (4 impressions)"
       ]
     },
     {
@@ -959,25 +754,25 @@
       ]
     },
     {
-      "query": "black mental health therapist",
+      "query": "black therapy near me",
       "variants": [],
       "signals": {
         "words": 4,
         "question": false,
-        "gsc_position": 18,
-        "gsc_impressions": 4,
+        "gsc_position": 11,
+        "gsc_impressions": 1,
         "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
       "scores": {
-        "striking": 41.1,
+        "striking": 48.5,
         "can_be_one": 0
       },
-      "score": 41.1,
+      "score": 48.5,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "already ranks 18 in Search Console (4 impressions)"
+        "already ranks 11 in Search Console (1 impressions)"
       ]
     },
     {
@@ -1033,20 +828,21 @@
       ]
     },
     {
-      "query": "therapy for black women near me",
+      "query": "life transitions group therapy",
       "variants": [],
       "signals": {
-        "words": 6,
+        "words": 4,
         "question": false,
         "google_suggest": true,
         "bing_suggest": true,
+        "local": true,
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
       "scores": {
-        "striking": 40,
+        "striking": 45,
         "can_be_one": 0
       },
-      "score": 40,
+      "score": 45,
       "kind": "new",
       "lane": "striking",
       "reasons": [
@@ -1080,79 +876,6 @@
       ]
     },
     {
-      "query": "counselor midtown memphis tn online",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "local": true,
-        "place_variant_of": "counselor cordova tn online",
-        "neighbour": {
-          "sim": 0.6,
-          "of": "counselor cordova tn online",
-          "why": "engine page in the top 3 within 14 days"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 21
-      },
-      "score": 21,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"counselor cordova tn online\" (engine page in the top 3 within 14 days)"
-      ]
-    },
-    {
-      "query": "high functioning anxiety in women",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 40,
-        "can_be_one": 0
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "counselor east memphis tn online",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "local": true,
-        "place_variant_of": "counselor cordova tn online",
-        "neighbour": {
-          "sim": 0.6,
-          "of": "counselor cordova tn online",
-          "why": "engine page in the top 3 within 14 days"
-        },
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 21
-      },
-      "score": 21,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"counselor cordova tn online\" (engine page in the top 3 within 14 days)"
-      ]
-    },
-    {
       "query": "counselor shelby county tn online",
       "variants": [],
       "signals": {
@@ -1179,10 +902,97 @@
       ]
     },
     {
-      "query": "life transitions therapy worksheets",
+      "query": "too exhausting",
+      "variants": [],
+      "signals": {
+        "words": 2,
+        "question": false,
+        "gsc_position": 11,
+        "gsc_impressions": 3,
+        "gsc_page": "https://www.hicksconsulting.org/resources/articles/burnout-or-just-too-much/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 42.5,
+        "can_be_one": 0
+      },
+      "score": 42.5,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 11 in Search Console (3 impressions)"
+      ]
+    },
+    {
+      "query": "african american female therapist",
       "variants": [],
       "signals": {
         "words": 4,
+        "question": false,
+        "gsc_position": 16.7,
+        "gsc_impressions": 3,
+        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 42.2,
+        "can_be_one": 0
+      },
+      "score": 42.2,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 16.7 in Search Console (3 impressions)"
+      ]
+    },
+    {
+      "query": "stress management 40 easy ways to deal with stress online kostenlos",
+      "variants": [],
+      "signals": {
+        "words": 11,
+        "question": false,
+        "gsc_position": 15,
+        "gsc_impressions": 1,
+        "gsc_page": "https://www.hicksconsulting.org/stress-management-worksheet/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 41.3,
+        "can_be_one": 0
+      },
+      "score": 41.3,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 15 in Search Console (1 impressions)"
+      ]
+    },
+    {
+      "query": "therapy for black women near me",
+      "variants": [],
+      "signals": {
+        "words": 6,
+        "question": false,
+        "google_suggest": true,
+        "bing_suggest": true,
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 40,
+        "can_be_one": 0
+      },
+      "score": 40,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "high functioning anxiety in women",
+      "variants": [],
+      "signals": {
+        "words": 5,
         "question": false,
         "google_suggest": true,
         "bing_suggest": true,
@@ -1330,48 +1140,6 @@
       ]
     },
     {
-      "query": "support groups for women with breast cancer",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": false,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 40,
-        "can_be_one": 0
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "workplace mental health training canada",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 40,
-        "can_be_one": 0
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
       "query": "workplace mental health training for managers",
       "variants": [],
       "signals": {
@@ -1393,47 +1161,25 @@
       ]
     },
     {
-      "query": "workplace mental health training uk",
+      "query": "mental health consulting",
       "variants": [],
       "signals": {
-        "words": 5,
+        "words": 3,
         "question": false,
-        "google_suggest": true,
-        "bing_suggest": true,
+        "gsc_position": 15.4,
+        "gsc_impressions": 8,
+        "gsc_page": "https://www.hicksconsulting.org/questions/mental-health-therapist-memphis-tn/",
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
       "scores": {
-        "striking": 40,
+        "striking": 39.2,
         "can_be_one": 0
       },
-      "score": 40,
+      "score": 39.2,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "cmha workplace mental health training",
-      "variants": [
-        "workplace mental health training cmha"
-      ],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 40,
-        "can_be_one": 0
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
+        "already ranks 15.4 in Search Console (8 impressions)"
       ]
     },
     {
@@ -1484,113 +1230,53 @@
       ]
     },
     {
-      "query": "what is the black population of memphis",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "google_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 35,
-        "can_be_one": 0
-      },
-      "score": 35,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "addiction therapy near me",
+      "query": "black mental health therapist",
       "variants": [],
       "signals": {
         "words": 4,
         "question": false,
-        "gsc_position": 21,
-        "gsc_impressions": 1,
-        "gsc_page": "https://www.hicksconsulting.org/",
+        "gsc_position": 20.7,
+        "gsc_impressions": 3,
+        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
       },
       "scores": {
-        "striking": 30.4,
+        "striking": 34.9,
         "can_be_one": 0
       },
-      "score": 30.4,
+      "score": 34.9,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "already ranks 21 in Search Console (1 impressions)"
+        "already ranks 20.7 in Search Console (3 impressions)"
+      ]
+    },
+    {
+      "query": "african american therapist",
+      "variants": [
+        "african american therapists"
+      ],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "gsc_position": 16.5,
+        "gsc_impressions": 2,
+        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
+        "top10": "not read: no BRAVE_SEARCH_API_KEY"
+      },
+      "scores": {
+        "striking": 30.9,
+        "can_be_one": 0
+      },
+      "score": 30.9,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 16.5 in Search Console (2 impressions)"
       ]
     },
     {
       "query": "black female therapist memphis tn",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "black massage therapist memphis",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "black male therapist in memphis",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "black massage therapist memphis tn",
       "variants": [],
       "signals": {
         "words": 5,
@@ -1834,359 +1520,6 @@
       ]
     },
     {
-      "query": "behavioral services of tennessee cordova",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "cordova counseling nacogdoches tx",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "counselor in knoxville tennessee",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "cordova counseling pensacola fl",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "cordova counseling center pensacola",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "cordova counseling center pensacola fl",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "pain management center cordova tn",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "counseling centers knoxville tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "tennessee community counseling chattanooga tn",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "counseling in cookeville tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "counseling services in knoxville tennessee",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "tennessee community counseling services",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "black male mental therapist in memphis tn",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "therapy for black women nyc",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "therapy for black women uk",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "therapy for black women baltimore",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "therapy for black women atlanta",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
       "query": "therapy for black women online",
       "variants": [],
       "signals": {
@@ -2391,46 +1724,6 @@
       ]
     },
     {
-      "query": "faith and mental health conference",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "faith and mental health research",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
       "query": "faith and mental health religious resources for healing",
       "variants": [],
       "signals": {
@@ -2472,26 +1765,6 @@
     },
     {
       "query": "faith and mental health hub",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "faith and mental health books",
       "variants": [],
       "signals": {
         "words": 5,
@@ -2571,88 +1844,6 @@
       ]
     },
     {
-      "query": "virtual therapists near me",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "virtual counselors near me",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "free virtual therapy services",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "virtual mental health iop tennessee",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
       "query": "virtual therapy near me",
       "variants": [],
       "signals": {
@@ -2715,7 +1906,7 @@
       ]
     },
     {
-      "query": "support groups for women going through separation",
+      "query": "support groups for women in narcissistic relationships",
       "variants": [],
       "signals": {
         "words": 7,
@@ -2735,10 +1926,10 @@
       ]
     },
     {
-      "query": "support groups for women in narcissistic relationships",
+      "query": "support groups for women with trauma",
       "variants": [],
       "signals": {
-        "words": 7,
+        "words": 6,
         "question": false,
         "google_suggest": true,
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
@@ -2775,10 +1966,10 @@
       ]
     },
     {
-      "query": "support groups for women with trauma",
+      "query": "support groups for women going through separation",
       "variants": [],
       "signals": {
-        "words": 6,
+        "words": 7,
         "question": false,
         "google_suggest": true,
         "top10": "not read: no BRAVE_SEARCH_API_KEY"
@@ -2961,69 +2152,6 @@
       ]
     },
     {
-      "query": "black female gynecologist memphis tn",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "therapist near me black female",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "black female attorneys in memphis",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
       "query": "black female mental health therapist near me",
       "variants": [],
       "signals": {
@@ -3043,1376 +2171,9 @@
       "reasons": [
         "autocomplete demand (google/bing)"
       ]
-    },
-    {
-      "query": "black gynecologist memphis tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "black female therapist atlanta",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "black woman therapist near me",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "black women therapist in dallas",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "physical therapy germantown tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "germantown psychological germantown tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "clinic in germantown tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "pain management in germantown tn",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "massage in germantown tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "online therapy services near me",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "online therapy germany free",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "online therapy near me",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "online therapy get convenient",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "free online therapy services",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "get therapy online for free",
-      "variants": [
-        "online therapy for free"
-      ],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "online therapy near me free",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "online therapy services in ohio",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "massage therapy germantown wi",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "online therapy for women",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "dental germantown tn services",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "online therapy get started",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "online therapy germany reviews",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "transforming wellness germantown tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "therapist in collierville tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "physical therapy collierville tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "physical therapist in collierville tn",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "pt in collierville tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "speech therapy collierville tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "massage in collierville tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "marriage counseling collierville tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "massage places in collierville tn",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "therapy in crossville tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "pts therapy sevierville tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "pcp in collierville tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "couples therapy greenville online",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "dental care collierville tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "online therapy professionals near me",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "black women therapist in memphis",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "women health specialist memphis tn",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "women groups in memphis",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "memphis tn clinics for womens health",
-      "variants": [
-        "womens health clinic memphis tn"
-      ],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "womens health specialists memphis",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "womens clinic memphis tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "menopause specialist memphis tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "counseling in memphis tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "couples therapy memphis tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "emdr therapists in memphis tn",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "west psychological services memphis tn",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "marriage counselors in memphis",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "counseling services in memphis tn",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "christian counseling bartlett tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "therapist in bartlett tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "christian counseling center bartlett tn",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "counseling and consultation services tn",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "tennessee psychiatric services bartlett tn",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "bartlett christian counseling center",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "clover counseling bartlett tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "klein family counseling bartlett tn",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "clover counseling services bartlett tn",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "yoga classes in bartlett tn",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "compassion mental health bartlett tn",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "bartlett umc bartlett tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "bartlett womens clinic bartlett tn",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "massage places in bartlett tn",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: no BRAVE_SEARCH_API_KEY"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
     }
   ],
   "strengthen": [
-    {
-      "query": "black therapist memphis tn",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "gsc_position": 10.8,
-        "gsc_impressions": 4,
-        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
-        "bing_suggest": true,
-        "local": true
-      },
-      "scores": {
-        "striking": 69.2,
-        "can_be_one": 0
-      },
-      "score": 69.2,
-      "page": "/black-therapist-memphis/"
-    },
     {
       "query": "black therapist near me",
       "variants": [
@@ -4421,35 +2182,37 @@
       "signals": {
         "words": 4,
         "question": false,
-        "gsc_position": 11.3,
-        "gsc_impressions": 4,
+        "gsc_position": 11.2,
+        "gsc_impressions": 6,
         "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
         "bing_suggest": true,
         "local": true
       },
       "scores": {
-        "striking": 68.3,
+        "striking": 70.4,
         "can_be_one": 0
       },
-      "score": 68.3,
+      "score": 70.4,
       "page": "/questions/black-christian-therapist-near-me-cost/"
     },
     {
-      "query": "yes difficult",
+      "query": "black therapist memphis tn",
       "variants": [],
       "signals": {
-        "words": 2,
+        "words": 4,
         "question": false,
-        "gsc_position": 9,
+        "gsc_position": 10,
         "gsc_impressions": 1,
-        "gsc_page": "https://www.hicksconsulting.org/resources/articles/when-you-keep-saying-yes/"
+        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/",
+        "bing_suggest": true,
+        "local": true
       },
       "scores": {
-        "striking": 42.2,
+        "striking": 65.4,
         "can_be_one": 0
       },
-      "score": 42.2,
-      "page": "/resources/articles/when-you-keep-saying-yes/"
+      "score": 65.4,
+      "page": "/black-therapist-memphis/"
     },
     {
       "query": "online therapy memphis",
@@ -4457,15 +2220,15 @@
       "signals": {
         "words": 3,
         "question": false,
-        "gsc_position": 11.3,
-        "gsc_impressions": 3,
+        "gsc_position": 11,
+        "gsc_impressions": 5,
         "gsc_page": "https://www.hicksconsulting.org/anxiety-therapist-memphis/"
       },
       "scores": {
-        "striking": 42,
+        "striking": 44.9,
         "can_be_one": 0
       },
-      "score": 42,
+      "score": 44.9,
       "page": "/resources/guides/online-therapy-memphis-how-virtual-sessions-work/"
     },
     {
@@ -4537,6 +2300,23 @@
       "page": "/questions/black-christian-therapist-near-me-cost/"
     },
     {
+      "query": "virtual life coaching",
+      "variants": [],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "gsc_position": 11,
+        "gsc_impressions": 1,
+        "gsc_page": "https://www.hicksconsulting.org/coaching/"
+      },
+      "scores": {
+        "striking": 38.5,
+        "can_be_one": 0
+      },
+      "score": 38.5,
+      "page": "/coaching/"
+    },
+    {
       "query": "black woman therapist",
       "variants": [],
       "signals": {
@@ -4552,6 +2332,25 @@
       },
       "score": 36.7,
       "page": "/"
+    },
+    {
+      "query": "black therapist",
+      "variants": [
+        "black therapists"
+      ],
+      "signals": {
+        "words": 2,
+        "question": false,
+        "gsc_position": 16.2,
+        "gsc_impressions": 6,
+        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/"
+      },
+      "scores": {
+        "striking": 36.3,
+        "can_be_one": 0
+      },
+      "score": 36.3,
+      "page": "/black-therapist-memphis/"
     },
     {
       "query": "black therapist memphis",
@@ -4570,25 +2369,6 @@
         "can_be_one": 0
       },
       "score": 35,
-      "page": "/black-therapist-memphis/"
-    },
-    {
-      "query": "black therapist",
-      "variants": [
-        "black therapists"
-      ],
-      "signals": {
-        "words": 2,
-        "question": false,
-        "gsc_position": 17.2,
-        "gsc_impressions": 5,
-        "gsc_page": "https://www.hicksconsulting.org/black-therapist-memphis/"
-      },
-      "scores": {
-        "striking": 33.6,
-        "can_be_one": 0
-      },
-      "score": 33.6,
       "page": "/black-therapist-memphis/"
     },
     {
@@ -4764,23 +2544,6 @@
       "page": "/anxiety-therapist-memphis/"
     },
     {
-      "query": "therapist near me",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "gsc_position": 26,
-        "gsc_impressions": 3,
-        "gsc_page": "https://www.hicksconsulting.org/"
-      },
-      "scores": {
-        "striking": 15.3,
-        "can_be_one": 0
-      },
-      "score": 15.3,
-      "page": "/questions/black-christian-therapist-near-me-cost/"
-    },
-    {
       "query": "life transitions meaning",
       "variants": [],
       "signals": {
@@ -4824,6 +2587,23 @@
       },
       "score": 15,
       "page": "/therapy/"
+    },
+    {
+      "query": "therapist near me",
+      "variants": [],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "gsc_position": 28.3,
+        "gsc_impressions": 4,
+        "gsc_page": "https://www.hicksconsulting.org/"
+      },
+      "scores": {
+        "striking": 12.4,
+        "can_be_one": 0
+      },
+      "score": 12.4,
+      "page": "/questions/black-christian-therapist-near-me-cost/"
     }
   ]
 }
