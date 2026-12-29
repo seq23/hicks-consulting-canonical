@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "receipt_id": "2026-12-28T14-26-03.800Z-52314856627",
-  "attempted_at": "2026-12-28T14:26:03.800Z",
+  "receipt_id": "2026-12-29T14-24-12.964Z-52540633729",
+  "attempted_at": "2026-12-29T14:24:12.964Z",
   "publication_trigger": "ONLY_AFTER_EXISTING_CONTENT_PUBLISH_WORKFLOW_SUCCEEDS",
   "chain": [
     "successful_publish",
@@ -15,14 +15,14 @@
   "sitemap_refresh": {
     "status": "SUCCESS",
     "sitemap_url": "https://www.hicksconsulting.org/sitemap.xml",
-    "sitemap_sha256": "118d484267c2c27e830293765a81da2fd49e3d9928e3ec911bc2d05fec547244",
-    "url_count": 178
+    "sitemap_sha256": "1b22b594b6210101ae92cd3e7f65fb04ad4bf1b457c1e4ce3d5c65cab31c6f91",
+    "url_count": 179
   },
   "indexnow": {
     "status": "SUCCESS",
     "attempted": true,
     "http_status": 200,
-    "submitted_urls": 178,
+    "submitted_urls": 179,
     "key_location": "https://www.hicksconsulting.org/indexnow.txt"
   },
   "gsc_sitemap_submission": {
@@ -109,7 +109,7 @@
         "verdict": "PASS",
         "coverage_state": "Submitted and indexed",
         "indexing_state": "INDEXING_ALLOWED",
-        "last_crawl_time": "2026-12-21T00:37:33Z"
+        "last_crawl_time": "2026-12-29T01:34:54Z"
       },
       {
         "url": "https://www.hicksconsulting.org/resources/white-papers/therapy-vs-coaching-guide/",
@@ -197,7 +197,7 @@
   "durable_receipt": {
     "status": "SUCCESS",
     "latest_path": "data/distribution/provider_receipt.json",
-    "history_path": "data/distribution/receipts/2026-12-28T14-26-03.800Z-52314856627.json"
+    "history_path": "data/distribution/receipts/2026-12-29T14-24-12.964Z-52540633729.json"
   },
   "observation_feedback": {
     "status": "SUCCESS",
