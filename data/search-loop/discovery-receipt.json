@@ -2,7 +2,7 @@
   "schema": "search-loop-discovery-v1",
   "site": "hicksconsulting.org",
   "week": "2026-W53",
-  "generated_at": "2026-12-28T12:56:31.145Z",
+  "generated_at": "2026-12-29T12:55:35.453Z",
   "paid_calls": 0,
   "cost_usd": 0,
   "hosts": {
@@ -19,15 +19,15 @@
       "cost_usd": 0
     },
     "suggestqueries.google.com": {
-      "calls": 40,
-      "ok": 40,
+      "calls": 77,
+      "ok": 77,
       "failed": 0,
       "cost_usd": 0
     },
     "api.bing.com": {
-      "calls": 40,
-      "ok": 40,
-      "failed": 0,
+      "calls": 3,
+      "ok": 0,
+      "failed": 3,
       "cost_usd": 0
     }
   },
@@ -37,21 +37,20 @@
     "bing_webmaster": "ok: 5 rows",
     "easy_wins": "ok: 7 easy win(s) in Search Console",
     "suggestqueries.google.com": "ok",
-    "api.bing.com": "ok",
-    "relevance_screen": "ok: kept 95 of 150 (free model)",
+    "api.bing.com": "not read: unavailable after 3 failures (last http 204)",
+    "relevance_screen": "ok: kept 86 of 150 (free model)",
     "top10": "not read: no BRAVE_SEARCH_API_KEY"
   },
   "seeds": {
     "planned": 3592,
-    "asked": 40,
+    "asked": 77,
     "topics": 35,
-    "topics_asked": 33,
+    "topics_asked": 35,
     "priority_topics": 0,
     "priority_targets": 0
   },
   "notes": [
-    "NAMED NOTE [FIND_TOPICS_UNASKED] autocomplete stopped at its budget of 80 calls before 2 of 35 topic seed(s) were asked (first: \"christian coaching\"); raise find.max_autocomplete_calls or trim topics",
-    "autocomplete stopped at its budget of 80 calls (40 of 3592 planned questions asked)"
+    "autocomplete stopped at its budget of 80 calls (77 of 3592 planned questions asked)"
   ],
   "competition": "not read: no BRAVE_SEARCH_API_KEY",
   "comparison": {
@@ -65,8 +64,8 @@
       "can_be_one": 2,
       "striking": 1
     },
-    "can_be_one": 21,
-    "striking": 74,
+    "can_be_one": 7,
+    "striking": 79,
     "weights": {
       "neighbour": 35,
       "unanswered": 30,
@@ -75,9 +74,9 @@
     }
   },
   "counts": {
-    "candidates": 500,
-    "targets": 95,
-    "strengthen_candidates": 26,
+    "candidates": 174,
+    "targets": 86,
+    "strengthen_candidates": 17,
     "dropped_shared_audience": 0
   },
   "seeds_given": {

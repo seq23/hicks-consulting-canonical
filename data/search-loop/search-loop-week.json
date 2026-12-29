@@ -3,18 +3,18 @@
   "week": "2026-W53",
   "site": "hicksconsulting.org",
   "tier": "friend",
-  "generated_at": "2026-12-28T12:56:31.145Z",
+  "generated_at": "2026-12-29T12:55:35.453Z",
   "state": "running",
   "published": 0,
   "indexed": 18,
   "pace": 1,
   "ai_visitors": 0,
-  "ai_bot_hits": 1388,
+  "ai_bot_hits": 1645,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
-  "wins": 0,
+  "wins": 3,
   "undone": 0,
   "merged": 0,
-  "held_by_cap": 6,
+  "held_by_cap": 7,
   "redirected": [],
   "cap": {
     "max_live_pages": 11,
@@ -24,9 +24,8 @@
   },
   "notes": [
     "not read: AI answer misses (Boss OS does not know hicksconsulting.org (HTTP 404)); could not tell this run",
+    "FIND api.bing.com: not read: unavailable after 3 failures (last http 204)",
     "FIND top10: not read: no BRAVE_SEARCH_API_KEY",
-    "NAMED NOTE [FIND_TOPICS_UNASKED] autocomplete stopped at its budget of 80 calls before 2 of 35 topic seed(s) were asked (first: \"christian coaching\"); raise find.max_autocomplete_calls or trim topics",
-    "cap: up from 10 to 11: Google impressions 966 in the last 28 days beat 873 in the 28 before",
     "BUILD held by the cap: 18 live engine page(s), cap 11 (up from 10 to 11: Google impressions 966 in the last 28 days beat 873 in the 28 before); 1 more page(s) today would have gone over it, those searches stay queued",
     "CHECK: published pages are frozen on this site; checkpoints are recorded, no page is strengthened, undone or merged"
   ],
@@ -64,7 +63,7 @@
     "new_candidates": [],
     "skipped": [],
     "rejected": [],
-    "could_not_tell": 6
+    "could_not_tell": 7
   },
   "comparison": {
     "pulled": "ok: 0 row(s)",
@@ -93,5 +92,5 @@
       }
     ]
   },
-  "run_url": "https://github.com/seq23/hicks-consulting-canonical/actions/runs/52299389635"
+  "run_url": "https://github.com/seq23/hicks-consulting-canonical/actions/runs/52525100983"
 }
