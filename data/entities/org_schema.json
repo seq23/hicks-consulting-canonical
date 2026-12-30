@@ -41,7 +41,9 @@
       "name": "Hicks Consulting PLLC provider record",
       "url": "https://healthprovidersdata.com/hipaa/codes/NPI-1740023480-hicks-consulting-pllc",
       "mainEntity": {
-        "@id": "https://www.hicksconsulting.org/#organization"
+        "@type": "Organization",
+        "@id": "https://www.hicksconsulting.org/#organization",
+        "name": "Hicks Consulting"
       }
     }
   ],
@@ -76,30 +78,35 @@
     }
   ],
   "email": "info@hicksconsulting.org",
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Monday",
-      "opens": "09:00",
-      "closes": "15:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Wednesday",
-      "opens": "09:00",
-      "closes": "15:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Thursday",
-      "opens": "09:00",
-      "closes": "15:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Friday",
-      "opens": "09:00",
-      "closes": "12:00"
-    }
-  ]
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "appointments",
+    "email": "info@hicksconsulting.org",
+    "hoursAvailable": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Monday",
+        "opens": "09:00",
+        "closes": "15:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Wednesday",
+        "opens": "09:00",
+        "closes": "15:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Thursday",
+        "opens": "09:00",
+        "closes": "15:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Friday",
+        "opens": "09:00",
+        "closes": "12:00"
+      }
+    ]
+  }
 }
