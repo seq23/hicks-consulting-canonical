@@ -1630,6 +1630,21 @@
       "createdAt": "2026-12-30T14:26:21.039Z",
       "blocksOtherWork": false,
       "clientActionRequired": false
+    },
+    {
+      "id": "exception-metadata-daily-035-4-1798726894582",
+      "candidateId": "daily-035-4",
+      "decision": "SKIPPED_UNSAFE_SEARCH_METADATA",
+      "findings": [
+        {
+          "code": "SEARCH_METADATA_UNRESOLVED",
+          "severity": "hard",
+          "route": "/resources/insights/how-to-end-the-year-more-honest-than-you-began-it-a-gentler-truth-to-consider/"
+        }
+      ],
+      "createdAt": "2026-12-31T14:21:34.582Z",
+      "blocksOtherWork": false,
+      "clientActionRequired": false
     }
   ]
 }
