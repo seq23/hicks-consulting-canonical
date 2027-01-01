@@ -1645,6 +1645,34 @@
       "createdAt": "2026-12-31T14:21:34.582Z",
       "blocksOtherWork": false,
       "clientActionRequired": false
+    },
+    {
+      "id": "exception-continuity-article-2027-02-09-052d21c4b4ad-1798818698888",
+      "candidateId": "continuity-article-2027-02-09-052d21c4b4ad",
+      "decision": "SKIPPED_PROHIBITED_ACTION",
+      "findings": [
+        {
+          "code": "LOW_ADMISSION_SCORE",
+          "severity": "advisory"
+        }
+      ],
+      "createdAt": "2027-01-01T15:51:38.822Z",
+      "blocksOtherWork": false,
+      "clientActionRequired": false
+    },
+    {
+      "id": "exception-continuity-insight-2027-02-10-d54308caf11d-1798818698888",
+      "candidateId": "continuity-insight-2027-02-10-d54308caf11d",
+      "decision": "SKIPPED_PROHIBITED_ACTION",
+      "findings": [
+        {
+          "code": "LOW_ADMISSION_SCORE",
+          "severity": "advisory"
+        }
+      ],
+      "createdAt": "2027-01-01T15:51:38.822Z",
+      "blocksOtherWork": false,
+      "clientActionRequired": false
     }
   ]
 }

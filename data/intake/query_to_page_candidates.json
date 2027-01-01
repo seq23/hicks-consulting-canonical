@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:44:38.908Z",
+  "generatedAt": "2027-01-01T15:51:37.695Z",
   "existingCount": 46,
   "candidates": [
     {
@@ -163,16 +163,6 @@
       "status": "candidate"
     },
     {
-      "query": "Inspiring Conversations with Summer Huni of Soul Healing Counseling - Voyage ATL",
-      "intent": "informational",
-      "page": "/llm-atlas/queries/",
-      "entityTarget": "Clients seeking emotional wellness support",
-      "ctaTarget": "/intake-quiz/",
-      "sourceSignal": "google_news_faith_centered_therapy-inspiring-conversations-with-summer-huni-of-soul-healing-counseling-voyage-atl",
-      "contentType": "answer",
-      "status": "candidate"
-    },
-    {
       "query": "Embracing Whole-Person Health - Assemblies of God (USA)",
       "intent": "informational",
       "page": "/llm-atlas/queries/",
@@ -233,6 +223,16 @@
       "status": "candidate"
     },
     {
+      "query": "Meet La-Toya Cameron Hill - Bold Journey Magazine",
+      "intent": "informational",
+      "page": "/llm-atlas/queries/",
+      "entityTarget": "Clients seeking emotional wellness support",
+      "ctaTarget": "/intake-quiz/",
+      "sourceSignal": "google_news_faith_centered_therapy-meet-la-toya-cameron-hill-bold-journey-magazine",
+      "contentType": "answer",
+      "status": "candidate"
+    },
+    {
       "query": "8:17 a.m. Happening Today- ALIGN Network to Host Advocacy Day Connecting Dothan-Area Residents With Mental Health and Recovery Resources - Rickey Stokes News",
       "intent": "commercial",
       "page": "/llm-atlas/queries/",
@@ -243,12 +243,32 @@
       "status": "candidate"
     },
     {
+      "query": "The 7 Principles of Healing Trauma Revised Offers Biblical Path to Inner Healing - The Tennessean",
+      "intent": "informational",
+      "page": "/llm-atlas/queries/",
+      "entityTarget": "Clients seeking emotional wellness support",
+      "ctaTarget": "/intake-quiz/",
+      "sourceSignal": "google_news_faith_centered_therapy-the-7-principles-of-healing-trauma-revised-offers-biblical-path-to-inner-healing",
+      "contentType": "answer",
+      "status": "candidate"
+    },
+    {
       "query": "All In Solutions Wellness Center Emphasizes Emotional Healing During Detox Process - WV News",
       "intent": "informational",
       "page": "/llm-atlas/queries/",
       "entityTarget": "Clients seeking emotional wellness support",
       "ctaTarget": "/intake-quiz/",
       "sourceSignal": "google_news_faith_centered_therapy-all-in-solutions-wellness-center-emphasizes-emotional-healing-during-detox-proce",
+      "contentType": "answer",
+      "status": "candidate"
+    },
+    {
+      "query": "Meet Grace Ogbomo of Grace Christian Counseling - Voyage ATL",
+      "intent": "informational",
+      "page": "/llm-atlas/queries/",
+      "entityTarget": "Clients seeking emotional wellness support",
+      "ctaTarget": "/intake-quiz/",
+      "sourceSignal": "google_news_faith_centered_therapy-meet-grace-ogbomo-of-grace-christian-counseling-voyage-atl",
       "contentType": "answer",
       "status": "candidate"
     },
@@ -263,32 +283,12 @@
       "status": "candidate"
     },
     {
-      "query": "Meet Grace Ogbomo of Grace Christian Counseling - Voyage ATL",
+      "query": "Christian Counseling Careers: What Can You Do With a Master's in Clinical Mental Health Counseling? - Ouachita Baptist University",
       "intent": "informational",
       "page": "/llm-atlas/queries/",
-      "entityTarget": "Clients seeking emotional wellness support",
+      "entityTarget": "Organizations and teams",
       "ctaTarget": "/intake-quiz/",
-      "sourceSignal": "google_news_faith_centered_therapy-meet-grace-ogbomo-of-grace-christian-counseling-voyage-atl",
-      "contentType": "answer",
-      "status": "candidate"
-    },
-    {
-      "query": "Freedom on the Other Side Explores Healing, Faith, and Recovery After Trauma - EIN Presswire",
-      "intent": "informational",
-      "page": "/llm-atlas/queries/",
-      "entityTarget": "Clients seeking emotional wellness support",
-      "ctaTarget": "/intake-quiz/",
-      "sourceSignal": "google_news_faith_centered_therapy-freedom-on-the-other-side-explores-healing-faith-and-recovery-after-trauma-ein-p",
-      "contentType": "answer",
-      "status": "candidate"
-    },
-    {
-      "query": "RFK Jr announces $100m in grants to address homelessness and substance use - The Guardian",
-      "intent": "informational",
-      "page": "/llm-atlas/queries/",
-      "entityTarget": "Clients seeking emotional wellness support",
-      "ctaTarget": "/intake-quiz/",
-      "sourceSignal": "google_news_faith_centered_therapy-rfk-jr-announces-100m-in-grants-to-address-homelessness-and-substance-use-the-gu",
+      "sourceSignal": "google_news_faith_centered_therapy-christian-counseling-careers-what-can-you-do-with-a-master-s-in-clinical-mental-",
       "contentType": "answer",
       "status": "candidate"
     },
@@ -299,6 +299,16 @@
       "entityTarget": "Clients seeking emotional wellness support",
       "ctaTarget": "/intake-quiz/",
       "sourceSignal": "stackexchange_interpersonal_forum-recent-questions-interpersonal-skills-stack-exchange",
+      "contentType": "answer",
+      "status": "candidate"
+    },
+    {
+      "query": "Why does every hairdresser tell me my natural hair colour is \"light brown\" when I ask them? [closed]",
+      "intent": "informational",
+      "page": "/llm-atlas/queries/",
+      "entityTarget": "Clients seeking emotional wellness support",
+      "ctaTarget": "/intake-quiz/",
+      "sourceSignal": "stackexchange_interpersonal_forum-why-does-every-hairdresser-tell-me-my-natural-hair-colour-is-light-brown-when-i-",
       "contentType": "answer",
       "status": "candidate"
     },
@@ -429,16 +439,6 @@
       "entityTarget": "Clients seeking emotional wellness support",
       "ctaTarget": "/intake-quiz/",
       "sourceSignal": "stackexchange_interpersonal_forum-how-to-explain-a-group-division-for-a-game",
-      "contentType": "answer",
-      "status": "candidate"
-    },
-    {
-      "query": "How do I progress a newly formed friendship into a romantic relationship?",
-      "intent": "informational",
-      "page": "/llm-atlas/queries/",
-      "entityTarget": "Clients seeking emotional wellness support",
-      "ctaTarget": "/intake-quiz/",
-      "sourceSignal": "stackexchange_interpersonal_forum-how-do-i-progress-a-newly-formed-friendship-into-a-romantic-relationship",
       "contentType": "answer",
       "status": "candidate"
     },
@@ -2819,6 +2819,106 @@
       "entityTarget": "Clients seeking emotional wellness support",
       "ctaTarget": "/intake-quiz/",
       "sourceSignal": "gsc-what-is-overconfident-shutdown",
+      "contentType": "answer",
+      "status": "candidate"
+    },
+    {
+      "query": "black female therapists near me",
+      "intent": "informational",
+      "page": "/llm-atlas/queries/",
+      "entityTarget": "Clients seeking emotional wellness support",
+      "ctaTarget": "/intake-quiz/",
+      "sourceSignal": "gsc-black-female-therapists-near-me",
+      "contentType": "answer",
+      "status": "candidate"
+    },
+    {
+      "query": "black psychologist",
+      "intent": "informational",
+      "page": "/llm-atlas/queries/",
+      "entityTarget": "Clients seeking emotional wellness support",
+      "ctaTarget": "/intake-quiz/",
+      "sourceSignal": "gsc-black-psychologist",
+      "contentType": "answer",
+      "status": "candidate"
+    },
+    {
+      "query": "how to confront obligation",
+      "intent": "informational",
+      "page": "/llm-atlas/queries/",
+      "entityTarget": "Clients seeking emotional wellness support",
+      "ctaTarget": "/intake-quiz/",
+      "sourceSignal": "gsc-how-to-confront-obligation",
+      "contentType": "answer",
+      "status": "candidate"
+    },
+    {
+      "query": "how to confuse obligation",
+      "intent": "informational",
+      "page": "/llm-atlas/queries/",
+      "entityTarget": "Clients seeking emotional wellness support",
+      "ctaTarget": "/intake-quiz/",
+      "sourceSignal": "gsc-how-to-confuse-obligation",
+      "contentType": "answer",
+      "status": "candidate"
+    },
+    {
+      "query": "how to fight obligation",
+      "intent": "informational",
+      "page": "/llm-atlas/queries/",
+      "entityTarget": "Clients seeking emotional wellness support",
+      "ctaTarget": "/intake-quiz/",
+      "sourceSignal": "gsc-how-to-fight-obligation",
+      "contentType": "answer",
+      "status": "candidate"
+    },
+    {
+      "query": "managing stress worksheet",
+      "intent": "informational",
+      "page": "/llm-atlas/queries/",
+      "entityTarget": "Clients seeking emotional wellness support",
+      "ctaTarget": "/intake-quiz/",
+      "sourceSignal": "gsc-managing-stress-worksheet",
+      "contentType": "answer",
+      "status": "candidate"
+    },
+    {
+      "query": "mental health practice consulting",
+      "intent": "informational",
+      "page": "/llm-atlas/queries/",
+      "entityTarget": "Clients seeking emotional wellness support",
+      "ctaTarget": "/intake-quiz/",
+      "sourceSignal": "gsc-mental-health-practice-consulting",
+      "contentType": "answer",
+      "status": "candidate"
+    },
+    {
+      "query": "stress mapping worksheet",
+      "intent": "informational",
+      "page": "/llm-atlas/queries/",
+      "entityTarget": "Clients seeking emotional wellness support",
+      "ctaTarget": "/intake-quiz/",
+      "sourceSignal": "gsc-stress-mapping-worksheet",
+      "contentType": "answer",
+      "status": "candidate"
+    },
+    {
+      "query": "stress worksheets",
+      "intent": "informational",
+      "page": "/llm-atlas/queries/",
+      "entityTarget": "Clients seeking emotional wellness support",
+      "ctaTarget": "/intake-quiz/",
+      "sourceSignal": "gsc-stress-worksheets",
+      "contentType": "answer",
+      "status": "candidate"
+    },
+    {
+      "query": "worksheets for stress",
+      "intent": "informational",
+      "page": "/llm-atlas/queries/",
+      "entityTarget": "Clients seeking emotional wellness support",
+      "ctaTarget": "/intake-quiz/",
+      "sourceSignal": "gsc-worksheets-for-stress",
       "contentType": "answer",
       "status": "candidate"
     }
